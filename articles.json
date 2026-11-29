@@ -1,308 +1,272 @@
 [
   {
-    "title": "AWS adds virtual iPhones to its cloud",
-    "source": "The Register",
-    "extract": "AWS has added virtual iPhones to its cloud device-testing service alongside Android emulation, but the initial catalogue is limited to two handsets and one tablet.",
-    "image": null,
-    "link": "https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457",
-    "category": "Technology",
-    "published": "2026-11-27T05:13:00Z"
+    "title": "TVR’s new owners set to revive Griffith at Lotus Norfolk site",
+    "source": "Express & Star",
+    "extract": "MOTV Group has taken full ownership of TVR and plans to build the long-delayed Griffith at Lotus’s Hethel Performance Hub, using its engineering facilities and test track. Testing is due to begin imminently, with first customer deliveries targeted for 2028.",
+    "image": "https://www.expressandstar.com/jpim-static/image/2026/11/27/09/cs-bb07c12b-461f-452a-8aea-f35e13b5c097.jpg?crop=3%3A2%2Csmart&enable=upscale&quality=70&trim=&width=640",
+    "link": "https://www.expressandstar.com/lifestyle/cars/tvrs-new-owners-set-to-revive-griffith-at-lotus-norfolk-site-9377599",
+    "category": "Automotive",
+    "published": "2026-11-27T09:29:00Z"
   },
   {
-    "title": "Initial AMD RDNA5 Support To Appear In Linux 7.5",
-    "source": "Phoronix",
-    "extract": "Initial AMD GFX13/RDNA5 enablement patches are being prepared for Linux 7.5, covering early graphics-controller, memory-controller and display support; the work remains experimental.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=rdna5_for_linux75",
-    "link": "https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial",
-    "category": "Technology",
-    "published": "2026-11-26T20:55:00-05:00"
+    "title": "1993 Aston Martin Virage Vacances Was Born a Coupe, It Turned Into a Seven-Seat Shooting Brake",
+    "source": "Autoevolution",
+    "extract": "One of the first Aston Martin Works Service shooting-brake conversions, the Virage Vacances has a 12-inch wheelbase extension, seven seats, a 6.3-litre V8 rated at 475 hp and a dog-leg five-speed manual. It is heading to RM Sotheby’s Boeckmann Collection sale.",
+    "image": "https://cdn.rmsothebys.com/5/0/b/b/2/5/50bb25f5abf989383b02686d0ec3b5a7bcc054c2.webp",
+    "link": "https://www.autoevolution.com/news/1993-aston-martin-virage-vacances-was-born-a-coupe-it-turned-into-a-seven-seat-shooting-brake-279100.html",
+    "category": "Automotive",
+    "published": "2026-11-27T23:00:00Z"
   },
   {
-    "title": "Omarchy 4.6-RC1 Released With More Local AI Integration, Its Own File Manager",
-    "source": "Phoronix",
-    "extract": "Omarchy 4.6-RC1 adds curated local-model selection, AI-agent Game Vibes and its own Qt6 file manager, plus in-house image, media and configuration tools.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=omarchy_46_1",
-    "link": "https://www.phoronix.com/news/Omarchy-4.6-Released",
-    "category": "Technology",
-    "published": "2026-11-26T20:33:00-05:00"
-  },
-  {
-    "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-    "source": "The Register",
-    "extract": "A critical SQL injection flaw in India's Digital Infrastructure for Governance Impact and Transformation platform could expose data across a public-service system used in ten countries and serving roughly two billion people.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-    "category": "Technology",
-    "published": "2026-11-27T01:19:00Z"
-  },
-  {
-    "title": "'Skins' for AmigaOS 3 window frames: SkinPatch 1.4",
-    "source": "Amiga News",
-    "extract": "SkinPatch 1.4 lets AmigaOS 3 users restyle Workbench window gadgets, title bars, frames and scrollbars with live-preview themes that apply without a reboot.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00157-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-26T22:47:00+01:00"
-  },
-  {
-    "title": "AmiSnip 1.3: Snipping Tool-style screen capture for AmigaOS 3",
-    "source": "Amiga News",
-    "extract": "AmiSnip 1.3 adds a selectable, resizable screen-capture area to AmigaOS 3, with options to copy the capture, save it to disk or open it directly in MultiView or PPaint.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00156-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-26T22:43:00+01:00"
-  },
-  {
-    "title": "PPC hardware: the next Mirari production run is due to start shortly",
-    "source": "Amiga News",
-    "extract": "The Mirari PowerPC mainboard has cleared component sourcing and its production order has been placed; assembly will be followed by CPU installation and U-Boot SD-card configuration.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00155-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-26T22:31:00+01:00"
-  },
-  {
-    "title": "Gamers, Your Wallet Might Lose the Battle to This New Arcade-Inspired Model from Alpina",
-    "source": "Worn & Wound",
-    "extract": "Alpina's Startimer Pilot Solarmetre gets a Galaga-inspired edition, bringing retro arcade styling to the brand's pilot-watch line.",
-    "image": null,
-    "link": "https://wornandwound.com/gamers-your-wallet-might-lose-the-battle-to-this-new-arcade-inspired-model-from-alpina/",
-    "category": "Watches",
-    "published": "2026-11-26T21:00:37Z"
-  },
-  {
-    "title": "It Looks Like AI Agent Skills Will Be Submitted For Linux 7.5",
-    "source": "Phoronix",
-    "extract": "Linux developer Sasha Levin plans to submit in-tree AI-agent skills for kernel workflows, including patch tagging, stable backports, bug-fix discovery, commit messages and KUnit tests.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=linux_ai_agent_skills_1_med",
-    "link": "https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready",
-    "category": "Technology",
-    "published": "2026-11-26T15:55:00-05:00"
-  },
-  {
-    "title": "Amid All The AI Generated Patches & Bug Reports, Linux Gains Another Network Maintainer",
-    "source": "Phoronix",
-    "extract": "Willem de Bruijn has been promoted to an additional mainline Linux networking maintainer, formally joining the subsystem's core maintainers after years maintaining networking components.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Another-Net-Maintainer",
-    "category": "Technology",
-    "published": "2026-11-26T15:31:00-05:00"
-  },
-  {
-    "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-    "source": "The Register",
-    "extract": "Microsoft warns that China- and North Korea-linked attackers are using ARTEX, an agentic offensive framework that automates familiar intrusion techniques and can breach weak defenses rapidly.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-    "category": "Technology",
-    "published": "2026-11-26T19:04:00Z"
-  },
-  {
-    "title": "One More Than GT40: The Ford GT41 Le Mans Hypercar Is Finally Here",
+    "title": "George Russell Leads Mercedes 1-2 Qualifying Effort in Qatar",
     "source": "Road & Track",
-    "extract": "Ford has unveiled its 2027 Le Mans Hypercar, the GT41, with an in-house-developed naturally aspirated 5.4-litre V8 based on production engines; its final race livery will follow closer to the WEC season.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/a60ef04f-e79b-4775-bf8a-9cc1aa9388aa.png?crop=1xw%3A0.896xh%3B0xw%2C0xh&resize=980%3A%2A",
-    "link": "https://www.roadandtrack.com/news/a74532696/ford-gt41-le-mans-race-car-reveal/",
+    "extract": "Russell took his sixth pole of the year ahead of teammate Kimi Antonelli, giving Mercedes the front row. McLaren qualified on the second row and Ferrari fourth, while both Aston Martins were knocked out in Q1.",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/2a09d732-9b0c-4952-87b8-392bca1e1c59.jpeg?crop=1xw%3A1xh%3Bcenter%2Ctop&resize=640%3A%2A",
+    "link": "https://www.roadandtrack.com/news/a74554677/george-russell-pole-mercedes-1-2-qatar-gp-qualifying/",
     "category": "Automotive",
-    "published": "2026-11-26T13:00:00-05:00"
+    "published": "2026-11-28T14:18:00-05:00"
   },
   {
-    "title": "Ubuntu 27.04 Snapshot 1 Released For Testing",
+    "title": "systemd 263-rc1 Ships Initial Rust Code, Experimental Pseudo TTY Broker & Manifest",
     "source": "Phoronix",
-    "extract": "Canonical has published the first monthly Ubuntu 27.04 'Tenacious T-Rex' snapshot for testing, providing an early development image ahead of the planned April 2027 release.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-1",
+    "extract": "systemd 263-rc1 adds initial support for Rust programs, an experimental pseudo-TTY broker that lets clients detach from and reconnect to container consoles, a file-manifest tool and a new keyring service. Journal verification is faster and systemd-resolved gains ML-DSA-44 DNSSEC support.",
+    "image": "https://www.phoronix.com/assets/categories/systemd.webp",
+    "link": "https://www.phoronix.com/news/systemd-263-rc1",
     "category": "Technology",
-    "published": "2026-11-26T12:21:00-05:00"
+    "published": "2026-11-27T06:42:00-05:00"
   },
   {
-    "title": "The Jaeger-LeCoultre Reverso Classic Monoface Small Seconds in a New Mid-Size Gold Case",
-    "source": "Monochrome Watches",
-    "extract": "Jaeger-LeCoultre adds a mid-size 18k pink-gold case to the Reverso Classic Monoface Small Seconds, pairing 1931-inspired proportions with a hand-wound calibre 822 and a textured silver dial.",
-    "image": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Reverso-Classic-Monoface-Small-Seconds-Pink-Gold-New-Size-2026-reference-Q3862520-1.jpg",
-    "link": "https://monochrome-watches.com/jaeger-lecoultre-reverso-classic-monoface-small-seconds-in-a-new-mid-size-gold-case-q3862520-introducing-price/",
-    "category": "Watches",
-    "published": "2026-11-26T17:05:47Z"
-  },
-  {
-    "title": "Linux 7.4 Delivers Some Performance Gains For Intel Panther Lake's Arc B390 Graphics",
+    "title": "AI & Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
     "source": "Phoronix",
-    "extract": "Phoronix benchmarks show Linux 7.4 improving Intel Panther Lake Arc B390 graphics performance in several OpenGL and Vulkan tests, with gains varying by workload.",
-    "image": "https://www.phoronix.net/image.php?id=dell-xps-14-panther-lake&image=dell_xps14_1_med",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Arc-B390-Performance",
+    "extract": "A new linux-refs project provides read-only ReFS and Microsoft Storage Spaces access on Linux through FUSE and a kernel driver, using clean-room reverse engineering. It cannot yet write to volumes or read BitLocker-encrypted disks.",
+    "image": "https://www.phoronix.com/assets/categories/linuxstorage.webp",
+    "link": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
     "category": "Technology",
-    "published": "2026-11-26T11:40:00-05:00"
+    "published": "2026-11-28T06:20:00-05:00"
   },
   {
-    "title": "DXVK 3.2 Released With Present Timing Support",
+    "title": "Intel's Vulkan Linux Driver Now Enables Efficient 64-bit Mode \"e64\" By Default",
     "source": "Phoronix",
-    "extract": "DXVK 3.2 adds Vulkan present-timing support for steadier frame pacing in fullscreen games, alongside VRAM eviction, D3D11 upload improvements and game fixes.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/DXVK-3.2-Released",
+    "extract": "Mesa’s Intel ANV Vulkan driver now enables the efficient 64-bit shader-addressing mode by default for upcoming Xe3P/Nova Lake P graphics, after fixes improved its pass rate over the legacy 32-bit path.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=intel_e64_default",
+    "link": "https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV",
     "category": "Technology",
-    "published": "2026-11-26T11:07:00-05:00"
+    "published": "2026-11-27T06:26:00-05:00"
   },
   {
-    "title": "Wyoming uranium operation shuts down after cyberattack",
-    "source": "The Register",
-    "extract": "Peninsula Energy says a cyberattack affected plant and wellfield control systems at its Wyoming uranium operation, forcing a shutdown with no restart date yet.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-    "category": "Technology",
-    "published": "2026-11-26T14:02:00Z"
-  },
-  {
-    "title": "A Hands-On Introduction To The Twisted And Infinite Anoma A2",
-    "source": "Fratello Watches",
-    "extract": "Anoma's second wearable sculpture uses a twisted, Möbius-inspired stainless-steel case and a 4mm faceted sapphire crystal, with a hand-wound La Joux-Perret D101 movement and 50-hour power reserve.",
-    "image": null,
-    "link": "https://www.fratellowatches.com/hands-on-anoma-a2/",
-    "category": "Watches",
-    "published": "2026-11-26T14:00:32Z"
-  },
-  {
-    "title": "Brush 0.5 Passing 96+% Of Upstream Test Suite For Bash Shell Written In Rust",
+    "title": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
     "source": "Phoronix",
-    "extract": "The Rust-written Bash/POSIX-compatible shell now passes more than 96% of the upstream bash-completion test suite, with over 3,600 end-to-end tests and improved pipelines, jobs and Windows binaries.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=brush",
-    "link": "https://www.phoronix.com/news/Brush-0.5-Released",
+    "extract": "Intel has upstreamed a new FFmpeg vpp_qsv filter option, ai_sr, exposing oneVPL AI Super Resolution for video upscaling on supported modern Intel GPUs with Quick Sync and the oneVPL runtime.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=ffmpeg_ai_sr",
+    "link": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
     "category": "Technology",
-    "published": "2026-11-26T08:21:00-05:00"
+    "published": "2026-11-28T06:35:00-05:00"
   },
   {
-    "title": "Microsoft hotpatches hotpatch that could crash Windows Server 2025",
-    "source": "The Register",
-    "extract": "Microsoft issued a corrective hotpatch for a Windows Server 2025 update that could crash systems when IPv6 routes expired; the correction does not require a restart.",
-    "image": null,
-    "link": "https://www.theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301",
+    "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
+    "source": "Phoronix",
+    "extract": "Wine 11.23 adds initial Apple Silicon/ARM64 macOS support, AVX emulation for 32-bit x86 software on ARM64, VKD3D 2.2 and remote OpenGL swapchain presentation that also improves Chromium Embedded Framework support on Wayland.",
+    "image": "https://www.phoronix.com/assets/categories/wine.webp",
+    "link": "https://www.phoronix.com/news/Wine-11.23-Released",
     "category": "Technology",
-    "published": "2026-11-26T12:27:00Z"
+    "published": "2026-11-27T20:31:00-05:00"
   },
   {
-    "title": "Hackers help themselves to 1Password's source code and customer data",
-    "source": "The Register",
-    "extract": "1Password says an intruder planted malicious code in backend services and accessed source code and customer data; the company says customer passwords remain safe.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+    "title": "Linux Mint 27 Beta Released With New Apps, Full Wayland Support",
+    "source": "Phoronix",
+    "extract": "The beta moves Linux Mint to an Ubuntu 26.04 LTS base, adds several in-house apps and restored hibernation, and brings full Wayland support to Cinnamon 6.9, including HiDPI and fractional scaling.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=linux_mint_27_beta",
+    "link": "https://www.phoronix.com/news/Linux-Mint-27-Beta",
     "category": "Technology",
-    "published": "2026-11-26T11:02:00Z"
+    "published": "2026-11-27T10:37:00-05:00"
   },
   {
-    "title": "45°C inlets just killed the chiller. Most people haven't noticed yet",
-    "source": "The Register",
-    "extract": "A Supercomputing 2026 report examines how 45°C data-centre inlet-temperature designs could eliminate conventional chillers and reshape cooling infrastructure for high-density computing.",
-    "image": null,
-    "link": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+    "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+    "source": "Phoronix",
+    "extract": "The planned final release candidate fixes EC2 booting on large Intel Xeon instances and brings kernel, TCP, OpenZFS and ARM64 fixes. The full FreeBSD 15.2 release is expected on 8 December.",
+    "image": "https://www.phoronix.com/assets/categories/bsd.webp",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
     "category": "Technology",
-    "published": "2026-11-26T10:15:00Z"
+    "published": "2026-11-28T15:14:00-05:00"
   },
   {
-    "title": "UK Home Office waved through border system without a working fix for bad data",
-    "source": "The Register",
-    "extract": "The ICO reprimanded the Home Office over its border data system, citing inaccurate records that risked wrongful detention and a temporary correction process that took more than a year to arrive.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
+    "title": "ZenSMU Provides A Rust CLI/TUI & GUI For AMD Ryzen Monitoring/Tweaking",
+    "source": "Phoronix",
+    "extract": "ZenSMU is a Rust-based Linux CLI/TUI and desktop GUI for monitoring and tuning AMD Ryzen processors, with telemetry, power and thermal limits, and curve-optimizer controls. It has been tested from Zen 1 through Zen 5.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=zensmu_1",
+    "link": "https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI",
     "category": "Technology",
-    "published": "2026-11-26T09:30:00Z"
+    "published": "2026-11-27T06:05:00-05:00"
   },
   {
-    "title": "UK & Ireland film cinema release dates: latest updates for 2026",
-    "source": "Screen Daily",
-    "extract": "Screen Daily's updated UK and Ireland release calendar covers the 27 November cinema slate, including Disney's animated fantasy Hexed and other new genre releases.",
-    "image": null,
-    "link": "https://www.screendaily.com/news/uk-ireland-film-cinema-release-dates-latest-updates-for-2026/5211864.article",
-    "category": "Entertainment",
-    "published": "2026-11-26T06:12:00Z"
-  },
-  {
-    "title": "Acura Integra Type S goes on sale in Japan from 18 December",
-    "source": "MotorGrail",
-    "extract": "Acura's 320hp turbocharged Integra Type S reaches Japan on 18 December as the marque's first officially sold model there; it keeps the US-spec left-hand-drive layout and six-speed manual.",
-    "image": "https://motorgrail.com/assets/img/articles/acura-integra-type-s-goes-on-sale-in-japan-from-18-december-1600.webp",
-    "link": "https://motorgrail.com/news/acura-integra-type-s-goes-on-sale-in-japan-from-18-december/",
-    "category": "Automotive",
-    "published": "2026-11-26T13:15:00+11:00"
-  },
-  {
-    "title": "Mazda bosses: Beloved MX-5 is no longer essential to the brand",
-    "source": "WhichCar",
-    "extract": "Mazda UK executives say the MX-5 is less central to the brand than it once was, even as the fifth-generation roadster remains in development; the company still targets a sub-1,000kg car with a naturally aspirated petrol engine and manual option, while considering electrification.",
-    "image": "https://media.whichcar.com.au/uploads/2026/03/Mazda-MX-5-Roadster-GT-38-2880x1920.jpeg",
-    "link": "https://www.whichcar.com.au/news/mazda-mx-5-no-longer-essential-to-brand-bosses",
-    "category": "Automotive",
-    "published": "2026-11-26T11:08:00+11:00"
-  },
-  {
-    "title": "Patrick Radden Keefe’s London Falling named Waterstones book of the year",
-    "source": "The Guardian",
-    "extract": "Keefe's investigation into the death of Zac Brettler wins Waterstones' overall Book of the Year; Yáng Shuāng-zǐ's Taiwan Travelogue takes fiction book of the year, while Is This a Plum? wins children's book of the year.",
-    "image": "https://i.guim.co.uk/img/media/57211361d63b75554de53c3c74f80426be74e3d5/0_3689_8742_6994/master/8742.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/nov/26/patrick-radden-keefes-london-falling-named-waterstones-book-of-the-year",
-    "category": "Books",
-    "published": "2026-11-25T19:01:00-05:00"
-  },
-  {
-    "title": "Huawei and crew tout homegrown EDA tools to overcome China’s fab deficit",
-    "source": "The Register",
-    "extract": "Huawei and partners are promoting homegrown electronic-design-automation tools focused on 3D packaging and multi-node chip assemblies as China works to overcome its semiconductor manufacturing constraints.",
-    "image": null,
-    "link": "https://www.theregister.com/systems/2026/11/25/huawei-and-crew-tout-homegrown-eda-tools-to-overcome-chinas-fab-deficit/5312205",
+    "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+    "source": "Phoronix",
+    "extract": "New Nouveau/Mesa patches fix video-decoding problems and GTK4 menu rendering on NVIDIA GPUs dating back to the GeForce FX and Fermi generations. The changes have been tested on real hardware, including GeForce 210 and GT 520M cards.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=nouveau_video_fixes",
+    "link": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
     "category": "Technology",
-    "published": "2026-11-25T18:02:00Z"
+    "published": "2026-11-28T14:11:00-05:00"
   },
   {
-    "title": "Microsoft's NTLM security changes trip up third-party logins",
-    "source": "The Register",
-    "extract": "Microsoft's tightened NTLM security changes are causing third-party login integrations to fail where implementations rely on older or incompatible authentication behavior.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
+    "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+    "source": "Phoronix",
+    "extract": "The current Plasma 6.9 development cycle adds emoji input to the on-screen keyboard, a Create New folder-menu entry, improved XWayland scaling settings and themed Kirigami windows, plus fixes for KRunner and Discover.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=plasma_69_emoji",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
     "category": "Technology",
-    "published": "2026-11-25T17:01:00Z"
+    "published": "2026-11-28T05:54:00-05:00"
   },
   {
-    "title": "Introducing the Hanhart 417 C Panna Flyback",
-    "source": "Worn & Wound",
-    "extract": "Worn & Wound introduces the 417 C Panna Flyback, a new vintage-inspired addition to Hanhart's historic pilot-chronograph line.",
+    "title": "New \"Earthqaic\" Gallium3D Driver Merged For Mesa 27.0",
+    "source": "Phoronix",
+    "extract": "Qualcomm’s new Earthqaic Gallium3D driver has been merged for Mesa 27.0, targeting Cloud AI accelerator hardware through Teflon and Rusticl. It remains an experimental proof of concept, currently limited to basic tensor operations and simple OpenCL kernels.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=earthqaic",
+    "link": "https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0",
+    "category": "Technology",
+    "published": "2026-11-27T15:21:00-05:00"
+  },
+  {
+    "title": "Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance",
+    "source": "Phoronix",
+    "extract": "Intel Compute Runtime 26.44.40734.8 brings more than 400 patches, performance optimisations for upcoming GPU hardware and Level Zero improvements. An attempted OpenCL 3.1 reporting change was subsequently reverted.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=intel_opencl_31",
+    "link": "https://www.phoronix.com/news/Intel-Compute-26.44.40734.8",
+    "category": "Technology",
+    "published": "2026-11-27T05:52:00-05:00"
+  },
+  {
+    "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+    "source": "Phoronix",
+    "extract": "SquashFS maintainer Phillip Lougher is addressing overflow, signedness, input-validation and excessive-allocation issues after a wave of AI-generated bug reports and patches. The discussion highlights the strain that low-context automated reports can place on kernel maintainers.",
+    "image": "https://www.phoronix.com/assets/categories/linuxkernel.webp",
+    "link": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+    "category": "Technology",
+    "published": "2026-11-28T16:35:00-05:00"
+  },
+  {
+    "title": "Tyrian - A legendary DOS scrolling shooter, playable in your browser!",
+    "source": "Indie Retro News",
+    "extract": "OpenTyrian has brought Eclipse Software’s 1995 DOS shooter Tyrian to browser play, making the classic scrolling shooter easier to revisit without setting up a vintage DOS machine.",
     "image": null,
-    "link": "https://wornandwound.com/introducing-the-hanhart-417-c-panna-flyback/",
-    "category": "Watches",
-    "published": "2026-11-25T17:00:01Z"
-  },
-  {
-    "title": "The Unimatic × Massena Lab Ghost Collection Explores The Effectiveness Of Monochromatic Camouflage",
-    "source": "Fratello Watches",
-    "extract": "The Ghost duo brings desert-sand and navy monochrome treatments to Unimatic's 36mm Modello Cinque, with 300m water resistance, Cerakote finishes and a protected Seiko VH31A quartz movement.",
-    "image": null,
-    "link": "https://www.fratellowatches.com/unimatic-x-massena-lab-ghost-collection/",
-    "category": "Watches",
-    "published": "2026-11-25T15:00:31Z"
-  },
-  {
-    "title": "The Fox review – talking animals are the least weird thing in this delightfully peculiar comedy",
-    "source": "The Guardian",
-    "extract": "Dario Russo's offbeat Australian fantasy-comedy mixes Brothers Grimm fairytale strangeness with talking animals; Olivia Colman voices the fox and Sam Neill the magpie, with a UK and Ireland digital release set for 11 January.",
-    "image": "https://i.guim.co.uk/img/media/e21a84bf3bbf66126fb4accf87d1d07186b86dfc/610_0_5865_4694/master/5865.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/film/2026/nov/26/the-fox-australian-movie-review-olivia-colman-sam-neill-dario-russo-emily-browning-jai-courtney",
-    "category": "Entertainment",
-    "published": "2026-11-25T15:00:00+01:00"
-  },
-  {
-    "title": "PDF magazine: REV'n'GE 187 (Italian/English)",
-    "source": "Amiga News",
-    "extract": "Issue 187 of the retro-gaming magazine is available in English and Italian, comparing classic games across platforms and featuring Amiga reviews of Grand Slam and the Supra 28 Turbo accelerator.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00154-EN.html",
+    "link": "https://www.indieretronews.com/2026/11/tyrian-legendary-dos-scrolling-shooter.html",
     "category": "Retro Computing",
-    "published": "2026-11-25T12:14:00+01:00"
+    "published": "2026-11-27T13:13:00Z"
   },
   {
-    "title": "Introducing Swatch Offers Winter Whimsy With The MoonSwatch Mission to Earthphase Silver Snowflake",
-    "source": "Hodinkee",
-    "extract": "Swatch's latest limited MoonSwatch pairs a black Bioceramic case with a silver-engraved, individually unique snowflake on its patented Earthphase display; it goes on sale worldwide on 27 November.",
-    "image": "https://hodinkee.imgix.net/uploads/images/1795597280-43ddd0759d944dc087a3b1064a42da21/fa4c2f0b531aa6691ec348520175dcb3?auto=format&fit=max&fm=jpg&ixlib=rails-1.1.0&q=55&usm=12&w=1400",
-    "link": "https://www.hodinkee.com/articles/swatch-offers-winter-whimsy-with-the-moonswatch-mission-to-earthphase-silver-snowflake",
-    "category": "Watches",
-    "published": "2026-11-25T04:10:16-05:00"
+    "title": "Wizonk! Plus - Creeping Me Out Hex Night creator 'Mixel' releases a new Amiga arena game!",
+    "source": "Indie Retro News",
+    "extract": "Mixelslab has released Wizonk! Plus, an expanded Amiga edition of Wizonk! Magic Arena. The colourful arcade game turns a wizarding fortress into a monster-filled arena as players fight to become Master Mage.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/11/wizonk-plus-creeping-me-out-hex-night.html",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-28T09:51:00Z"
+  },
+  {
+    "title": "Moon Patrol 64 - Arcade classic gets another version for the C64 and this time by AI/Realite-Games",
+    "source": "Indie Retro News",
+    "extract": "Realite Games has released an unofficial Commodore 64 port of Irem’s 1982 Moon Patrol, with animated buggy wheels, layered scrolling, dual-direction firing and SID sound effects.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/11/moon-patrol-64-arcade-classic-gets.html",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T21:45:00Z"
+  },
+  {
+    "title": "Command & Conquer - Westwood's hit strategy game for the Atari ST looks rather impressive in this 1.0 release!",
+    "source": "Indie Retro News",
+    "extract": "Developer indyjo’s 1.0 port brings Westwood’s 1995 PC strategy game to the Atari ST, adapting its VGA artwork and complex battlefield to the machine’s 16-colour display through careful palette reduction.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/11/command-conquer-westwoods-hit-strategy.html",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T20:31:00Z"
+  },
+  {
+    "title": "FASTER - A super-fast and silky-smooth racing game for the Atari STE by Jonathan Thomas gets an Amiga version!",
+    "source": "Indie Retro News",
+    "extract": "Jonathan Thomas has ported FASTER from the Atari STE to the Amiga, bringing its stripped-back, 1980s-style arcade racing to another classic platform. The release is accompanied by gameplay footage.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/11/faster-super-fast-and-silky-smooth.html",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T13:29:00Z"
+  },
+  {
+    "title": "Vroom - A brilliant Amiga racer from the 90's gets a performance boost via Vesuri",
+    "source": "Indie Retro News",
+    "extract": "Vesuri’s Vroom Enhanced update reworks the 1991 Amiga racer for expanded hardware, improving performance in a title originally released for the Atari ST, Amiga and MS-DOS.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/11/vroom-brilliant-amiga-racer-from-90s.html",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T12:55:00Z"
+  },
+  {
+    "title": "Amiga RE Kit 1.2.1 adds clearer trace diagnostics and output captures",
+    "source": "GitHub",
+    "extract": "The Amiga reverse-engineering toolkit’s 1.2.1 update distinguishes missed breakpoints from runs that stop early, saves the end-state capture beside traces, and brings its test suite to 2,900 tests.",
+    "image": "https://raw.githubusercontent.com/smikes75/amiga-re-kit/d8b1343a03529b06dd729111df3c39f3cd01b396/docs/img/og.png",
+    "link": "https://github.com/smikes75/amiga-re-kit/commit/d8b1343a03529b06dd729111df3c39f3cd01b396",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T20:14:43Z"
+  },
+  {
+    "title": "PSP2DC 1.0.1 fixes Dreamcast memory-card reads for homebrew",
+    "source": "GitHub",
+    "extract": "PSP2DC turns a PSP-1000 into a Dreamcast controller, VMU, memory card and keyboard through an RP2040-Zero adapter. Version 1.0.1 fixes block-read compatibility for KallistiOS homebrew and corrects the adapter’s idle-light behaviour after saves.",
+    "image": null,
+    "link": "https://github.com/pleft/PSP2DC/releases/tag/v1.0.1",
+    "category": "Retro Computing Projects",
+    "published": "2026-11-27T20:02:22Z"
+  },
+  {
+    "title": "Children’s and teens roundup – the best new picture books and novels",
+    "source": "The Guardian",
+    "extract": "The Guardian’s latest children’s and YA roundup includes dark folkloric fantasy A Scrap of Moss and Magick, Sue Lynn Tan’s dragon-magic fantasy For Ever More, and other new illustrated adventures for younger readers.",
+    "image": "https://i.guim.co.uk/img/media/a64c849c4b84626d8804d10a962cc9dc9fce9e7b/678_42_1282_1026/master/1282.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+    "category": "Books",
+    "published": "2026-11-27T07:00:00-05:00"
+  },
+  {
+    "title": "Try these long novels for size",
+    "source": "The Guardian",
+    "extract": "Readers recommend substantial fiction including Thomas Pynchon’s Against the Day and Shadow Ticket, Stephen King’s The Dead Zone, Tolstoy’s War and Peace and Allan Gurganus’s Civil War novel.",
+    "image": "https://i.guim.co.uk/img/media/56415b721d7f82b6c9ef35220cba117c55b0ef8d/204_0_2303_1842/master/2303.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/books/2026/nov/27/try-these-long-novels-for-size",
+    "category": "Books",
+    "published": "2026-11-27T12:25:00-05:00"
+  },
+  {
+    "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+    "source": "The Guardian",
+    "extract": "A century after Christie’s 11-day disappearance, the feature examines her enduring appeal alongside a British Library exhibition, Lucy Foley’s new authorised Miss Marple novel and the BBC’s forthcoming young Poirot series.",
+    "image": "https://i.guim.co.uk/img/media/ad5007ee9906a406649c2e1cc26b4b2d2aef75b0/5_0_4670_3736/master/4670.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+    "category": "Books",
+    "published": "2026-11-28T04:00:00-05:00"
+  },
+  {
+    "title": "A Ghost Story for Christmas: The Bride’s Chamber review – Mark Gatiss just made his best spooky festive tale yet",
+    "source": "The Guardian",
+    "extract": "Mark Gatiss’s ninth Christmas ghost story adapts a 1857 Charles Dickens tale, with Martin Freeman as a Dickens-like writer and Jim Broadbent as the ghost. The Guardian praises its playful, genuinely frightening supernatural finale.",
+    "image": "https://i.guim.co.uk/img/media/fe54ce842357036fb526b63895bf00202dd99d45/510_67_3456_2765/master/3456.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/nov/27/a-ghost-story-for-christmas-the-brides-chamber-review-mark-gatiss-bbc",
+    "category": "Entertainment",
+    "published": "2026-11-27T11:01:00+01:00"
+  },
+  {
+    "title": "Pride and Prejudice to Trinity: the seven best shows to stream this week",
+    "source": "The Guardian",
+    "extract": "The week’s picks include Netflix’s new Pride and Prejudice adaptation, Jed Mercurio’s naval conspiracy thriller Trinity, the final season of supernatural thriller The Devil’s Hour, and other new comedy and documentary series.",
+    "image": "https://i.guim.co.uk/img/media/9ce695554c1c9df1e526d40a6fe8d27794a38a5c/1519_682_7157_5730/master/7157.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/nov/27/the-seven-best-shows-to-stream-this-week",
+    "category": "Entertainment",
+    "published": "2026-11-27T08:00:00+01:00"
+  },
+  {
+    "title": "Sunrise on the Reaping: the new Hunger Games film is a gen Z call to action – critics have missed the point",
+    "source": "The Guardian",
+    "extract": "Rafqa Touma argues that the new Hunger Games prequel’s dystopian YA themes still resonate, connecting its portrayal of propaganda, inequality and resistance with the franchise’s real-world cultural impact.",
+    "image": "https://i.guim.co.uk/img/media/fbb125058ee758d16b2182331552f95af8246b8c/49_0_2906_2000/master/2906.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/new-hunger-games-sunrise-on-the-reaping-a-gen-z-call-to-action",
+    "category": "Entertainment",
+    "published": "2026-11-27T09:00:00-05:00"
   }
 ]
