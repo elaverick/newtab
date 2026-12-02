@@ -1,434 +1,227 @@
 [
   {
-    "title": "McLaren Sues Gordon Murray Over F1-Alike S1",
-    "source": "Road & Track",
-    "extract": "McLaren has filed an intellectual-property claim in England against Gordon Murray Automotive and GMSV, arguing the three-seat S1 is too close in design to the original F1.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/8a2498bf-606e-44d2-8feb-ba24d4d3ba96.jpg?crop=0.689xw%3A0.62xh%3B0.15xw%2C0.199xh&resize=640%3A%2A",
-    "link": "https://www.roadandtrack.com/news/a74561518/mclaren-sues-gordon-murray-over-f1-alike-s1/",
-    "category": "Automotive",
-    "published": "2026-11-30T05:28:00-05:00"
-  },
-  {
-    "title": "A Grand Tourer, Race Specs, and Combustion Engines Are All in Lamborghini’s Future",
-    "source": "Car and Driver via Yahoo Autos",
-    "extract": "Lamborghini says a two-door 2+2 GT with plug-in-hybrid power is missing from its range, while combustion engines will remain central to its future cars.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/img-3955-64e0d984d3839.jpg?crop=1xw%3A0.844xh%3B0xw%2C0.095xh&resize=980%3A%2A",
-    "link": "https://autos.yahoo.com/new-vehicles-and-reviews/articles/grand-tourer-race-specs-combustion-145015662.html",
-    "category": "Automotive",
-    "published": "2026-11-30T14:50:00Z"
-  },
-  {
-    "title": "Volkswagen Is Bringing Back the Manual Golf GTI, but There’s a Catch",
-    "source": "Car and Driver via Yahoo Autos",
-    "extract": "The GTI 1976 brings back a six-speed manual for the model’s 50th anniversary, with 320 hp and a 1,976-car European-only run.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/16f7c941-cf56-4cb3-88ef-56a1aff8d3ff.jpg?crop=0.674xw%3A0.569xh%3B0.174xw%2C0.33xh&resize=640%3A%2A",
-    "link": "https://autos.yahoo.com/new-vehicles-and-reviews/articles/volkswagen-bringing-back-manual-golf-154814686.html",
-    "category": "Automotive",
-    "published": "2026-11-30T15:48:00Z"
-  },
-  {
-    "title": "Steve McQueen’s Porsche 917K Gulf Racer Is Heading To Auction In 2027",
-    "source": "Motor1.com",
-    "extract": "The 917K chassis 917-022, used by McQueen in the film Le Mans, heads to Mecum’s January 2027 sale with its original flat-12 and a 2024 restoration.",
-    "image": "https://cdn.motor1.com/images/mgl/VzbjzB/s3/porsche-917k-1970-telaio-917-022.jpg",
-    "link": "https://www.motor1.com/news/817153/porsche-917-steve-mcqueen-auction/",
-    "category": "Automotive",
-    "published": "2026-11-30T03:12:00-05:00"
-  },
-  {
-    "title": "Novitec gives the Ferrari 296 Speciale a gold-plated exhaust",
-    "source": "CompleteCar.ie",
-    "extract": "Novitec’s 880hp 296 Speciale package adds an Inconel exhaust with optional 999-fine gold plating, plus carbon trim and revised suspension.",
-    "image": "https://www.completecar.ie/img/news-in-brief/collections/nib-352954088743-10574bef47d17ebbc50a4ef196d32458/10-NOVITEC-F96Spec-Pic10.jpg",
-    "link": "https://www.completecar.ie/news-in-brief/298/novitec-gives-the-ferrari-296-speciale-a-gold-plated-exhaust",
-    "category": "Automotive",
-    "published": "2026-11-30T11:42:00+00:00"
-  },
-  {
-    "title": "New 2031hp Hennessey Venom F5: Stig Laps! | 4K",
-    "source": "Top Gear",
-    "extract": "Top Gear’s Stig takes Hennessey’s 2,031hp Venom F5 around Dunsfold, adding an extreme V8 hypercar to the show’s track-test leaderboard.",
-    "image": null,
-    "link": "https://www.youtube.com/watch?v=EWA8ekxU3qk",
-    "category": "Automotive",
-    "published": "2026-11-29T18:40:00+00:00"
-  },
-  {
-    "title": "AWS gives itself a kick in the PaaS by adding agents for easier deployments",
-    "source": "The Register",
-    "extract": "AWS adds agent skills to Amplify so coding agents can create, configure and deploy full-stack apps through its managed platform, including hosting, CDN and security setup.",
-    "image": null,
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-a-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+    "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+    "source": "Reuters",
+    "extract": "Thales Alenia Space and Cisco have partnered to design orbital computing infrastructure for AI processing, aiming for initial in-orbit capability by 2030. The concept combines Cisco networking and security with Thales space systems and solar-powered compute.",
+    "image": "https://www.reuters.com/resizer/v2/JLDVE27AKROBFLTWXI36FOQG6A.jpg?auth=4b7fdb4b1485fbd24afdbc26ff2f68cd831e3d2cc15f1e5042ca449ea533708f&quality=80&width=1920",
+    "link": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/",
     "category": "Technology",
-    "published": "2026-12-01T05:51:00Z"
+    "published": "2026-12-02T06:33:00Z"
   },
   {
-    "title": "Microsoft keeps Agent Framework offline after malware mess",
-    "source": "The Register",
-    "extract": "Microsoft has kept its Agent Framework packages offline after malicious PyPI releases 1.26.1 and 1.26.2 were found stealing credentials; affected environments need remediation.",
-    "image": null,
-    "link": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
-    "category": "Technology",
-    "published": "2026-11-30T14:45:00Z"
-  },
-  {
-    "title": "For their next big CPU, Nuvacore’s founders are putting the ISA on the back burner",
-    "source": "The Register",
-    "extract": "Nuvacore, founded by veterans of Apple, Nuvia and Qualcomm, has raised $200 million to build CPU cores designed to target multiple instruction-set architectures.",
-    "image": null,
-    "link": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515",
-    "category": "Technology",
-    "published": "2026-11-30T23:07:00Z"
-  },
-  {
-    "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
-    "source": "The Register",
-    "extract": "Nvidia plans to require non-US cloud providers to use Fleet Intelligence for GPU inventory tracking and attestation, tightening visibility amid export-control concerns.",
-    "image": null,
-    "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-    "category": "Technology",
-    "published": "2026-11-30T19:58:00Z"
-  },
-  {
-    "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
-    "source": "The Register",
-    "extract": "Anthropic’s lattice-cryptography work describes a theoretical attack on post-quantum encryption, but the computational cost remains far beyond practical reach.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
-    "category": "Technology",
-    "published": "2026-12-01T04:19:00Z"
-  },
-  {
-    "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-    "source": "The Register",
-    "extract": "Ministers say an AI-assisted cyberattack caused the DWP benefits-system outage; the government has ordered three reviews while recovery work continues.",
-    "image": null,
-    "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-    "category": "Technology",
-    "published": "2026-12-01T11:00:00Z"
-  },
-  {
-    "title": "Raspberry Pi moves to daily OS images in the name of security",
-    "source": "The Register",
-    "extract": "Raspberry Pi OS is moving to daily image builds, and the standard desktop image drops its preinstalled browser so users choose Chromium or Firefox at first boot.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-    "category": "Technology",
-    "published": "2026-12-01T14:02:00Z"
-  },
-  {
-    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-    "source": "The Register",
-    "extract": "Researchers found malware authors using Blind LLM Agents, a tool designed to frustrate AI-assisted reverse engineering, to obfuscate binaries and hinder analysis.",
-    "image": null,
-    "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-    "category": "Technology",
-    "published": "2026-11-30T20:32:00Z"
-  },
-  {
-    "title": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
+    "title": "Steam On Linux Use Back Above 4% During November 2026",
     "source": "Phoronix",
-    "extract": "A missed LLVM optimization made code for AMD Bulldozer processors run about three times slower; a patch restores 128-bit vectorization and improves multithreaded performance.",
-    "image": "https://www.phoronix.net/image.php?id=amd_fx8150_overclocking&image=amd_fx8150oc_cpu_med",
-    "link": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt",
+    "extract": "Valve's November 2026 Hardware Survey puts Linux at 4.19% of Steam users, up 0.23 percentage points month on month. SteamOS also rose sharply within the Linux share, overtaking CachyOS in the distribution breakdown.",
+    "image": "https://www.phoronix.com/assets/categories/valve.webp",
+    "link": "https://www.phoronix.com/news/Steam-Survey-November-2026",
     "category": "Technology",
-    "published": "2026-11-30T05:54:00-05:00"
+    "published": "2026-12-01T20:21:00-05:00"
   },
   {
-    "title": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
-    "source": "Phoronix",
-    "extract": "Linux 7.5 is set to add a low-memory slab allocator boot option that reduces overhead on extremely constrained systems, with trade-offs for SMP scalability.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=linux_slab_tiny",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Slab-Tiny",
+    "title": "mysql2 Vulnerability Can Expose Data in Some Node.js Apps",
+    "source": "LinuxSecurity.com",
+    "extract": "A mysql2 vulnerability can let crafted input retrieve or alter database records when certain connection settings and query methods are used. The initial fix is in mysql2 3.25.0; affected Node.js applications should check their configuration and update.",
+    "image": "https://linuxsecurity.com/images/gen/mysql2-vulnerability-nodejs-apps-esm-h446.webp",
+    "link": "https://linuxsecurity.com/news/security-vulnerabilities/mysql2-vulnerability-nodejs-apps",
     "category": "Technology",
-    "published": "2026-11-30T06:23:00-05:00"
+    "published": "2026-12-01T16:49:00-05:00"
   },
   {
-    "title": "Linux 7.5 On Track For Landing Initial Tenstorrent Atlantis Platform Support",
+    "title": "Debian Expands Its AI Inference Portal",
     "source": "Phoronix",
-    "extract": "Device-tree patches for Tenstorrent’s eight-core RISC-V Atlantis platform have entered the Linux 7.5 staging tree, bringing initial upstream support.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=tenstorrent_atlantis_1_med",
-    "link": "https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT",
+    "extract": "Debian has added Inferact, founded by vLLM's creators and maintainers, as a second sponsor of its developer inference portal. It contributes free access to Kimi K3.1, MiniMax M3 Flash and DeepSeek V4.1 Flash with a zero-data-retention guarantee.",
+    "image": "https://www.phoronix.com/assets/categories/debian.webp",
+    "link": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
     "category": "Technology",
-    "published": "2026-11-30T08:46:00-05:00"
+    "published": "2026-12-01T16:43:00-05:00"
   },
   {
-    "title": "Git 2.98-rc0 Released In Nearing The Long Anticipated Git 3.0",
-    "source": "Phoronix",
-    "extract": "Git 2.98-rc0 begins the release-candidate cycle ahead of the long-anticipated Git 3.0 milestone.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=git_298_rc0_med",
-    "link": "https://www.phoronix.com/news/Git-2.98-rc0",
+    "title": "RabbitMQ OAuth2 Vulnerability Can Expose Messages and Admin Controls",
+    "source": "LinuxSecurity.com",
+    "extract": "A RabbitMQ OAuth2 flaw can let an unauthenticated attacker obtain a token and potentially access messages or administrative controls, depending on its permissions. RabbitMQ has published fixes; operators should verify affected deployments and patch.",
+    "image": "https://linuxsecurity.com/images/gen/general-esm-h446.webp",
+    "link": "https://linuxsecurity.com/news/server-security/rabbitmq-oauth2-vulnerability-management-access",
     "category": "Technology",
-    "published": "2026-11-30T12:39:00-05:00"
+    "published": "2026-12-01T16:36:00-05:00"
   },
   {
-    "title": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
-    "source": "Phoronix",
-    "extract": "FreeRDP 3.34 adds experimental AV2 and HEVC codecs, UDP server support and a Wayland shadow server, alongside security and stability fixes.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=freerdp_med",
-    "link": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
+    "title": "Proxmox and TrueNAS Partner on Native Storage Integration",
+    "source": "Linuxiac",
+    "extract": "Proxmox and TrueNAS have formalised a partnership for native OpenZFS shared-storage integration in Proxmox VE, aiming to simplify provisioning and management of TrueNAS-backed storage from the virtualisation platform.",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossy%2Bret_img%2Bto_auto/linuxiac.com/wp-content/uploads/2026/12/proxmox-truenas-provider-1024x576.jpg",
+    "link": "https://linuxiac.com/proxmox-and-truenas-partner-on-native-storage-integration/",
     "category": "Technology",
-    "published": "2026-11-30T07:57:00-05:00"
+    "published": "2026-12-01T16:41:00Z"
   },
   {
-    "title": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
+    "title": "KDE Linux Improves Its /etc Handling",
     "source": "Phoronix",
-    "extract": "Linux 5.10 and 5.15 LTS have reached end of life; maintainers warn that security fixes will stop, leaving users to migrate to supported kernel branches.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=lts_chart",
-    "link": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
+    "extract": "KDE Linux has moved its factory /etc tree to a read-only mount with a writable overlay, replacing the previous synchronisation approach. The change is intended to stop services being unexpectedly disabled or failing to stay enabled.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=kde_linux_slideshow_med",
+    "link": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
     "category": "Technology",
-    "published": "2026-12-01T06:30:00-05:00"
+    "published": "2026-12-01T14:21:00-05:00"
   },
   {
-    "title": "Omarchy 4.6-rc2 Now Encrypts All New Installs",
-    "source": "Phoronix",
-    "extract": "Omarchy 4.6-rc2 enables full-disk encryption by default for new installs and adds systemd-boot integration alongside boot and gaming improvements.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=omarchy_46_1",
-    "link": "https://www.phoronix.com/news/Omarchy-4.6-rc2",
+    "title": "Cutefish Linux Makes Running macOS Apps a Reality",
+    "source": "Linuxiac",
+    "extract": "Cutefish has made its Reef macOS compatibility layer available on Linux, alongside fingerprint unlocking, new desktop applications and a redesigned Dock. It is an unusual cross-platform compatibility project rather than a routine desktop release.",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossy%2Bret_img%2Bto_auto/linuxiac.com/wp-content/uploads/2026/12/cutefish-december-2026-1024x576.jpg",
+    "link": "https://linuxiac.com/cutefish-linux-makes-running-macos-apps-a-reality/",
     "category": "Technology",
-    "published": "2026-11-30T20:36:00-05:00"
+    "published": "2026-12-01T16:07:00Z"
   },
   {
-    "title": "Linux PCIe Initialization ~20% Faster At Boot With Pending Patch",
-    "source": "Phoronix",
-    "extract": "A pending kernel patch removes redundant PCIe initialization work and cuts PCIe setup time at boot by roughly 20% in the reported tests.",
+    "title": "ATO 2026: The State of Open Source AI",
+    "source": "Open Source Initiative",
+    "extract": "OSI's 2026 open-source AI session analysed metadata from roughly three million Hugging Face models. It found that most lack clear licensing information and that a small group of models accounts for a disproportionate share of downloads, raising questions about what 'open' means beyond weights.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG",
+    "link": "https://opensource.org/blog/ato-2026-the-state-of-open-source-ai",
     "category": "Technology",
-    "published": "2026-12-01T06:13:00-05:00"
+    "published": "2026-12-01T15:17:00Z"
   },
   {
-    "title": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
+    "title": "OpenSSL 4.1.1 Released with Fixes for 16 Security Vulnerabilities",
+    "source": "Linuxiac",
+    "extract": "OpenSSL 4.1.1 patches 16 security vulnerabilities, including server-name verification bypass, buffer-overflow and denial-of-service issues. The release is relevant to developers and operators shipping TLS-enabled services and libraries.",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossy%2Bret_img%2Bto_auto/linuxiac.com/wp-content/uploads/2026/12/openssl411-1024x576.jpg",
+    "link": "https://linuxiac.com/openssl-4-1-1-released-with-fixes-for-16-security-vulnerabilities/",
+    "category": "Technology",
+    "published": "2026-12-01T14:45:00Z"
+  },
+  {
+    "title": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
     "source": "Phoronix",
-    "extract": "New device-tree patches bring the Android-based Razer Edge closer to mainline Linux support, covering its Snapdragon platform and core peripherals.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=razer_edge",
-    "link": "https://www.phoronix.com/news/Razer-Edge-Linux-Patches",
+    "extract": "Linux 7.5 is set to gain an in-kernel QUIC implementation, allowing kernel subsystems and services such as SMB, NFS, Samba and curl's HTTP/3 path to use lower-overhead encrypted transport. The initial code has entered net-next.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=in_kernel_quic",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
     "category": "Technology",
-    "published": "2026-11-30T06:09:00-05:00"
+    "published": "2026-12-01T09:16:00-05:00"
   },
   {
-    "title": "The computer that brought business into the digital age turns 75",
-    "source": "The Register",
-    "extract": "The 75th anniversary of LEO I revisits the Lyons Electronic Office, which pioneered commercial data processing and helped bring computing into everyday business operations.",
-    "image": "https://image.theregister.com/202529.webp?format=jpg&height=548&imageId=202529&width=960&x=0.00&y=0.00",
-    "link": "https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314",
+    "title": "Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems",
+    "source": "Phoronix",
+    "extract": "Canonical has published experimental Ubuntu Concept ISOs for NVIDIA RTX Spark systems, with a tuned kernel, drivers and packages. The image is based on Ubuntu 26.04 LTS and is a step towards ARM hardware certification.",
+    "image": "https://www.phoronix.com/assets/categories/ubuntu.webp",
+    "link": "https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark",
+    "category": "Technology",
+    "published": "2026-12-01T09:01:00-05:00"
+  },
+  {
+    "title": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
+    "source": "Phoronix",
+    "extract": "CUDA-Oxide 0.5 adds preview compile-time verification of GPU kernels using Lean 4, checking memory bounds, race freedom, barrier uniformity and asynchronous hardware invariants. It also brings native Windows compilation and OptiX/RTX shader support.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=cuda_oxide",
+    "link": "https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5",
+    "category": "Technology",
+    "published": "2026-12-01T08:09:00-05:00"
+  },
+  {
+    "title": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
+    "source": "Phoronix",
+    "extract": "New AVX2 optimisations from Google engineer Eric Biggers are queued for Linux 7.5, improving SHA-512 hashing on AMD and Intel processors that support AVX2. The work extends recent x86 crypto performance improvements beyond AVX-512.",
+    "image": "https://www.phoronix.net/image.php?id=amd-ryzen-9950x-9900x&image=amd_ryzen9900_3_med",
+    "link": "https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2",
+    "category": "Technology",
+    "published": "2026-12-01T06:23:00-05:00"
+  },
+  {
+    "title": "KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes",
+    "source": "Phoronix",
+    "extract": "Plasma 6.8.4 is a bug-fix release focused on Wayland and stability, including KWin fixes after GPU resets and login crashes, plus fixes in device notifications and Discover's Flatpak handling.",
+    "image": "https://www.phoronix.com/assets/categories/kde.webp",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released",
+    "category": "Technology",
+    "published": "2026-12-01T05:58:00-05:00"
+  },
+  {
+    "title": "Miracle-WM 0.12 Introduces Official Support For Rust-Based Wobbly Windows",
+    "source": "Phoronix",
+    "extract": "Miracle-WM 0.12 adds official support for a Rust-based wobbly-windows plugin, enabled by per-window geometry shaders in the Mir-based Wayland compositor. It revives a classic Compiz-era desktop effect with a modern compositor architecture.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=miracle_wobbly_windows",
+    "link": "https://www.phoronix.com/news/Miracle-WM-0.12",
+    "category": "Technology",
+    "published": "2026-11-30T16:49:00-05:00"
+  },
+  {
+    "title": "Slax 2026.12 Portable Linux Distro Adds System Snapshots",
+    "source": "Linuxiac",
+    "extract": "Slax 2026.12 adds system snapshots and individual-file recovery, plus a graphical installer, desktop improvements and broader hardware support. It continues the distribution's focus on a portable Linux environment.",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossy%2Bret_img%2Bto_auto/linuxiac.com/wp-content/uploads/2026/11/slax202612-1024x576.jpg",
+    "link": "https://linuxiac.com/slax-2026-12-portable-linux-distro-adds-system-snapshots/",
+    "category": "Technology",
+    "published": "2026-11-30T23:39:00Z"
+  },
+  {
+    "title": "React Native JWT Flaw Fixed in Open-Source Android Library",
+    "source": "LinuxSecurity.com",
+    "extract": "The Android decode path in react-native-pure-jwt accepted unsigned alg:none tokens as verified, allowing forged identity or privilege claims in apps that trusted them. Version 3.1.1 requires signed JWS validation; iOS is unaffected.",
+    "image": "https://linuxsecurity.com/images/gen/articles/1200x667/react-native-pure-jwt-android-security-fix-esm-h446.webp",
+    "link": "https://linuxsecurity.com/news/security-vulnerabilities/react-native-pure-jwt-android-security-fix",
+    "category": "Technology",
+    "published": "2026-11-30T12:05:00-05:00"
+  },
+  {
+    "title": "NFS Server Security: How to Respond to the NFS2ROOT Linux Flaw",
+    "source": "LinuxSecurity.com",
+    "extract": "A Linux kernel NFS-server flaw can corrupt kernel memory before authentication and has been demonstrated to provide root access to an exposed server. The article outlines affected deployments, mitigations and how to verify the patch.",
+    "image": "https://linuxsecurity.com/images/gen/articles/1200x667/nfs-server-security-nfs2root-esm-h446.webp",
+    "link": "https://linuxsecurity.com/news/server-security/nfs-server-security-nfs2root",
+    "category": "Technology",
+    "published": "2026-11-30T11:21:00-05:00"
+  },
+  {
+    "title": "openSUSE to get SUSEID Login",
+    "source": "openSUSE News",
+    "extract": "openSUSE plans to unify service authentication through SUSEID, adding single sign-on, MFA and passkeys while retaining existing credentials. The public OpenID 2.0 provider will be retired, affecting third-party sites that currently use 'Log in with openSUSE'.",
+    "image": null,
+    "link": "https://news.opensuse.org/2026/11/30/os-to-get-new-login/",
+    "category": "Technology",
+    "published": "2026-11-30T09:00:00Z"
+  },
+  {
+    "title": "OutRun PETSCII looks rather unique on the C64!",
+    "source": "Indie Retro News",
+    "extract": "A newly released Commodore 64 take on OutRun renders the arcade racer in PETSCII/CBM ASCII, giving the familiar 1980s game a distinctive text-character aesthetic. It is a fresh homebrew experiment for the original platform.",
+    "image": null,
+    "link": "https://www.indieretronews.com/2026/12/outrun-petscii-looks-rather-unique-on.html",
     "category": "Retro Computing",
-    "published": "2026-11-30T13:13:00Z"
+    "published": "2026-12-01T17:14:00Z"
   },
   {
-    "title": "AmigaOS 4: WebKit browser Quasar 0.9.2 beta",
-    "source": "Amiga News",
-    "extract": "Quasar 0.9.2 beta brings faster JavaScript, WebAssembly JIT, smoother video, Web Audio and better downloads to the WebKit-based AmigaOS 4.1 browser.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00176-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-29T20:49:00+01:00"
-  },
-  {
-    "title": "Amiga emulator for macOS: Amiga the Emu 1.4.37",
-    "source": "Amiga News",
-    "extract": "Amiga the Emu is a native macOS emulator for Apple Silicon and Intel, with OCS/ECS/AGA support, Action Replay tools and flux-image support.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00178-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-30T22:19:00+01:00"
-  },
-  {
-    "title": "Amiga emulator: CopperScreen 1.2.1 for Windows, macOS and Linux",
-    "source": "Amiga News",
-    "extract": "CopperScreen is a cross-platform Amiga emulator built around its own 68k core and hardware model, with a headless runner for automated compatibility and regression testing.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00179-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-30T22:33:00+01:00"
-  },
-  {
-    "title": "Web browser: Velox 0.1.6",
-    "source": "Amiga News",
-    "extract": "Velox 0.1.6 advances a lightweight AmigaOS 3.x browser written in 68k assembly, with modern CSS layout support and TLS via AmiSSL or a network proxy.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-11-00181-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-30T22:55:00+01:00"
-  },
-  {
-    "title": "Amiga emulator in Rust: Copperline 1.3.0 (WebApp, macOS and Windows)",
-    "source": "Amiga News",
-    "extract": "Copperline 1.3.0 adds emulation for a DeMoN-II Freezer cartridge, improves its IDE debugger and extends its Video Toaster/Video Flyer and Amiga 2000 support.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-12-00003-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-01T10:34:00+01:00"
-  },
-  {
-    "title": "Amiga emulator for macOS: vAmiga v5.1",
-    "source": "Amiga News",
-    "extract": "vAmiga 5.1 adds bug fixes and an experimental MCP server to Dirk Hoffmann’s macOS Amiga emulator.",
-    "image": null,
-    "link": "https://www.amiga-news.de/en/news/AN-2026-12-00004-EN.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-01T10:45:00+01:00"
-  },
-  {
-    "title": "Sparky Dave – An Amiga AGA Super Mario Bros by ChrisFranklyn is in development",
+    "title": "DECK C - A sci-fi dungeon crawler for the C64 by Nordischsound that doesn't look like AI SLOP! {WIP}",
     "source": "Indie Retro News",
-    "extract": "ChrisFranklyn is developing an AGA Amiga platformer inspired by Super Mario Bros in AmiBlitz, using LLMs as coding assistants while building the engine and assets himself.",
+    "extract": "DECK C is an in-development sci-fi horror dungeon crawler for the Commodore 64. The early concept drops the player into a failing space station, with an automap, an overheating pulse rifle and enemies that react to footsteps and airlocks.",
     "image": null,
-    "link": "https://www.indieretronews.com/2026/11/sparky-dave-amiga-aga-super-mario-bros.html?m=0",
+    "link": "https://www.indieretronews.com/2026/12/deck-c-sci-fi-dungeon-crawler-for-c64.html",
     "category": "Retro Computing Projects",
-    "published": "2026-11-29T15:37:00Z"
+    "published": "2026-12-01T17:28:00Z"
   },
   {
-    "title": "Green Scapes! – A charming Speccy 48K game by YRISOFT",
-    "source": "Indie Retro News",
-    "extract": "YRISOFT’s new ZX Spectrum 48K platformer sends a small creature through a sewer maze, with nine lives and a compact ZXS Maker-built game engine.",
-    "image": null,
-    "link": "https://www.indieretronews.com/2026/11/green-scapes-charming-speccy-48k-game.html",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-30T19:19:00Z"
-  },
-  {
-    "title": "Sixgun Sully brings a Wild West chase to the Commodore 64",
-    "source": "Kicks & Grips",
-    "extract": "mmethodz’s C64 platformer packs eight stages, two bosses, three bonus rounds and 16 SID tunes into a one-disk Wild West adventure.",
-    "image": null,
-    "link": "https://kicksandgrips.com/news/sixgun-sully-brings-a-wild-west-chase-to-the-commodore-64",
-    "category": "Retro Computing Projects",
-    "published": "2026-11-30T20:12:00Z"
-  },
-  {
-    "title": "The $32 Billion Hunt for Rare Rolexes Is Moving to Reddit",
-    "source": "Bloomberg via Mint",
-    "extract": "Bloomberg examines how collectors are using Reddit and other social platforms to find scarce Rolex references, while navigating authenticity and condition risks in the expanding second-hand market.",
-    "image": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/news4_1733464472752_1733464484649.jpg",
-    "link": "https://www.livemint.com/news/the-32-billion-hunt-for-rare-rolexes-is-moving-to-reddit/amp-11796023344978.html",
-    "category": "Watches",
-    "published": "2026-11-30T12:52:00+05:30"
-  },
-  {
-    "title": "Panerai Opens the Movement of Luna Rossa for the First Time",
-    "source": "ATELIER MB",
-    "extract": "Panerai’s 30-piece Luminor Luna Rossa GMT Experience Edition is its first openworked Luminor, with a 44mm Carbotech case and 341-part P.4001/S skeleton calibre offering 72 hours.",
-    "image": "https://www.ateliermbent.com/assets/img/panerai-luminor-luna-rossa-gmt-pam01464-01.jpg",
-    "link": "https://www.ateliermbent.com/en/article/panerai-luminor-luna-rossa-gmt-pam01464/",
-    "category": "Watches",
-    "published": "2026-11-30T17:10:00+09:00"
-  },
-  {
-    "title": "Grand Seiko Sells This Watch by Eligibility, Not Money",
-    "source": "ATELIER MB",
-    "extract": "The SBGY045 GS9 Club edition uses the hand-wound Spring Drive 9R31 with a 72-hour reserve and is limited to 600; allocation is by lottery for existing owners.",
-    "image": "https://www.ateliermbent.com/assets/img/grand-seiko-sbgy045-gs9-club-01.jpg",
-    "link": "https://www.ateliermbent.com/en/article/grand-seiko-sbgy045-gs9-club/",
-    "category": "Watches",
-    "published": "2026-11-30T06:40:00+09:00"
-  },
-  {
-    "title": "Bremont Puts a Perpetual Calendar Inside a Space Watch",
-    "source": "ATELIER MB",
-    "extract": "Bremont’s Supernova Perpetual Calendar GMT Monopusher pairs a 41mm 904L steel case with an Agenhor-developed complication module; only 20 pieces are planned.",
-    "image": "https://www.ateliermbent.com/assets/img/bremont-supernova-perpetual-calendar-gmt-01.jpg",
-    "link": "https://www.ateliermbent.com/en/article/bremont-supernova-perpetual-calendar-gmt/",
-    "category": "Watches",
-    "published": "2026-11-30T07:00:00+09:00"
-  },
-  {
-    "title": "Montblanc Made 821 of Them Because of 1 September 1821",
-    "source": "ATELIER MB",
-    "extract": "Montblanc’s Star Legacy Nicolas Rieussec Chronograph Limited Edition 821 recalls the 1821 inking chronograph, with rotating time discs and the in-house MB R200 automatic calibre.",
-    "image": "https://www.ateliermbent.com/assets/img/montblanc-nicolas-rieussec-43mm-01.jpg",
-    "link": "https://www.ateliermbent.com/en/article/montblanc-nicolas-rieussec-43mm/",
-    "category": "Watches",
-    "published": "2026-11-30T07:20:00+09:00"
-  },
-  {
-    "title": "Five of the best science fiction, fantasy and horror books of 2026",
+    "title": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
     "source": "The Guardian",
-    "extract": "The Guardian’s year-end selection highlights five standout titles across science fiction, fantasy and horror, including China Miéville’s The Rouse and other speculative fiction.",
-    "image": "https://i.guim.co.uk/img/media/57d6d7a1d5a74eb86df7fe02747b89788a414396/0_254_2362_1890/master/2362.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/dec/01/five-of-the-best-science-fiction-fantasy-and-horror-books-of-2026",
+    "extract": "Min Jin Lee, Benjamin Myers and Yiyun Li share books they enjoyed in November, including R.C. Sherriff's 1931-set family-holiday novel and Frederic Raphael's memoir of working with Stanley Kubrick. The roundup offers a mix of historical and literary fiction, memoir and criticism.",
+    "image": "https://i.guim.co.uk/img/media/3e0aac201bde9f7b7f0eec2c9461859e6f7f3a87/0_0_5000_4000/master/5000.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-books-they-enjoyed-in-november",
     "category": "Books",
-    "published": "2026-12-01T14:00:00+01:00"
+    "published": "2026-12-01T16:30:00+01:00"
   },
   {
-    "title": "Five of the best translated fiction of 2026",
-    "source": "The Guardian",
-    "extract": "The Guardian’s translated-fiction picks span Taiwan, Iran, Finland and Germany, offering a varied international shortlist of novels from the year.",
-    "image": "https://i.guim.co.uk/img/media/fc612c54d2b57cb5d7649c1d395567d1a9600a8f/0_0_2953_2362/master/2953.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-translated-fiction-of-2026",
-    "category": "Books",
-    "published": "2026-11-30T13:00:00+01:00"
-  },
-  {
-    "title": "Luke Kennard wins Wodehouse prize for comic fiction with Black Bag",
-    "source": "The Guardian",
-    "extract": "Luke Kennard’s satirical campus novel Black Bag wins the Bollinger Everyman Wodehouse Prize for comic fiction.",
-    "image": "https://i.guim.co.uk/img/media/465cefd154bbaa9a42fe9027d9c3fc24bc505087/0_0_6827_5464/master/6827.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag",
-    "category": "Books",
-    "published": "2026-11-30T20:45:00+01:00"
-  },
-  {
-    "title": "UK government plans to make National Year of Reading a permanent 'National Reading Movement'",
-    "source": "The Guardian",
-    "extract": "Ministers plan to turn the National Year of Reading into a permanent National Reading Movement, with new funding and daily reading-for-pleasure time in schools.",
-    "image": "https://i.guim.co.uk/img/media/ee18f5de15fdd179ea9c839fdd4413a9660d6d38/153_0_4273_3419/master/4273.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project",
-    "category": "Books",
-    "published": "2026-11-30T16:10:00+01:00"
-  },
-  {
-    "title": "The best history and politics books of 2026",
-    "source": "The Guardian",
-    "extract": "The Guardian’s history-and-politics selection includes Ben Macintyre’s espionage title Redwood and Patrick Radden Keefe’s London Falling, alongside major histories of Alexander and wartime Europe.",
-    "image": null,
-    "link": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-    "category": "Books",
-    "published": "2026-12-01T08:00:00+01:00"
-  },
-  {
-    "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
-    "source": "The Guardian",
-    "extract": "The first trailer introduces Ryan Gosling’s new Star Wars character and teases a fresh story set after The Rise of Skywalker, with Amy Adams and Matt Smith also starring.",
-    "image": "https://i.guim.co.uk/img/media/eb5cd0610885c9eba34a99e1fd0e55f6c09c8de8/338_0_1670_1336/master/1670.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+    "title": "Flying cars and film noir collide in Brad Bird's 'Ray Gunn'",
+    "source": "Reuters",
+    "extract": "Brad Bird discusses Ray Gunn, an animated retro-futurist detective story set among flying cars and skyscrapers, blending Streamline Art Deco with classic film noir. The film is due in select US cinemas on December 4 before its Netflix debut on December 18.",
+    "image": "https://www.reuters.com/resizer/v2/CSSIA2HC6JND3HZY7FUAGW7JBE.jpg?auth=2438ca65676ce6d667a08d32da22b5c21638b688a552bc01111324f24e67c7fd&quality=80&width=1920",
+    "link": "https://www.reuters.com/lifestyle/flying-cars-film-noir-collide-brad-birds-ray-gunn-2026-12-01/",
     "category": "Entertainment",
-    "published": "2026-11-30T19:43:00+01:00"
+    "published": "2026-12-01T11:02:00Z"
   },
   {
-    "title": "Avengers: Doomsday Will Have the Highest Stakes of Any Marvel Movie, Russo Brothers Say",
-    "source": "TheWrap",
-    "extract": "The Russo brothers say Doomsday is built around unprecedented stakes and will connect directly to Secret Wars.",
-    "image": "https://www.thewrap.com/wp-content/uploads/2026/11/Avengers-Doomsday.jpg?fit=bounds&height=557&width=990",
-    "link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-opening-highest-stakes-russo-brothers/",
+    "title": "‘Dune 3’ world premiere postponed as L.A. mayor issues shelter-in-place guidance",
+    "source": "Entertainment Weekly",
+    "extract": "The Los Angeles world premiere of Dune: Part Three was postponed by a day after storm-related shelter-in-place guidance. The theatrical release date remains December 18, so the change affects the premiere event rather than the film's release.",
+    "image": "https://ew.com/thmb/96UbLWx7zTiut18-u5S7K0Kebm8%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29%3Aformat%28webp%29/dune-1-e9e3d708ef634c679c97624f56ddc3bc.jpg",
+    "link": "https://ew.com/dune-3-world-premiere-postponed-shelter-in-place-guidance-issued-la-mayor-12290200",
     "category": "Entertainment",
-    "published": "2026-11-30T21:09:00-08:00"
-  },
-  {
-    "title": "Quentin Tarantino Reconsiders Retiring After 10th Film: ‘I’m Not Sure’",
-    "source": "TheWrap",
-    "extract": "Tarantino says he is no longer certain he will retire after his tenth feature, leaving open the possibility of another film after The Adventures of Cliff Booth.",
-    "image": "https://www.thewrap.com/wp-content/uploads/2026/11/Image-61.jpg?fit=bounds&height=557&width=990",
-    "link": "https://www.thewrap.com/creative-content/movies/quentin-tarantino-reconsiders-retiring-after-10th-film-cliff-booth/",
-    "category": "Entertainment",
-    "published": "2026-11-30T17:30:00-08:00"
-  },
-  {
-    "title": "Everything New on Paramount+ in December 2026",
-    "source": "TheWrap",
-    "extract": "Paramount+’s December arrivals include the Frisco King spinoff, a Ghosts holiday special and classic titles such as Beverly Hills Cop and I Love Lucy.",
-    "image": "https://www.thewrap.com/wp-content/uploads/2026/11/frisco-king-samuel-l-jackson.jpg?fit=bounds&height=557&width=990",
-    "link": "https://www.thewrap.com/creative-content/tv-shows/everything-new-on-paramount-december-2026/",
-    "category": "Entertainment",
-    "published": "2026-11-30T16:00:00-08:00"
-  },
-  {
-    "title": "Bill Nighy on making a radio Lord of the Rings: ‘We squelched through a bath of wet newspaper in wellingtons’",
-    "source": "The Guardian",
-    "extract": "The makers of the 1981 BBC radio adaptation revisit its practical sound effects, from wet newspaper for Mount Doom to chains for Orcs, with Bill Nighy recalling his role as Sam.",
-    "image": "https://i.guim.co.uk/img/media/0c5e59b8e7c0eb1ce42f58e94ca78331f5521384/193_858_2344_1874/master/2344.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/culture/2026/nov/30/bill-nighy-radio-lord-of-the-rings-gollum-orcs-gandalf",
-    "category": "Entertainment",
-    "published": "2026-11-30T16:00:00+01:00"
+    "published": "2026-11-30T17:13:00-05:00"
   }
 ]
