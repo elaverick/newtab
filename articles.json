@@ -1,10 +1,119 @@
 [
-  {"title":"Linux Patches Finish Enabling MaxLinear Lightning Mountain","source":"Phoronix","extract":"Linux kernel developers have posted the final patches needed to bring up MaxLinear's Lightning Mountain network processor on the mainline kernel. The former Intel Atom Airmont SoC has no ACPI, BIOS or UEFI and instead boots through U-Boot and Device Tree; the new work was tested on reference hardware after AI-assisted analysis of the downstream code.","image":null,"link":"https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish","category":"Technology","published":"2026-12-02T21:31:00Z"},
-  {"title":"AMD's Lemonade Local AI Server Adds Experimental HRX Loom Backend","source":"Phoronix","extract":"Lemonade 2026.49 adds an experimental backend for AMD's HRX Loom AI runtime, targeting improved local inference performance on recent RDNA 4 GPUs and Strix/Gorgon Halo hardware. The release also adds video generation support and new MCP tools; AMD's example benchmark reports substantially faster prompt processing and token generation than the Llama.cpp backend.","image":"https://www.phoronix.net/image.php?id=2026&image=lemonade_hrx_loom","link":"https://www.phoronix.com/news/Lemonade-2026.49","category":"Technology","published":"2026-12-02T19:11:00Z"},
-  {"title":"Google's Sashiko 0.9.6 Adds First-Class AI Code Review for LLVM and Binutils-GDB","source":"Phoronix","extract":"The open-source Sashiko agentic code-review project now includes first-class review profiles for LLVM/Clang and Binutils-GDB, extending its existing integrations for projects including the Linux kernel, GCC, QEMU and Zephyr. The release also adds Antigravity CLI completions and optional server-sent event streaming for OpenAI and Claude providers.","image":"https://www.phoronix.net/image.php?id=2026&image=sashiko_094_med","link":"https://www.phoronix.com/news/Sashiko-0.9.6","category":"Technology","published":"2026-12-02T16:13:00Z"},
-  {"title":"Epic Games Brings Fortnite to Linux in Beta","source":"Phoronix","extract":"Fortnite has entered beta on Linux, using Proton and the newer Easy Anti-Cheat Linux v2 service. Initial compatible distributions include Bazzite, CachyOS, Fedora, Nobara, Omarchy and Ubuntu, while SteamOS does not yet meet the anti-cheat requirements, leaving Steam Deck users waiting.","image":null,"link":"https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta","category":"Technology","published":"2026-12-02T15:22:00Z"},
-  {"title":"Weston 17 Alpha Brings Vulkan Renderer Improvements and AI Contribution Guidelines","source":"Phoronix","extract":"The first alpha of Weston 17, the reference Wayland compositor, adds Vulkan renderer improvements including YCbCr support, GPU timeline support and continued colour-management work. The release also documents rules for AI-assisted contributions, requiring human review and making the human contributor responsible for submitted code.","image":"https://www.phoronix.net/image.php?id=2026&image=weston","link":"https://www.phoronix.com/news/Weston-17.0-Alpha","category":"Technology","published":"2026-12-02T14:25:00Z"},
-  {"title":"McLaren and Red Bull Set Up Abu Dhabi Fight for Third in Constructors' Championship","source":"Reuters","extract":"McLaren and Red Bull arrive at the Formula One season finale level on 456 points, with third place in the constructors' championship still undecided. The preview also follows the drivers' battle for third, where George Russell leads Lewis Hamilton and Lando Norris, while Audi and Haas remain close in the fight for seventh.","image":"https://www.reuters.com/resizer/v2/4HKXXCWJ7BKGTGZLGEXBSYJJOQ.jpg?auth=db1776d2a0158f8b40b3532f67a7d2d162339c90d197959ce2f1c88aa08ad101&quality=80&width=1080","link":"https://www.reuters.com/sports/formula1/mclaren-red-bull-prepare-another-abu-dhabi-battle-this-time-third-place-2026-12-02/","category":"Automotive","published":"2026-12-02T20:46:00Z"},
-  {"title":"Five of the Best Science Fiction, Fantasy and Horror Books of 2026","source":"The Guardian","extract":"Adam Roberts surveys five notable speculative-fiction releases, including China Miéville's huge, uncanny historical fantasy The Rouse, Jeff Noon's surreal coming-of-age novel Moon Over Brendle, Naomi Alderman's strange and moving The Strangers, Paul McAuley's near-future ecological thriller Loss Protocol and Luis Othoniel Rosa's far-reaching utopian Animal Spiral.","image":"https://i.guim.co.uk/img/media/c9f8c12e2c6feb6f0711a960c45ceea9f9e5e037/0_0_980_1500/master/980.jpg?crop=none&dpr=1&s=none&width=120","link":"https://www.theguardian.com/books/2026/dec/01/five-of-the-best-science-fiction-fantasy-and-horror-books-of-2026","category":"Books","published":"2026-12-01T13:00:00Z"},
-  {"title":"All About Star Wars: Starfighter, Including Its New Trailer","source":"People","extract":"People rounds up what is known about Star Wars: Starfighter after the film's first trailer, covering its standalone story set several years after The Rise of Skywalker, Ryan Gosling's role as Kade Auberon, its ensemble cast and its planned theatrical release on May 28, 2027.","image":"https://people.com/thmb/IkuVV7XKGX4xo-jTXat7iQb6x0U%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29%3Afocal%281028x603%3A1030x605%29%3Aformat%28webp%29/star-wars-starfighter-ryan-gosling-120126-66f2bc6c011d4252ac994d24f9f8670a.jpg","link":"https://people.com/all-about-star-wars-starfighter-12291747","category":"Entertainment","published":"2026-12-01T19:00:00Z"}
+  {
+    "title": "McLaren’s New McL 820 Will Pack a Hybrid V-6, But No Plug",
+    "source": "Road & Track",
+    "extract": "McLaren has confirmed that the 750S replacement will use a hybridised twin-turbo 3.0-litre V-6 rather than the brand’s familiar V-8. The conventional hybrid system will not be plug-in, and the 820 metric horsepower output is set to make it McLaren’s most powerful series-production model yet. Carbon-fibre construction, hydraulic steering and a track-focused High Downforce variant are also planned.",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/721a529e-8584-48fc-925b-286d9ffea974.jpg?crop=1xw%3A0.844xh%3B0xw%2C0.127xh&resize=640%3A%2A",
+    "link": "https://www.roadandtrack.com/news/a74602067/mclaren-mcl-820-hybrid-v-6/",
+    "category": "Automotive",
+    "published": "2026-12-03T17:20:00Z"
+  },
+  {
+    "title": "OpenZFS 2.4.5 Released With Support for Linux 7.3",
+    "source": "Phoronix",
+    "extract": "OpenZFS 2.4.5 adds support for Linux 7.3, the kernel series expected to become the 2026 long-term-support release. The update also rolls in months of fixes covering deadlock avoidance, build improvements, ARM and AArch64 handling, L2ARC and the test suite, while retaining FreeBSD support.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/OpenZFS-2.4.5-Released",
+    "category": "Technology",
+    "published": "2026-12-03T22:04:00Z"
+  },
+  {
+    "title": "Alpine Linux 3.25 Released With Linux 7.3 and PostgreSQL 19",
+    "source": "Phoronix",
+    "extract": "Alpine Linux 3.25 moves the lightweight distribution to Linux 7.3 and makes PostgreSQL 19 its default database. The release also updates a broad set of core components, including GNOME 51, KDE Plasma 6.8, Ruby 4.0, Node.js 26.13, LLVM 23, GRUB 2.16 and Go 1.27.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Alpine-Linux-3.25",
+    "category": "Technology",
+    "published": "2026-12-03T21:49:00Z"
+  },
+  {
+    "title": "Memtest86+ 9.10 Adds NUMA Support for Multi-Socket Servers",
+    "source": "Phoronix",
+    "extract": "The open-source memory tester’s 9.10 release adds improved NUMA and multi-node support for multi-socket systems, with the project reporting that memory testing can be up to twice as fast. It also expands memory-controller reporting for older Intel and AMD platforms and includes ARM64 and USB fixes.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/memtest86-9.10",
+    "category": "Technology",
+    "published": "2026-12-03T19:35:00Z"
+  },
+  {
+    "title": "Inkscape 1.5 Alpha Brings GTK4 UI and Multi-Document Tabs",
+    "source": "Phoronix",
+    "extract": "Inkscape 1.5 Alpha begins a major interface transition to GTK4 and introduces tabs for working with multiple documents in one window. The release also adds native file-chooser integration, improved text-tool capabilities, a new PDF export engine and refinements to the fill-and-stroke dialog.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Inkscape-1.5-Alpha",
+    "category": "Technology",
+    "published": "2026-12-03T15:30:00Z"
+  },
+  {
+    "title": "Intel Engineers Propose a Dedicated intel-display Linux Kernel Module",
+    "source": "Phoronix",
+    "extract": "Intel developers have proposed extracting shared display-handling code from the legacy i915 and newer Xe graphics drivers into a dedicated intel-display kernel module. The reorganisation is intended to make display support self-contained while allowing both driver stacks to share the implementation more cleanly.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Intel-Display-Linux-Driver",
+    "category": "Technology",
+    "published": "2026-12-03T14:05:00Z"
+  },
+  {
+    "title": "Google Engineers Explore Extmem for NUMA-Aware Linux Boot Memory Carving",
+    "source": "Phoronix",
+    "extract": "Google engineers have proposed Extmem, a NUMA-aware way to reserve large, aligned regions of RAM at boot for virtual machines, DAX devices and other driver-managed memory pools. The proposal aims to provide a portable alternative to existing reservation mechanisms across x86-64 and Arm64, although kernel developers are still debating its design.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-Extmem",
+    "category": "Technology",
+    "published": "2026-12-03T11:22:00Z"
+  },
+  {
+    "title": "Microsoft Tests Mesa’s ACO Shader Compiler on Xbox Series X|S",
+    "source": "Phoronix",
+    "extract": "Microsoft has made Valve-originated Mesa ACO an experimental shader compiler option for Xbox Series X|S developers. The company reports average improvements of around eight per cent, with peaks near 20 per cent, in shader compilation and runtime performance—a notable step for technology that began in the Linux Radeon graphics stack.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Mesa-ACO-Xbox",
+    "category": "Technology",
+    "published": "2026-12-03T11:10:00Z"
+  },
+  {
+    "title": "x86-simd-sort 8.0 Adds AVX2 Fallback and MSVC Support",
+    "source": "Phoronix",
+    "extract": "The x86-simd-sort library, used by projects including OpenJDK and NumPy, has reached version 8.0. It fixes AVX2 fallback handling when AVX-512 is enabled, adds Microsoft Visual C++ support, improves compiler compatibility and introduces more control over NaN placement and key-value partial sorting.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/x86-simd-sort-8.0",
+    "category": "Technology",
+    "published": "2026-12-03T10:55:00Z"
+  },
+  {
+    "title": "FreeBSD Receives €464,160 for Secure Boot, bhyve and Core Infrastructure",
+    "source": "Phoronix",
+    "extract": "Germany’s Sovereign Tech Agency is funding a new round of FreeBSD work covering production-quality UEFI Secure Boot, expanded bhyve virtualisation, pkgbase upgrades, Netavark networking, software bills of materials and improved developer tooling. The funded work runs through January and also includes upstream FreeBSD support in OpenJDK.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
+    "category": "Technology",
+    "published": "2026-12-02T21:50:00Z"
+  },
+  {
+    "title": "Linux Multikernel Patches Add RISC-V and AMD IOMMU Support",
+    "source": "Phoronix",
+    "extract": "The experimental Linux Multikernel project has reached version 7.0-mk6 with support for RISC-V alongside x86-64 and Arm64. Its approach lets multiple independent kernels coexist on one machine without a hypervisor, with the latest work also adding AMD IOMMU integration and further device-isolation improvements.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-Multikernel-RISC-V",
+    "category": "Technology",
+    "published": "2026-12-02T10:51:00Z"
+  },
+  {
+    "title": "Foo Fighters Announce 2027 Take Cover Tour Dates With Garbage",
+    "source": "WMTV 15 News",
+    "extract": "Foo Fighters have added a North American leg to their 2027 Take Cover Tour, opening in Milwaukee on 11 May. Garbage and Teen Mortgage will join the opening dates, with Public Enemy, Cage the Elephant, the Black Crowes, St. Vincent and other guests appearing at selected shows.",
+    "image": null,
+    "link": "https://www.wmtv15news.com/2026/12/03/foo-fighters-start-2027-tour-milwaukee/",
+    "category": "Music",
+    "published": "2026-12-03T09:35:00Z"
+  },
+  {
+    "title": "Star Trek: Enterprise Favourite Jeffrey Combs Is Keen to Return as Shran",
+    "source": "ScreenRant",
+    "extract": "Jeffrey Combs has expressed enthusiasm for reprising Andorian commander Shran if Star Trek: United moves forward. The proposed series from Enterprise writer-producer Michael Sussman and Scott Bakula would follow President Jonathan Archer and the young Federation, but it remains a pitch awaiting a decision from Skydance.",
+    "image": "https://d13ehy1a2y7dij.cloudfront.net/images/3339558/1796296151052.jpeg",
+    "link": "https://screenrant.com/star-trek-united-scott-bakula-comeback-jeffrey-combs-shran-all-in/",
+    "category": "Entertainment",
+    "published": "2026-12-03T11:00:00Z"
+  }
 ]
