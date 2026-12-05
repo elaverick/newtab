@@ -1,119 +1,38 @@
 [
   {
-    "title": "McLaren’s New McL 820 Will Pack a Hybrid V-6, But No Plug",
-    "source": "Road & Track",
-    "extract": "McLaren has confirmed that the 750S replacement will use a hybridised twin-turbo 3.0-litre V-6 rather than the brand’s familiar V-8. The conventional hybrid system will not be plug-in, and the 820 metric horsepower output is set to make it McLaren’s most powerful series-production model yet. Carbon-fibre construction, hydraulic steering and a track-focused High Downforce variant are also planned.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/721a529e-8584-48fc-925b-286d9ffea974.jpg?crop=1xw%3A0.844xh%3B0xw%2C0.127xh&resize=640%3A%2A",
-    "link": "https://www.roadandtrack.com/news/a74602067/mclaren-mcl-820-hybrid-v-6/",
-    "category": "Automotive",
-    "published": "2026-12-03T17:20:00Z"
-  },
-  {
-    "title": "OpenZFS 2.4.5 Released With Support for Linux 7.3",
-    "source": "Phoronix",
-    "extract": "OpenZFS 2.4.5 adds support for Linux 7.3, the kernel series expected to become the 2026 long-term-support release. The update also rolls in months of fixes covering deadlock avoidance, build improvements, ARM and AArch64 handling, L2ARC and the test suite, while retaining FreeBSD support.",
+    "title": "A Step Toward Removing Scatterlists from the Linux DMA-BUF Subsystem",
+    "source": "LWN.net",
+    "extract": "Alistair Popple’s patch series aims to move the dma-buf subsystem away from the ageing scatterlist infrastructure used to describe device I/O transfers between CPU and device address spaces. The work is intended to have wider applicability across Linux’s DMA infrastructure, not just dma-buf.",
     "image": null,
-    "link": "https://www.phoronix.com/news/OpenZFS-2.4.5-Released",
+    "link": "https://lwn.net/Articles/1111121/",
     "category": "Technology",
-    "published": "2026-12-03T22:04:00Z"
+    "published": "2026-12-04T14:51:00Z"
   },
   {
-    "title": "Alpine Linux 3.25 Released With Linux 7.3 and PostgreSQL 19",
-    "source": "Phoronix",
-    "extract": "Alpine Linux 3.25 moves the lightweight distribution to Linux 7.3 and makes PostgreSQL 19 its default database. The release also updates a broad set of core components, including GNOME 51, KDE Plasma 6.8, Ruby 4.0, Node.js 26.13, LLVM 23, GRUB 2.16 and Go 1.27.",
+    "title": "NixOS 26.11 “Zokor” Released with 8,486 New Packages",
+    "source": "LWN.net",
+    "extract": "NixOS 26.11 adds 8,486 packages and updates 23,965 more, with GNOME 51 and GCC 16 among the headline changes. The release was produced by 3,348 contributors across 73,910 commits and will receive security and bug-fix support through June 2027.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Alpine-Linux-3.25",
+    "link": "https://lwn.net/Articles/1111120/",
     "category": "Technology",
-    "published": "2026-12-03T21:49:00Z"
+    "published": "2026-12-03T23:50:00Z"
   },
   {
-    "title": "Memtest86+ 9.10 Adds NUMA Support for Multi-Socket Servers",
-    "source": "Phoronix",
-    "extract": "The open-source memory tester’s 9.10 release adds improved NUMA and multi-node support for multi-socket systems, with the project reporting that memory testing can be up to twice as fast. It also expands memory-controller reporting for older Intel and AMD platforms and includes ARM64 and USB fixes.",
+    "title": "LWN Round-up: Friday’s Cross-Distribution Security Updates",
+    "source": "LWN.net",
+    "extract": "LWN’s December 4 security roundup tracks updates across the major Linux distributions, including fixes for OpenSSL, Chromium, FreeRADIUS, Mercurial, OpenVPN, Samba and numerous other packages. It is a useful snapshot of the breadth of upstream and distribution security maintenance.",
     "image": null,
-    "link": "https://www.phoronix.com/news/memtest86-9.10",
+    "link": "https://lwn.net/Articles/1111122/",
     "category": "Technology",
-    "published": "2026-12-03T19:35:00Z"
+    "published": "2026-12-04T14:15:00Z"
   },
   {
-    "title": "Inkscape 1.5 Alpha Brings GTK4 UI and Multi-Document Tabs",
-    "source": "Phoronix",
-    "extract": "Inkscape 1.5 Alpha begins a major interface transition to GTK4 and introduces tabs for working with multiple documents in one window. The release also adds native file-chooser integration, improved text-tool capabilities, a new PDF export engine and refinements to the fill-and-stroke dialog.",
+    "title": "Star Wars: Starfighter Trailer Sets a New First-Day Viewing Record",
+    "source": "The Guardian",
+    "extract": "The Starfighter teaser attracted 126 million views in its first 24 hours, setting a record for the Star Wars saga. Ben Child examines the excitement around Ryan Gosling’s move into the franchise, the film’s more unfamiliar spacecraft and creatures, and the challenge of making a genuinely fresh story beyond the Skywalker family.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Inkscape-1.5-Alpha",
-    "category": "Technology",
-    "published": "2026-12-03T15:30:00Z"
-  },
-  {
-    "title": "Intel Engineers Propose a Dedicated intel-display Linux Kernel Module",
-    "source": "Phoronix",
-    "extract": "Intel developers have proposed extracting shared display-handling code from the legacy i915 and newer Xe graphics drivers into a dedicated intel-display kernel module. The reorganisation is intended to make display support self-contained while allowing both driver stacks to share the implementation more cleanly.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Intel-Display-Linux-Driver",
-    "category": "Technology",
-    "published": "2026-12-03T14:05:00Z"
-  },
-  {
-    "title": "Google Engineers Explore Extmem for NUMA-Aware Linux Boot Memory Carving",
-    "source": "Phoronix",
-    "extract": "Google engineers have proposed Extmem, a NUMA-aware way to reserve large, aligned regions of RAM at boot for virtual machines, DAX devices and other driver-managed memory pools. The proposal aims to provide a portable alternative to existing reservation mechanisms across x86-64 and Arm64, although kernel developers are still debating its design.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Extmem",
-    "category": "Technology",
-    "published": "2026-12-03T11:22:00Z"
-  },
-  {
-    "title": "Microsoft Tests Mesa’s ACO Shader Compiler on Xbox Series X|S",
-    "source": "Phoronix",
-    "extract": "Microsoft has made Valve-originated Mesa ACO an experimental shader compiler option for Xbox Series X|S developers. The company reports average improvements of around eight per cent, with peaks near 20 per cent, in shader compilation and runtime performance—a notable step for technology that began in the Linux Radeon graphics stack.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Mesa-ACO-Xbox",
-    "category": "Technology",
-    "published": "2026-12-03T11:10:00Z"
-  },
-  {
-    "title": "x86-simd-sort 8.0 Adds AVX2 Fallback and MSVC Support",
-    "source": "Phoronix",
-    "extract": "The x86-simd-sort library, used by projects including OpenJDK and NumPy, has reached version 8.0. It fixes AVX2 fallback handling when AVX-512 is enabled, adds Microsoft Visual C++ support, improves compiler compatibility and introduces more control over NaN placement and key-value partial sorting.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/x86-simd-sort-8.0",
-    "category": "Technology",
-    "published": "2026-12-03T10:55:00Z"
-  },
-  {
-    "title": "FreeBSD Receives €464,160 for Secure Boot, bhyve and Core Infrastructure",
-    "source": "Phoronix",
-    "extract": "Germany’s Sovereign Tech Agency is funding a new round of FreeBSD work covering production-quality UEFI Secure Boot, expanded bhyve virtualisation, pkgbase upgrades, Netavark networking, software bills of materials and improved developer tooling. The funded work runs through January and also includes upstream FreeBSD support in OpenJDK.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
-    "category": "Technology",
-    "published": "2026-12-02T21:50:00Z"
-  },
-  {
-    "title": "Linux Multikernel Patches Add RISC-V and AMD IOMMU Support",
-    "source": "Phoronix",
-    "extract": "The experimental Linux Multikernel project has reached version 7.0-mk6 with support for RISC-V alongside x86-64 and Arm64. Its approach lets multiple independent kernels coexist on one machine without a hypervisor, with the latest work also adding AMD IOMMU integration and further device-isolation improvements.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Multikernel-RISC-V",
-    "category": "Technology",
-    "published": "2026-12-02T10:51:00Z"
-  },
-  {
-    "title": "Foo Fighters Announce 2027 Take Cover Tour Dates With Garbage",
-    "source": "WMTV 15 News",
-    "extract": "Foo Fighters have added a North American leg to their 2027 Take Cover Tour, opening in Milwaukee on 11 May. Garbage and Teen Mortgage will join the opening dates, with Public Enemy, Cage the Elephant, the Black Crowes, St. Vincent and other guests appearing at selected shows.",
-    "image": null,
-    "link": "https://www.wmtv15news.com/2026/12/03/foo-fighters-start-2027-tour-milwaukee/",
-    "category": "Music",
-    "published": "2026-12-03T09:35:00Z"
-  },
-  {
-    "title": "Star Trek: Enterprise Favourite Jeffrey Combs Is Keen to Return as Shran",
-    "source": "ScreenRant",
-    "extract": "Jeffrey Combs has expressed enthusiasm for reprising Andorian commander Shran if Star Trek: United moves forward. The proposed series from Enterprise writer-producer Michael Sussman and Scott Bakula would follow President Jonathan Archer and the young Federation, but it remains a pitch awaiting a decision from Skydance.",
-    "image": "https://d13ehy1a2y7dij.cloudfront.net/images/3339558/1796296151052.jpeg",
-    "link": "https://screenrant.com/star-trek-united-scott-bakula-comeback-jeffrey-combs-shran-all-in/",
+    "link": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
     "category": "Entertainment",
-    "published": "2026-12-03T11:00:00Z"
+    "published": "2026-12-04T10:18:00Z"
   }
 ]
