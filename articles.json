@@ -9,20 +9,11 @@
     "published": "2026-12-04T14:51:00Z"
   },
   {
-    "title": "NixOS 26.11 “Zokor” Released with 8,486 New Packages",
-    "source": "LWN.net",
-    "extract": "NixOS 26.11 adds 8,486 packages and updates 23,965 more, with GNOME 51 and GCC 16 among the headline changes. The release was produced by 3,348 contributors across 73,910 commits and will receive security and bug-fix support through June 2027.",
-    "image": null,
-    "link": "https://lwn.net/Articles/1111120/",
-    "category": "Technology",
-    "published": "2026-12-03T23:50:00Z"
-  },
-  {
-    "title": "LWN Round-up: Friday’s Cross-Distribution Security Updates",
+    "title": "LWN Reports Friday’s Cross-Distribution Security Updates",
     "source": "LWN.net",
     "extract": "LWN’s December 4 security roundup tracks updates across the major Linux distributions, including fixes for OpenSSL, Chromium, FreeRADIUS, Mercurial, OpenVPN, Samba and numerous other packages. It is a useful snapshot of the breadth of upstream and distribution security maintenance.",
     "image": null,
-    "link": "https://lwn.net/Articles/1111122/",
+    "link": "https://lwn.net/Articles/1111598/",
     "category": "Technology",
     "published": "2026-12-04T14:15:00Z"
   },
