@@ -1,29 +1,101 @@
 [
   {
-    "title": "A Step Toward Removing Scatterlists from the Linux DMA-BUF Subsystem",
-    "source": "LWN.net",
-    "extract": "Alistair Popple’s patch series aims to move the dma-buf subsystem away from the ageing scatterlist infrastructure used to describe device I/O transfers between CPU and device address spaces. The work is intended to have wider applicability across Linux’s DMA infrastructure, not just dma-buf.",
+    "title": "AMD Posts 34-Patch Series for AMDGPU SR-IOV Host Driver Support",
+    "source": "Phoronix",
+    "extract": "AMD has posted a 34-patch RFC series adding physical-function SR-IOV host support to the AMDGPU kernel driver. The work introduces a control plane for configuring GPU virtual functions for virtual machines and containers, with initial validation targeting GFX 13.0.1 hardware.",
     "image": null,
-    "link": "https://lwn.net/Articles/1111121/",
+    "link": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
     "category": "Technology",
-    "published": "2026-12-04T14:51:00Z"
+    "published": "2026-12-04T14:49:00Z"
   },
   {
-    "title": "LWN Reports Friday’s Cross-Distribution Security Updates",
-    "source": "LWN.net",
-    "extract": "LWN’s December 4 security roundup tracks updates across the major Linux distributions, including fixes for OpenSSL, Chromium, FreeRADIUS, Mercurial, OpenVPN, Samba and numerous other packages. It is a useful snapshot of the breadth of upstream and distribution security maintenance.",
+    "title": "AMD Sends Its Final Linux 7.5 Graphics Driver Feature Pull, Advancing RDNA5 Support",
+    "source": "Phoronix",
+    "extract": "AMD's latest AMDGPU and AMDKFD changes add further early GFX13/RDNA5 enablement, including compute trap-handler and scheduler work, alongside Display Core Next 6 updates and a broad set of display and driver fixes.",
     "image": null,
-    "link": "https://lwn.net/Articles/1111598/",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
     "category": "Technology",
-    "published": "2026-12-04T14:15:00Z"
+    "published": "2026-12-05T13:05:00Z"
   },
   {
-    "title": "Star Wars: Starfighter Trailer Sets a New First-Day Viewing Record",
-    "source": "The Guardian",
-    "extract": "The Starfighter teaser attracted 126 million views in its first 24 hours, setting a record for the Star Wars saga. Ben Child examines the excitement around Ryan Gosling’s move into the franchise, the film’s more unfamiliar spacecraft and creatures, and the challenge of making a genuinely fresh story beyond the Skywalker family.",
+    "title": "NVIDIA 621.73.03 Linux Beta Driver Adds New Vulkan Extensions",
+    "source": "Phoronix",
+    "extract": "NVIDIA's Vulkan developer beta introduces support for several recent extensions, including cooperative vectors for small neural-network workloads, plus fixes for GPU hangs, descriptor-heap stability, cooperative-matrix performance and Vulkan Video.",
+    "image": "https://www.phoronix.net/image.php?id=nvidia-rtx-pro-blackwell&image=nvidia_rtx_pro_2_med",
+    "link": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
+    "category": "Technology",
+    "published": "2026-12-05T01:38:00Z"
+  },
+  {
+    "title": "KDE Plasma 6.9 Will Let Users Reorder System Tray Icons",
+    "source": "Phoronix",
+    "extract": "A long-requested usability improvement has landed for Plasma 6.9: system-tray entries can be manually reordered in settings. The release also improves shutdown diagnostics when an application blocks logout and adds optional system-colour integration for GTK apps using Breeze.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=plasma_69_system_tray",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+    "category": "Technology",
+    "published": "2026-12-05T11:00:00Z"
+  },
+  {
+    "title": "Wine-Staging 12.0-RC1 Adds a Fix for DualSense Controller Audio and Haptics",
+    "source": "Phoronix",
+    "extract": "The experimental Wine-Staging 12.0 release candidate carries 283 patches over upstream Wine and includes a new device-enumeration change intended to restore DualSense speaker and haptic support, alongside updated VKD3D code for Direct3D 12 on Vulkan.",
+    "image": "https://www.phoronix.net/image.php?id=2025&image=ps5_controller",
+    "link": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
+    "category": "Technology",
+    "published": "2026-12-05T15:45:00Z"
+  },
+  {
+    "title": "Mozilla Updates Llamafile with a Newer llama.cpp Base and Early Agentfile Support",
+    "source": "Phoronix",
+    "extract": "Llamafile 0.10.7 is the project's first release in three months. It updates the underlying llama.cpp engine, improves Windows and server support, adds decision-model support to CLI and chat modes, and introduces early support for Mozilla AI's Agentfile tooling.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=agentfile",
+    "link": "https://www.phoronix.com/news/Llamafile-0.10.7",
+    "category": "Technology",
+    "published": "2026-12-05T11:29:00Z"
+  },
+  {
+    "title": "FEX 2612 Improves x86-64 Emulation on ARM64 Linux with More JIT Instruction Support",
+    "source": "Phoronix",
+    "extract": "The latest monthly FEX release adds JIT support for AVX-IFMA and AVX-VNNI variants, improves SHA-1 handling and includes further compatibility and performance work for running x86-64 applications and games on ARM64 Linux.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=steam_snap_arm64_1_med",
+    "link": "https://www.phoronix.com/news/FEX-2612-Released",
+    "category": "Technology",
+    "published": "2026-12-05T11:09:00Z"
+  },
+  {
+    "title": "Open-Source Vino DisplayLink Driver Returns as Developer Challenges Synaptics Patents",
+    "source": "Phoronix",
+    "extract": "Developer Mike Lothian has republished the reverse-engineered Rust driver for DisplayLink USB docks, with some code redacted while he seeks a royalty-free licence or covenant not to sue. He says he is preparing to challenge two UK patents at the Intellectual Property Office, a dispute with implications for native Linux dock support.",
     "image": null,
-    "link": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
+    "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+    "category": "Technology",
+    "published": "2026-12-05T20:36:00Z"
+  },
+  {
+    "title": "FreeBSD 15.2-RC2 Delays Release While Adding Security and Data-Integrity Fixes",
+    "source": "Phoronix",
+    "extract": "FreeBSD has issued a second release candidate, pushing the planned 15.2 release back by about a week. RC2 incorporates nine security fixes, a VirtIO networking data-corruption correction, an OpenZFS deduplication-pool fix, and updated Zstd and Zlib libraries.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+    "category": "Technology",
+    "published": "2026-12-06T01:52:00Z"
+  },
+  {
+    "title": "D7VK 2.5 Adds a 3dfx Voodoo Compatibility Mode for Classic Windows Games",
+    "source": "Phoronix",
+    "extract": "The Vulkan-based D7VK compatibility layer, which implements legacy Direct3D 3 through 7, adds an option to report a Voodoo 4 4500 adapter to older games that probe for Glide support. The change helps titles such as Grand Theft Auto 2 choose their intended graphics path under Linux.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=gta2_glide",
+    "link": "https://www.phoronix.com/news/D7VK-2.5-Released",
+    "category": "Retro Computing Projects",
+    "published": "2026-12-06T01:36:00Z"
+  },
+  {
+    "title": "Harrison Ford Has a Message for Ryan Gosling Ahead of Star Wars: Starfighter",
+    "source": "Jedi News",
+    "extract": "At the Paley Honors, Harrison Ford offered Ryan Gosling a playful warning ahead of his first Star Wars role: he is in for a ride. The brief exchange connects the two actors' earlier Blade Runner 2049 collaboration with Gosling's upcoming standalone Starfighter adventure.",
+    "image": null,
+    "link": "https://www.jedinews.com/film-music-tv/articles/harrison-ford-shares-message-for-ryan-gosling-ahead-of-his-debut-in-star-wars-starfighter/",
     "category": "Entertainment",
-    "published": "2026-12-04T10:18:00Z"
+    "published": "2026-12-04T21:44:00Z"
   }
 ]
