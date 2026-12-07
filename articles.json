@@ -1,101 +1,92 @@
 [
   {
-    "title": "AMD Posts 34-Patch Series for AMDGPU SR-IOV Host Driver Support",
+    "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
     "source": "Phoronix",
-    "extract": "AMD has posted a 34-patch RFC series adding physical-function SR-IOV host support to the AMDGPU kernel driver. The work introduces a control plane for configuring GPU virtual functions for virtual machines and containers, with initial validation targeting GFX 13.0.1 hardware.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
+    "extract": "The Android NDK r31 beta adds Linux ARM64 as a development host alongside x86-64. Google describes the support as early alpha, with toolchains and sysroots working but some utilities, including shaderc and yasm, not yet available on ARM64.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=ndk_arm64_linux",
+    "link": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
     "category": "Technology",
-    "published": "2026-12-04T14:49:00Z"
+    "published": "2026-12-06T11:44:00Z"
   },
   {
-    "title": "AMD Sends Its Final Linux 7.5 Graphics Driver Feature Pull, Advancing RDNA5 Support",
+    "title": "Intel Extends USB4STREAM for Direct Multi-System Transfers",
     "source": "Phoronix",
-    "extract": "AMD's latest AMDGPU and AMDKFD changes add further early GFX13/RDNA5 enablement, including compute trap-handler and scheduler work, alongside Display Core Next 6 updates and a broad set of display and driver fixes.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
+    "extract": "A proposed Linux 7.5 USB4STREAM coupling feature creates a direct tunnel between endpoint hosts in a multi-system USB4 or Thunderbolt chain. It avoids routing intermediate data through the middle machine's userspace and CPU, potentially improving throughput and latency.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=usb4stream_coupling_2",
+    "link": "https://www.phoronix.com/news/USB4STREAM-Coupling",
     "category": "Technology",
-    "published": "2026-12-05T13:05:00Z"
+    "published": "2026-12-06T20:32:00Z"
   },
   {
-    "title": "NVIDIA 621.73.03 Linux Beta Driver Adds New Vulkan Extensions",
+    "title": "First Linux Patch Appears for Intel Wildcat Lake R",
     "source": "Phoronix",
-    "extract": "NVIDIA's Vulkan developer beta introduces support for several recent extensions, including cooperative vectors for small neural-network workloads, plus fixes for GPU hangs, descriptor-heap stability, cooperative-matrix performance and Vulkan Video.",
-    "image": "https://www.phoronix.net/image.php?id=nvidia-rtx-pro-blackwell&image=nvidia_rtx_pro_2_med",
-    "link": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
+    "extract": "The first Linux kernel patch for Intel's Wildcat Lake R platform adds device support to the IGEN6 EDAC driver for memory-error detection and reporting. The hardware's exact positioning remains unclear, with the patch description leaving open whether it is a refresh or ruggedised variant.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=wildcat_lake_r",
+    "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
     "category": "Technology",
-    "published": "2026-12-05T01:38:00Z"
+    "published": "2026-12-06T16:15:00Z"
   },
   {
-    "title": "KDE Plasma 6.9 Will Let Users Reorder System Tray Icons",
+    "title": "GNOME-Focused Moose Local AI App Reaches Version 1.0",
     "source": "Phoronix",
-    "extract": "A long-requested usability improvement has landed for Plasma 6.9: system-tray entries can be manually reordered in settings. The release also improves shutdown diagnostics when an application blocks logout and adds optional system-colour integration for GTK apps using Breeze.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=plasma_69_system_tray",
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+    "extract": "Moose 1.0 brings a GNOME-oriented local AI application built with GTK and libadwaita to its first major release. Using Ollama, it can generate and edit images, upscale pictures, extract text from photos and PDFs, and organise conversations into folders.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=moose_10_1",
+    "link": "https://www.phoronix.com/news/GNOME-Moose-1.0",
     "category": "Technology",
-    "published": "2026-12-05T11:00:00Z"
+    "published": "2026-12-06T11:05:00Z"
   },
   {
-    "title": "Wine-Staging 12.0-RC1 Adds a Fix for DualSense Controller Audio and Haptics",
+    "title": "Linux 7.4-rc6 Released with a Broad Set of Kernel Fixes",
     "source": "Phoronix",
-    "extract": "The experimental Wine-Staging 12.0 release candidate carries 283 patches over upstream Wine and includes a new device-enumeration change intended to restore DualSense speaker and haptic support, alongside updated VKD3D code for Direct3D 12 on Vulkan.",
-    "image": "https://www.phoronix.net/image.php?id=2025&image=ps5_controller",
-    "link": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
+    "extract": "The sixth release candidate for Linux 7.4 continues a substantial cycle of fixes across drivers, networking, filesystems and architectures. The release notes describe a still-large but slightly smaller changeset than rc5, with the stable kernel expected later in December.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=linux_74_rc6",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6",
     "category": "Technology",
-    "published": "2026-12-05T15:45:00Z"
+    "published": "2026-12-06T23:19:00Z"
   },
   {
-    "title": "Mozilla Updates Llamafile with a Newer llama.cpp Base and Early Agentfile Support",
+    "title": "Linux 7.4-rc6 Adds Workarounds for Two NVMe SSDs",
     "source": "Phoronix",
-    "extract": "Llamafile 0.10.7 is the project's first release in three months. It updates the underlying llama.cpp engine, improves Windows and server support, adds decision-model support to CLI and chat modes, and introduces early support for Mozilla AI's Agentfile tooling.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=agentfile",
-    "link": "https://www.phoronix.com/news/Llamafile-0.10.7",
+    "extract": "Linux 7.4-rc6 includes NVMe corrections for Micron 2100 and UMIS AM6B0 SSDs. The Micron quirk addresses an APST table-size mismatch that can fault on IOMMU-enabled systems, while the UMIS change addresses hangs during heavy writes on affected Lenovo systems.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=micron_2100_med",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
     "category": "Technology",
-    "published": "2026-12-05T11:29:00Z"
+    "published": "2026-12-06T11:28:00Z"
   },
   {
-    "title": "FEX 2612 Improves x86-64 Emulation on ARM64 Linux with More JIT Instruction Support",
+    "title": "Linux 7.5 Finally Updates Its Zlib DEFLATE Code",
     "source": "Phoronix",
-    "extract": "The latest monthly FEX release adds JIT support for AVX-IFMA and AVX-VNNI variants, improves SHA-1 handling and includes further compatibility and performance work for running x86-64 applications and games on ARM64 Linux.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=steam_snap_arm64_1_med",
-    "link": "https://www.phoronix.com/news/FEX-2612-Released",
+    "extract": "The Linux kernel's in-tree DEFLATE implementation, used by filesystems including Btrfs and F2FS as well as other subsystems, is being brought forward from code based on zlib 1.1.3, released in 1998. The staged update advances it incrementally to zlib 1.2.3 from 2005 to make regressions easier to identify.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=zlib_old_1_med",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
     "category": "Technology",
-    "published": "2026-12-05T11:09:00Z"
+    "published": "2026-12-06T12:37:00Z"
   },
   {
-    "title": "Open-Source Vino DisplayLink Driver Returns as Developer Challenges Synaptics Patents",
-    "source": "Phoronix",
-    "extract": "Developer Mike Lothian has republished the reverse-engineered Rust driver for DisplayLink USB docks, with some code redacted while he seeks a royalty-free licence or covenant not to sue. He says he is preparing to challenge two UK patents at the Intellectual Property Office, a dispute with implications for native Linux dock support.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-    "category": "Technology",
-    "published": "2026-12-05T20:36:00Z"
+    "title": "Lisp Machines Find New Life Through Genera Development and Emulation",
+    "source": "The Register",
+    "extract": "A revival of 1970s and 1980s Lisp-machine software is gathering pace. Symbolics is beta-testing Portable Genera under a free non-commercial licence, while a new XL1200 emulator and a MiSTer FPGA soft core are helping bring the distinctive integrated Lisp workstation environment to modern systems.",
+    "image": "https://image.theregister.com/5314393.webp?croph=100.00&cropw=100.00&format=jpg&height=682&imageId=5314393&width=960&x=0.00&y=0.00",
+    "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+    "category": "Retro Computing",
+    "published": "2026-12-06T11:45:00Z"
   },
   {
-    "title": "FreeBSD 15.2-RC2 Delays Release While Adding Security and Data-Integrity Fixes",
-    "source": "Phoronix",
-    "extract": "FreeBSD has issued a second release candidate, pushing the planned 15.2 release back by about a week. RC2 incorporates nine security fixes, a VirtIO networking data-corruption correction, an OpenZFS deduplication-pool fix, and updated Zstd and Zlib libraries.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
-    "category": "Technology",
-    "published": "2026-12-06T01:52:00Z"
+    "title": "The Best Fiction of 2026",
+    "source": "The Guardian",
+    "extract": "The Guardian's fiction editor surveys the year's standouts, including M John Harrison's Booker-winning science-fiction novel The End of Everything, Luke Kennard's comic Black Bag, Francis Spufford's wartime fantasy Nonesuch and a broad range of literary and historical fiction.",
+    "image": "https://i.guim.co.uk/img/media/b7247f1f9ea333de729a0c6e8d91014bd517c67d/0_249_2362_1890/master/2362.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
+    "category": "Books",
+    "published": "2026-12-05T09:00:00-05:00"
   },
   {
-    "title": "D7VK 2.5 Adds a 3dfx Voodoo Compatibility Mode for Classic Windows Games",
-    "source": "Phoronix",
-    "extract": "The Vulkan-based D7VK compatibility layer, which implements legacy Direct3D 3 through 7, adds an option to report a Voodoo 4 4500 adapter to older games that probe for Glide support. The change helps titles such as Grand Theft Auto 2 choose their intended graphics path under Linux.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=gta2_glide",
-    "link": "https://www.phoronix.com/news/D7VK-2.5-Released",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-06T01:36:00Z"
-  },
-  {
-    "title": "Harrison Ford Has a Message for Ryan Gosling Ahead of Star Wars: Starfighter",
-    "source": "Jedi News",
-    "extract": "At the Paley Honors, Harrison Ford offered Ryan Gosling a playful warning ahead of his first Star Wars role: he is in for a ride. The brief exchange connects the two actors' earlier Blade Runner 2049 collaboration with Gosling's upcoming standalone Starfighter adventure.",
-    "image": null,
-    "link": "https://www.jedinews.com/film-music-tv/articles/harrison-ford-shares-message-for-ryan-gosling-ahead-of-his-debut-in-star-wars-starfighter/",
-    "category": "Entertainment",
-    "published": "2026-12-04T21:44:00Z"
+    "title": "F1 Abu Dhabi GP: Verstappen Overhauls Piastri on the Penultimate Lap",
+    "source": "Autosport",
+    "extract": "Max Verstappen passed Oscar Piastri on the penultimate lap to win the Abu Dhabi Grand Prix, his fifth victory of the 2026 season. McLaren's result initially secured third in the constructors' standings, although a post-race investigation into Lando Norris left that position under threat.",
+    "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s1000/lando-norris-mclaren-max-verst-2.webp",
+    "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/",
+    "category": "Automotive",
+    "published": "2026-12-06T19:46:00Z"
   }
 ]
