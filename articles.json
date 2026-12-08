@@ -1,92 +1,74 @@
 [
   {
-    "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "title": "FreeBSD 16.0 Makes pkgbase the Standard for Its Base System",
     "source": "Phoronix",
-    "extract": "The Android NDK r31 beta adds Linux ARM64 as a development host alongside x86-64. Google describes the support as early alpha, with toolchains and sysroots working but some utilities, including shaderc and yasm, not yet available on ARM64.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=ndk_arm64_linux",
-    "link": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "extract": "FreeBSD 16.0 is set to make pkgbase the only supported way to install and update the operating system's base system. Packaging individual components should make installations more customisable and simplify security and release updates for the FreeBSD teams.",
+    "image": "https://www.phoronix.com/assets/categories/bsd.webp",
+    "link": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
     "category": "Technology",
-    "published": "2026-12-06T11:44:00Z"
+    "published": "2026-12-08T05:00:00Z"
   },
   {
-    "title": "Intel Extends USB4STREAM for Direct Multi-System Transfers",
+    "title": "AMD Makes the FastFlowLM Ryzen AI NPU Backend Fully Open Source",
     "source": "Phoronix",
-    "extract": "A proposed Linux 7.5 USB4STREAM coupling feature creates a direct tunnel between endpoint hosts in a multi-system USB4 or Thunderbolt chain. It avoids routing intermediate data through the middle machine's userspace and CPU, potentially improving throughput and latency.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=usb4stream_coupling_2",
-    "link": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "extract": "FastFlowLM's NPU engine libraries, compiled kernels and weight converter are now available as open source. The change removes previously closed components from the Ryzen AI inference stack, making it easier for Linux distributions and developers to build on the runtime.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=flm_med",
+    "link": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
     "category": "Technology",
-    "published": "2026-12-06T20:32:00Z"
+    "published": "2026-12-08T01:30:00Z"
   },
   {
-    "title": "First Linux Patch Appears for Intel Wildcat Lake R",
+    "title": "LLVM Begins Integrating Intel's Portable GPU Instruction Set",
     "source": "Phoronix",
-    "extract": "The first Linux kernel patch for Intel's Wildcat Lake R platform adds device support to the IGEN6 EDAC driver for memory-error detection and reporting. The hardware's exact positioning remains unclear, with the patch description leaving open whether it is a refresh or ruggedised variant.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=wildcat_lake_r",
-    "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "extract": "Intel's PISA portable instruction set is gaining its first complete code-generation pipeline in mainline LLVM. Designed for low-level parallel GPU programming across different Intel GPU families, it offers an alternative to NVIDIA's PTX and is expected in LLVM 24.1.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=pisa_sml",
+    "link": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
     "category": "Technology",
-    "published": "2026-12-06T16:15:00Z"
+    "published": "2026-12-07T21:35:00Z"
   },
   {
-    "title": "GNOME-Focused Moose Local AI App Reaches Version 1.0",
+    "title": "KDE's Kwi 0.2 Terminal Emulator Adds Performance and Usability Improvements",
     "source": "Phoronix",
-    "extract": "Moose 1.0 brings a GNOME-oriented local AI application built with GTK and libadwaita to its first major release. Using Ollama, it can generate and edit images, upscale pictures, extract text from photos and PDFs, and organise conversations into folders.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=moose_10_1",
-    "link": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "extract": "Kwi 0.2 improves text rendering and large-paste performance in KDE's new terminal emulator. Built around Ghostty's libghostty-vt and KDE Frameworks, Kwi supports GPU acceleration through OpenGL or Vulkan and adds configuration, tab and Flatpak refinements.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=kwi_01_med",
+    "link": "https://www.phoronix.com/news/Kwi-0.2-Released",
     "category": "Technology",
-    "published": "2026-12-06T11:05:00Z"
+    "published": "2026-12-07T21:09:00Z"
   },
   {
-    "title": "Linux 7.4-rc6 Released with a Broad Set of Kernel Fixes",
+    "title": "Linux 7.5 Extends BIG TCP to More IP Tunnel Types",
     "source": "Phoronix",
-    "extract": "The sixth release candidate for Linux 7.4 continues a substantial cycle of fixes across drivers, networking, filesystems and architectures. The release notes describe a still-large but slightly smaller changeset than rc5, with the stable kernel expected later in December.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=linux_74_rc6",
-    "link": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "extract": "Linux networking patches extend BIG TCP support to several IP tunnel types, including IPIP, GRE and SIT. Tests cited in the patch series show throughput-related gains of 20 to 39 percent in a KVM guest, depending on the tunnel configuration.",
+    "image": "https://www.phoronix.com/assets/categories/linuxnetworking.webp",
+    "link": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
     "category": "Technology",
-    "published": "2026-12-06T23:19:00Z"
+    "published": "2026-12-07T18:52:00Z"
   },
   {
-    "title": "Linux 7.4-rc6 Adds Workarounds for Two NVMe SSDs",
+    "title": "Linus Torvalds Finds a One-Line Fix for Long-Running Ath10k Wi-Fi Failures",
     "source": "Phoronix",
-    "extract": "Linux 7.4-rc6 includes NVMe corrections for Micron 2100 and UMIS AM6B0 SSDs. The Micron quirk addresses an APST table-size mismatch that can fault on IOMMU-enabled systems, while the UMIS change addresses hangs during heavy writes on affected Lenovo systems.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=micron_2100_med",
-    "link": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "extract": "A small change by Linus Torvalds has fixed persistent Wi-Fi failures on his Qualcomm Atheros Ath10k-equipped laptop. The driver now disconnects the station after a hardware restart, avoiding a stale MAC sequence-number problem; the change is merged for Linux 7.4.",
+    "image": "https://www.phoronix.net/image.php?id=dell-xps-os&image=dell_xps_windows4_med",
+    "link": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
     "category": "Technology",
-    "published": "2026-12-06T11:28:00Z"
+    "published": "2026-12-07T16:27:00Z"
   },
   {
-    "title": "Linux 7.5 Finally Updates Its Zlib DEFLATE Code",
+    "title": "Linux MD RAID6 Patches Promise Faster Writes on x86-64",
     "source": "Phoronix",
-    "extract": "The Linux kernel's in-tree DEFLATE implementation, used by filesystems including Btrfs and F2FS as well as other subsystems, is being brought forward from code based on zlib 1.1.3, released in 1998. The staged update advances it incrementally to zlib 1.2.3 from 2005 to make regressions easier to identify.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=zlib_old_1_med",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "extract": "A Linux MD RAID6 patch series replaces non-temporal stores in the x86-64 AVX2 and AVX-512 paths with aligned normal stores. Benchmarks in the report show write-time reductions of up to 66 percent with AVX2 and 78 percent with AVX-512; the work is queued in Andrew Morton's MM tree.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=x8664_raid6_asm",
+    "link": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
     "category": "Technology",
-    "published": "2026-12-06T12:37:00Z"
+    "published": "2026-12-07T13:20:00Z"
   },
   {
-    "title": "Lisp Machines Find New Life Through Genera Development and Emulation",
-    "source": "The Register",
-    "extract": "A revival of 1970s and 1980s Lisp-machine software is gathering pace. Symbolics is beta-testing Portable Genera under a free non-commercial licence, while a new XL1200 emulator and a MiSTer FPGA soft core are helping bring the distinctive integrated Lisp workstation environment to modern systems.",
-    "image": "https://image.theregister.com/5314393.webp?croph=100.00&cropw=100.00&format=jpg&height=682&imageId=5314393&width=960&x=0.00&y=0.00",
-    "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
-    "category": "Retro Computing",
-    "published": "2026-12-06T11:45:00Z"
-  },
-  {
-    "title": "The Best Fiction of 2026",
-    "source": "The Guardian",
-    "extract": "The Guardian's fiction editor surveys the year's standouts, including M John Harrison's Booker-winning science-fiction novel The End of Everything, Luke Kennard's comic Black Bag, Francis Spufford's wartime fantasy Nonesuch and a broad range of literary and historical fiction.",
-    "image": "https://i.guim.co.uk/img/media/b7247f1f9ea333de729a0c6e8d91014bd517c67d/0_249_2362_1890/master/2362.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
-    "category": "Books",
-    "published": "2026-12-05T09:00:00-05:00"
-  },
-  {
-    "title": "F1 Abu Dhabi GP: Verstappen Overhauls Piastri on the Penultimate Lap",
-    "source": "Autosport",
-    "extract": "Max Verstappen passed Oscar Piastri on the penultimate lap to win the Abu Dhabi Grand Prix, his fifth victory of the 2026 season. McLaren's result initially secured third in the constructors' standings, although a post-race investigation into Lando Norris left that position under threat.",
-    "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s1000/lando-norris-mclaren-max-verst-2.webp",
-    "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/",
-    "category": "Automotive",
-    "published": "2026-12-06T19:46:00Z"
+    "title": "QEMU Relaxes Its AI Contribution Policy and Narrows Security Scope",
+    "source": "Phoronix",
+    "extract": "QEMU has replaced its blanket ban on AI-assisted contributions with a policy allowing limited, reasonable use of the tools. Alongside the change, the project is narrowing which crashes and code defects qualify for security treatment, focusing on issues that can break isolation in supported virtualisation use cases.",
+    "image": "https://www.phoronix.com/assets/categories/virtualization.webp",
+    "link": "https://www.phoronix.com/news/QEMU-AI-Changes",
+    "category": "Technology",
+    "published": "2026-12-07T12:56:00Z"
   }
 ]
