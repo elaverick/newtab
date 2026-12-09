@@ -1,74 +1,11 @@
 [
   {
-    "title": "FreeBSD 16.0 Makes pkgbase the Standard for Its Base System",
-    "source": "Phoronix",
-    "extract": "FreeBSD 16.0 is set to make pkgbase the only supported way to install and update the operating system's base system. Packaging individual components should make installations more customisable and simplify security and release updates for the FreeBSD teams.",
-    "image": "https://www.phoronix.com/assets/categories/bsd.webp",
-    "link": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
+    "title": "Microsoft Calls for Urgent AI Safety Laws and Mandatory Testing",
+    "source": "The Guardian",
+    "extract": "Microsoft president Brad Smith has urged the US Congress to pass sweeping AI safety legislation by July 2027. Proposals include government testing of advanced models, legal powers to halt releases judged too dangerous, and requirements for cloud providers to identify customers and flag suspicious activity.",
+    "image": "https://i.guim.co.uk/img/media/c94fa44966e7db829dc41551410401e1b974ce76/758_0_5713_4570/master/5713.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
     "category": "Technology",
-    "published": "2026-12-08T05:00:00Z"
-  },
-  {
-    "title": "AMD Makes the FastFlowLM Ryzen AI NPU Backend Fully Open Source",
-    "source": "Phoronix",
-    "extract": "FastFlowLM's NPU engine libraries, compiled kernels and weight converter are now available as open source. The change removes previously closed components from the Ryzen AI inference stack, making it easier for Linux distributions and developers to build on the runtime.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=flm_med",
-    "link": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
-    "category": "Technology",
-    "published": "2026-12-08T01:30:00Z"
-  },
-  {
-    "title": "LLVM Begins Integrating Intel's Portable GPU Instruction Set",
-    "source": "Phoronix",
-    "extract": "Intel's PISA portable instruction set is gaining its first complete code-generation pipeline in mainline LLVM. Designed for low-level parallel GPU programming across different Intel GPU families, it offers an alternative to NVIDIA's PTX and is expected in LLVM 24.1.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=pisa_sml",
-    "link": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
-    "category": "Technology",
-    "published": "2026-12-07T21:35:00Z"
-  },
-  {
-    "title": "KDE's Kwi 0.2 Terminal Emulator Adds Performance and Usability Improvements",
-    "source": "Phoronix",
-    "extract": "Kwi 0.2 improves text rendering and large-paste performance in KDE's new terminal emulator. Built around Ghostty's libghostty-vt and KDE Frameworks, Kwi supports GPU acceleration through OpenGL or Vulkan and adds configuration, tab and Flatpak refinements.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=kwi_01_med",
-    "link": "https://www.phoronix.com/news/Kwi-0.2-Released",
-    "category": "Technology",
-    "published": "2026-12-07T21:09:00Z"
-  },
-  {
-    "title": "Linux 7.5 Extends BIG TCP to More IP Tunnel Types",
-    "source": "Phoronix",
-    "extract": "Linux networking patches extend BIG TCP support to several IP tunnel types, including IPIP, GRE and SIT. Tests cited in the patch series show throughput-related gains of 20 to 39 percent in a KVM guest, depending on the tunnel configuration.",
-    "image": "https://www.phoronix.com/assets/categories/linuxnetworking.webp",
-    "link": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
-    "category": "Technology",
-    "published": "2026-12-07T18:52:00Z"
-  },
-  {
-    "title": "Linus Torvalds Finds a One-Line Fix for Long-Running Ath10k Wi-Fi Failures",
-    "source": "Phoronix",
-    "extract": "A small change by Linus Torvalds has fixed persistent Wi-Fi failures on his Qualcomm Atheros Ath10k-equipped laptop. The driver now disconnects the station after a hardware restart, avoiding a stale MAC sequence-number problem; the change is merged for Linux 7.4.",
-    "image": "https://www.phoronix.net/image.php?id=dell-xps-os&image=dell_xps_windows4_med",
-    "link": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
-    "category": "Technology",
-    "published": "2026-12-07T16:27:00Z"
-  },
-  {
-    "title": "Linux MD RAID6 Patches Promise Faster Writes on x86-64",
-    "source": "Phoronix",
-    "extract": "A Linux MD RAID6 patch series replaces non-temporal stores in the x86-64 AVX2 and AVX-512 paths with aligned normal stores. Benchmarks in the report show write-time reductions of up to 66 percent with AVX2 and 78 percent with AVX-512; the work is queued in Andrew Morton's MM tree.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=x8664_raid6_asm",
-    "link": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
-    "category": "Technology",
-    "published": "2026-12-07T13:20:00Z"
-  },
-  {
-    "title": "QEMU Relaxes Its AI Contribution Policy and Narrows Security Scope",
-    "source": "Phoronix",
-    "extract": "QEMU has replaced its blanket ban on AI-assisted contributions with a policy allowing limited, reasonable use of the tools. Alongside the change, the project is narrowing which crashes and code defects qualify for security treatment, focusing on issues that can break isolation in supported virtualisation use cases.",
-    "image": "https://www.phoronix.com/assets/categories/virtualization.webp",
-    "link": "https://www.phoronix.com/news/QEMU-AI-Changes",
-    "category": "Technology",
-    "published": "2026-12-07T12:56:00Z"
+    "published": "2026-12-08T14:22:00Z"
   }
 ]
