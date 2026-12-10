@@ -1,11 +1,146 @@
 [
   {
-    "title": "Microsoft Calls for Urgent AI Safety Laws and Mandatory Testing",
-    "source": "The Guardian",
-    "extract": "Microsoft president Brad Smith has urged the US Congress to pass sweeping AI safety legislation by July 2027. Proposals include government testing of advanced models, legal powers to halt releases judged too dangerous, and requirements for cloud providers to identify customers and flag suspicious activity.",
-    "image": "https://i.guim.co.uk/img/media/c94fa44966e7db829dc41551410401e1b974ce76/758_0_5713_4570/master/5713.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "title": "McLaren Is Selling a Formula 1 Race Car That Doesn’t Exist Yet",
+    "source": "Road & Track",
+    "extract": "McLaren is auctioning the rights to its 2027 MCL41 before the car’s public debut. The buyer can choose the Lando Norris or Oscar Piastri chassis, powered by a Mercedes-AMG turbo-hybrid V6, with delivery held until late 2029 to protect the team’s competitive programme.",
+    "image": null,
+    "link": "https://www.roadandtrack.com/news/a74652328/mclaren-mcl41-auction/",
+    "category": "Automotive",
+    "published": "2026-12-09T15:54:00Z"
+  },
+  {
+    "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
+    "source": "Phoronix",
+    "extract": "AMD’s MLIR-AIE 1.5 adds support for its next-generation AIE4/NPU3 architecture, alongside compiler changes, IRON JIT support and toolchain updates. The Python-oriented development stack targets Ryzen AI NPUs and AI Engines on Windows and Linux.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
     "category": "Technology",
-    "published": "2026-12-08T14:22:00Z"
+    "published": "2026-12-08T19:00:00Z"
+  },
+  {
+    "title": "TrueNAS 27 Released With Linux 6.18 LTS and OpenZFS 2.4",
+    "source": "Phoronix",
+    "extract": "TrueNAS 27 stable moves the storage platform to Linux 6.18 LTS and OpenZFS 2.4, bringing filesystem performance and reliability improvements. The release also adds native S3 object storage and transparent SMB failover for enterprise high-availability systems.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/TrueNAS-27-Released",
+    "category": "Technology",
+    "published": "2026-12-08T18:43:00Z"
+  },
+  {
+    "title": "Open-IOV Aims to Enable NVIDIA vGPU Without Proprietary Licensing",
+    "source": "Phoronix",
+    "extract": "The new Open-IOV project implements NVIDIA’s GSP and GSP-RM interfaces over VFIO mediated devices, aiming to run unmodified NVIDIA Linux drivers inside virtual machines. Its stated goal is to provide CUDA, Vulkan, OpenGL and other GPU acceleration without NVIDIA vGPU licences or guest-driver patches.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
+    "category": "Technology",
+    "published": "2026-12-09T14:37:00Z"
+  },
+  {
+    "title": "Zed Editor Splits Out Its GPUI Rust UI Framework",
+    "source": "Phoronix",
+    "extract": "Zed has moved its GPU-accelerated Rust user-interface framework, GPUI, into a standalone repository to encourage wider adoption and outside collaboration. The framework is already used by Zed, Delta and several other open-source applications.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Zed-Splits-Out-GPUI",
+    "category": "Technology",
+    "published": "2026-12-09T19:04:00Z"
+  },
+  {
+    "title": "Linux 7.5 Adds a Switch for Choosing Between Nouveau and Nova NVIDIA Drivers",
+    "source": "Phoronix",
+    "extract": "Linux 7.5 is gaining a build-time option and boot parameter to choose whether Nouveau or the developing Rust-based Nova driver binds to supported NVIDIA GPUs. The change should make testing and comparing the two open-source driver paths easier as Nova matures.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM",
+    "category": "Technology",
+    "published": "2026-12-09T13:20:00Z"
+  },
+  {
+    "title": "Redox OS Gains Initial Wayland Support and System Recovery",
+    "source": "Phoronix",
+    "extract": "The Rust-written Redox operating system has added initial Wayland support to its Orbital desktop, allowing Wayland and Orbital windows to coexist. Recent development also brought basic out-of-memory handling, system recovery from mounted RedoxFS partitions, a DNS cache and crash-dump support.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Redox-OS-November-2026",
+    "category": "Technology",
+    "published": "2026-12-09T16:51:00Z"
+  },
+  {
+    "title": "Mesa 26.3.2 Released With Dozens of Graphics Driver Fixes",
+    "source": "Phoronix",
+    "extract": "The Mesa 26.3.2 point release rolls up stable fixes across its OpenGL and Vulkan drivers. Changes include Intel ANV and Jay compiler fixes, D3D12 improvements, Radeon RADV fixes and updates for Nouveau and NVK.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
+    "category": "Technology",
+    "published": "2026-12-09T16:03:00Z"
+  },
+  {
+    "title": "Linux 7.5 Could Improve Software RAID5 and RAID6 Performance",
+    "source": "Phoronix",
+    "extract": "A queued Linux MD change will scale the RAID5/RAID6 stripe hash table with the stripe cache, reducing long hash-chain walks and lock contention during random I/O. The change is designed to improve lookup efficiency at larger stripe-cache settings.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement",
+    "category": "Technology",
+    "published": "2026-12-09T11:28:00Z"
+  },
+  {
+    "title": "Linux Vendor Firmware Service Now Delivers More Than Three Million Updates a Month",
+    "source": "Phoronix",
+    "extract": "Red Hat’s Richard Hughes reports that LVFS and fwupd now deliver more than three million firmware updates to Linux users each month. The project says additional hardware-vendor sponsorship is enabling plans to expand the team behind the service.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/LVFS-EOY2026",
+    "category": "Technology",
+    "published": "2026-12-09T11:12:00Z"
+  },
+  {
+    "title": "SQLite 3.55.0 Marks a First for AI-Assisted Development",
+    "source": "The Register",
+    "extract": "SQLite creator D. Richard Hipp has turned to coding assistants amid a surge of AI-generated bug reports, making version 3.55.0 the first release not written entirely by humans. The update also removes two extensions targeted by automated scanners and adds command-line features backed by extensive new tests.",
+    "image": null,
+    "link": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+    "category": "Technology",
+    "published": "2026-12-08T18:15:00Z"
+  },
+  {
+    "title": "Nine-Year-Old Linux Kernel Bug Could Allow TCP Traffic Hijacking",
+    "source": "The Register",
+    "extract": "A flaw in the Linux kernel’s TCP implementation, present since kernel 4.11, could let an unprivileged attacker read or take over traffic under specific conditions. The researcher who found and fixed it says there is no evidence of exploitation in the wild.",
+    "image": null,
+    "link": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+    "category": "Technology",
+    "published": "2026-12-08T18:46:00Z"
+  },
+  {
+    "title": "Amazon Returns to Testing Home Delivery Robots in Texas",
+    "source": "Ars Technica",
+    "extract": "Amazon has restarted home-delivery robot trials nearly four years after abandoning its first attempt. The latest four-legged, wheeled machines have some stair-climbing capability and are being tested in Austin under human supervision.",
+    "image": null,
+    "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "category": "Technology",
+    "published": "2026-12-09T00:53:00Z"
+  },
+  {
+    "title": "New York Times Sues SpaceX Over Grok’s Use of Breaking News",
+    "source": "Ars Technica",
+    "extract": "The New York Times has sued SpaceX, alleging that Grok was designed to reproduce breaking-news reporting in real time. The case raises fresh questions about how AI services obtain, transform and compete with publishers’ original journalism.",
+    "image": null,
+    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "category": "Technology",
+    "published": "2026-12-09T00:22:00Z"
+  },
+  {
+    "title": "Lena Dunham Named to the 2027 Booker Prize Judging Panel",
+    "source": "The Guardian",
+    "extract": "The creator of Girls will join a Booker panel chaired by American writer Lorrie Moore, alongside poet Kayo Chingonyi, novelist Courttia Newland and critic Johanna Thomas-Corr. The prize has also moved its submission cut-off to the end of July so eligible books will be available before the shortlist is announced.",
+    "image": null,
+    "link": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
+    "category": "Books",
+    "published": "2026-12-09T09:00:00Z"
+  },
+  {
+    "title": "Foo Fighters Announce Milwaukee Stadium Date With Garbage as Special Guest",
+    "source": "FOX6 News Milwaukee",
+    "extract": "Foo Fighters will bring their Take Cover Tour to Milwaukee’s American Family Field on 11 May 2027, opening the North American stadium leg. Garbage and Teen Mortgage are set to support the show, which follows the band’s Grammy-nominated album Your Favorite Toy.",
+    "image": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2026/12/764/432/gettyimages-2293589795.jpg?tl=1&ve=1",
+    "link": "https://www.fox6now.com/news/foo-fighters-milwaukee-tickets-121026",
+    "category": "Music",
+    "published": "2026-12-09T18:49:00Z"
   }
 ]
