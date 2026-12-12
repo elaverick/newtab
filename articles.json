@@ -1,110 +1,110 @@
 [
   {
-    "title": "Honda’s 2027 Engine Must Deliver for Aston Martin After a Difficult First Season",
-    "source": "AS",
-    "extract": "Aston Martin’s partnership with Honda faces a critical test in 2027 after recurring reliability problems and a power deficit undermined its first season together. Honda is preparing a revised combustion engine and battery architecture, with a further upgrade expected during the season; changing suppliers would bring its own financial and technical disadvantages.",
-    "image": null,
-    "link": "https://as.com/motor/honda-lleva-a-aston-martin-a-una-situacion-limite-f202612-n/",
-    "category": "Automotive",
-    "published": "2026-12-10T07:13:00Z"
-  },
-  {
-    "title": "Azure Linux 4.0 Reaches General Availability",
+    "title": "AI Agent Skills Are Proposed for the Linux 7.5 Kernel",
     "source": "Phoronix",
-    "extract": "Microsoft’s cloud-focused Azure Linux 4.0 has reached general availability, moving to Linux 6.18 LTS, OpenSSL 3.5 and DNF5 alongside a broad package refresh. The accompanying Azure Linux 3.0 update fixes 247 CVEs across components including the kernel and X.Org stack.",
+    "extract": "NVIDIA engineer Sasha Levin has submitted agent skills for Linux 7.5, giving coding assistants structured guidance for identifying Fixes tags, finding sibling bugs, preparing stable backports and writing KUnit tests. The proposed skills inspect and report rather than modify files or create commits.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Azure-Linux-3.0.20261207",
+    "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
     "category": "Technology",
-    "published": "2026-12-10T10:59:00Z"
+    "published": "2026-12-11T11:23:00Z"
   },
   {
-    "title": "KDE Gear 26.12 Arrives with Improvements Across the KDE Applications",
+    "title": "AMD Is Using AI Agents to Port CUDA Applications to ROCm",
     "source": "Phoronix",
-    "extract": "The latest KDE application bundle adds Miller columns and pinned tabs to Dolphin, further IDE features in Kate, an All Media view in Koko, improved OpenDocument 1.4 compatibility in Calligra, and refinements to Kdenlive and Elisa.",
+    "extract": "AMD's Migration Orchestration via Automated Translation project uses AI agents to move NVIDIA CUDA applications to ROCm/HIP. By the end of November it had ported 127 programs, opened 119 upstream pull requests and seen 38 merged, with the code published under the MIT licence.",
     "image": null,
-    "link": "https://www.phoronix.com/news/KDE-Gear-26.12",
+    "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
     "category": "Technology",
-    "published": "2026-12-10T10:39:00Z"
+    "published": "2026-12-11T16:20:00Z"
   },
   {
-    "title": "Linux 7.5 Prepares TPM 2.0 for Post-Quantum Cryptography",
+    "title": "Servo 0.9 Adds Google Docs Support and Faster WebGPU",
     "source": "Phoronix",
-    "extract": "Linux 7.5 is preparing its TPM 2.0 Command Response Buffer driver for post-quantum algorithms. The changes implement the newer Trusted Computing Group specification for transferring larger commands in chunks, including the 8KB payload needed for ML-DSA signing.",
+    "extract": "The open-source Servo browser engine's 0.9 release includes 585 commits, experimental support for loading Google Docs, improved WebGPU operation and expanded embedding capabilities. Its Speedometer 3.1 benchmark performance is reported to be 55% faster than in September.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-TPM-Preps-PQC",
+    "link": "https://www.phoronix.com/news/Servo-0.9-Released",
     "category": "Technology",
-    "published": "2026-12-10T11:12:00Z"
+    "published": "2026-12-11T10:55:00Z"
   },
   {
-    "title": "RADV Restores Vulkan Compute Queues on 2012-era AMD GCN Graphics Cards",
+    "title": "Intel Publishes Open-Source Neural Texture Compression SDK",
     "source": "Phoronix",
-    "extract": "Valve graphics developer Timur Kristóf has resolved the known hangs that prevented Vulkan compute queues working reliably on AMD’s original GCN 1.0 and 1.1 GPUs. The fix has been merged into Mesa 27.0, extending the useful life of Southern Islands-era Radeon hardware.",
+    "extract": "Intel has released Texture Set Neural Compression, an open-source technology intended to reduce storage, streaming, VRAM and memory-bandwidth costs for physically based rendering materials. Intel claims up to an 18-fold reduction in memory footprint; the SDK includes APIs, command-line tools and a graphical editor.",
     "image": null,
-    "link": "https://www.phoronix.com/news/RADV-GFX6-Compute-Queues",
+    "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
     "category": "Technology",
-    "published": "2026-12-10T11:22:00Z"
+    "published": "2026-12-11T20:45:00Z"
   },
   {
-    "title": "Linux 7.5 Continues Work to Make Kernel Builds Faster",
+    "title": "Intel LPMD 0.1.1 Adds Per-Process CPU Affinity and Nova Lake Support",
     "source": "Phoronix",
-    "extract": "Further Kbuild optimisations are queued for Linux 7.5, including cached object-state calculations, faster relocation checks, assembly-generated module descriptors and batched module finalisation. On a Threadripper 9980X, individual changes showed gains ranging from a few per cent on clean builds to much larger reductions in no-op allmodconfig builds.",
+    "extract": "Intel's Linux Platform Monitoring and Tuning Daemon update adds a beta feature that classifies workloads and assigns them to selected CPU sets. The release also brings Nova Lake platform configuration, deeper KDE integration and refinements to power and performance-state tuning.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Faster-Builds",
+    "link": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
     "category": "Technology",
-    "published": "2026-12-10T12:59:00Z"
+    "published": "2026-12-11T13:55:00Z"
   },
   {
-    "title": "Red Hat and IBM Say Their AI Security Project Has Found More Than 1,000 Vulnerabilities",
+    "title": "KDE Frameworks 6.33 Adds Filesystem and Developer Improvements",
     "source": "Phoronix",
-    "extract": "The Lightwell open-source software supply-chain initiative from Red Hat and IBM has passed 1,000 previously undocumented vulnerabilities identified and remediated in production Java packages. The project says it has also delivered more than 100,000 validated Java and Python packages, highlighting how AI-assisted analysis can uncover flaws missed by conventional vulnerability feeds.",
+    "extract": "The monthly KDE Frameworks release improves icon-theme caching, batches KIO copies to FAT, exFAT and NTFS filesystems, and adds safer narrowing conversions and a file-descriptor helper. Syntax highlighting also gains support for C#, F#, VB.NET project files and WebGPU Shading Language.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
+    "link": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
     "category": "Technology",
-    "published": "2026-12-10T14:14:00Z"
+    "published": "2026-12-11T17:01:00Z"
   },
   {
-    "title": "Intel’s Crescent Island GPU Support Becomes Stable in Linux 7.5",
+    "title": "Vulkan 1.4.371 Adds NVIDIA Extensions and a Driver ID for Mesa Doraji",
     "source": "Phoronix",
-    "extract": "The upcoming Linux 7.5 kernel will enable Intel’s Xe driver support for the GPU D Series, codenamed Crescent Island, without the previous force_probe override. The enterprise AI accelerator is based on Xe3P and is designed with up to 480GB of LPDDR5X memory; some media handling work remains outstanding.",
+    "extract": "The latest Vulkan specification update adds three NVIDIA vendor extensions covering application driver state and video-encoding workflows. It also assigns a driver ID to Doraji, an open-source Vulkan driver being developed for older Qualcomm Adreno 500-series GPUs.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable",
+    "link": "https://www.phoronix.com/news/Vulkan-1.4.371",
     "category": "Technology",
-    "published": "2026-12-10T18:42:00Z"
+    "published": "2026-12-11T23:57:00Z"
   },
   {
-    "title": "Linux 7.5 Begins Bringing Up Apple M4 Pro, M4 Max and M5 Macs",
+    "title": "Wine 12.0-rc2 Delivers 29 Fixes Across Applications and Games",
     "source": "Phoronix",
-    "extract": "New Apple Device Tree work for Linux 7.5 adds initial mainline support for M4 Pro and M4 Max systems, plus the base M5 in MacBook Air and Pro models. Support remains early and limited, but the changes establish a bootable foundation for further hardware enablement.",
+    "extract": "The second release candidate for Wine 12.0 contains 29 fixes, covering applications including Photoshop CC and Word 2016 as well as games such as Need for Speed: Hot Pursuit 2. Other changes address ASLR-related crashes, Fedora 45 build problems and MSYS2 issues.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+    "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
     "category": "Technology",
-    "published": "2026-12-10T20:43:00Z"
+    "published": "2026-12-11T23:25:00Z"
   },
   {
-    "title": "Linux 7.5 Improves Its DRM-Based Kernel Boot Logger",
+    "title": "Linus Torvalds Proposes Enforcing a Limit on Linux Filename Lengths",
     "source": "Phoronix",
-    "extract": "The drm/log renderer, which displays kernel messages through the Direct Rendering Manager without relying on a framebuffer console or virtual terminal, is gaining automatic integer scaling for HiDPI displays and faster QR-code generation. The same development series also includes Arm Mali v15 support in the Panthor driver and recovery improvements for AMD’s next-generation NPU contexts.",
+    "extract": "Following fixes for FUSE directory listings, Linus Torvalds has argued that Linux should enforce a practical maximum length for individual path components. He suggests a 1KB limit at the VFS layer, allowing for long Unicode names while avoiding unrealistic filesystem paths.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log",
+    "link": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
     "category": "Technology",
-    "published": "2026-12-10T20:10:00Z"
+    "published": "2026-12-11T17:52:00Z"
   },
   {
-    "title": "AMD’s RDNA5 Linux Driver Reveals a New Neural Video Engine",
+    "title": "systemd 263-rc3 Tightens Machine Names to Prevent DNS Shadowing",
     "source": "Phoronix",
-    "extract": "New AMDGPU patches begin enabling the NVE multimedia block expected in RDNA5 graphics processors. The Neural Video Engine code exposes hardware encode and decode paths for AVC, HEVC, JPEG, VP9 and AV1, and appears to replace the existing Video Core Next block.",
+    "extract": "A behavioural change in systemd 263-rc3 restricts machine names exposed through nss-mymachines and systemd-machined's resolved integration to single-label names. The change prevents a locally registered machine from shadowing a fully qualified name in the global DNS namespace.",
     "image": null,
-    "link": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE",
+    "link": "https://www.phoronix.com/news/systemd-263-rc3",
     "category": "Technology",
-    "published": "2026-12-10T21:17:00Z"
+    "published": "2026-12-11T13:00:00Z"
   },
   {
-    "title": "A Lost John le Carré Novella Featuring George Smiley Has Been Discovered",
-    "source": "The Independent",
-    "extract": "A completed 1968 novella titled The End of the Line has been found among John le Carré’s papers at Oxford’s Bodleian Libraries. The previously unknown George Smiley story was discovered by academic Joseph Oldham while researching a television play, and Penguin Random House plans to publish it in October 2027.",
+    "title": "GStreamer 1.28.10 Ships Security, Playback and Stability Fixes",
+    "source": "GStreamer Project",
+    "extract": "The cross-platform multimedia framework's 1.28.10 maintenance release includes security fixes and improvements to playback, WebRTC, CUDA handling, Qt bindings, AV1 encoding and fragmented MP4 muxing. The project recommends the update for users on the 1.28 series.",
     "image": null,
-    "link": "https://www.independent.co.uk/news/john-le-carre-penguin-random-house-london-britain-oldham-b3100626.html",
+    "link": "https://gstreamer.freedesktop.org/news/",
+    "category": "Technology",
+    "published": "2026-12-10T23:00:00Z"
+  },
+  {
+    "title": "The Best Recent Science Fiction, Fantasy and Horror: Four Books Reviewed",
+    "source": "The Guardian",
+    "extract": "Lisa Tuttle reviews four speculative-fiction releases, including Adam Roberts's alternate-history Frankenstein Rex, Jacques Abeille's newly translated surrealist fantasy The Statuary Gardens, an extensive Adrian Tchaikovsky short-story collection and the AI-themed opening volume of The Evol Algorithm trilogy.",
+    "image": "https://i.guim.co.uk/img/media/30bbf9d2f248375712c82755709c1371763b84cf/0_0_975_1500/master/975.jpg?crop=none&dpr=1&s=none&width=120",
+    "link": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
     "category": "Books",
-    "published": "2026-12-10T16:55:00Z"
+    "published": "2026-12-11T12:00:00Z"
   }
 ]
