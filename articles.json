@@ -1,110 +1,29 @@
 [
   {
-    "title": "AI Agent Skills Are Proposed for the Linux 7.5 Kernel",
-    "source": "Phoronix",
-    "extract": "NVIDIA engineer Sasha Levin has submitted agent skills for Linux 7.5, giving coding assistants structured guidance for identifying Fixes tags, finding sibling bugs, preparing stable backports and writing KUnit tests. The proposed skills inspect and report rather than modify files or create commits.",
+    "title": "Debian 13 with GNOME Runs on the 2020 iPad Pro",
+    "source": "LavX News",
+    "extract": "Developer Pauli1Go has published a toolchain for running Debian 13 with GNOME on the A12Z iPad Pro. The port supports the 120 Hz display, Mesa Asahi graphics acceleration, Vulkan, hardware video decoding, Wi-Fi and Bluetooth, while retaining iPadOS on internal storage. Booting remains tethered and requires an external microcontroller and a boot-ROM exploit.",
     "image": null,
-    "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+    "link": "https://news.lavx.hu/article/debian-13-with-gnome-runs-on-ipad-pro-2020-a12z-via-tethered-boot-exploit",
     "category": "Technology",
-    "published": "2026-12-11T11:23:00Z"
+    "published": "2026-12-13T03:10:00Z"
   },
   {
-    "title": "AMD Is Using AI Agents to Port CUDA Applications to ROCm",
-    "source": "Phoronix",
-    "extract": "AMD's Migration Orchestration via Automated Translation project uses AI agents to move NVIDIA CUDA applications to ROCm/HIP. By the end of November it had ported 127 programs, opened 119 upstream pull requests and seen 38 merged, with the code published under the MIT licence.",
+    "title": "Rust Replaces Linux's C Binder Driver",
+    "source": "The Register",
+    "extract": "Linux has completely replaced its C Binder driver with a Rust implementation, an important step in bringing memory-safe systems code into a core Android-related kernel subsystem. The Register examines how Rust is gaining a larger role in Linux development and the engineering debate around that transition.",
     "image": null,
-    "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+    "link": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
     "category": "Technology",
-    "published": "2026-12-11T16:20:00Z"
+    "published": "2026-12-12T08:33:00Z"
   },
   {
-    "title": "Servo 0.9 Adds Google Docs Support and Faster WebGPU",
-    "source": "Phoronix",
-    "extract": "The open-source Servo browser engine's 0.9 release includes 585 commits, experimental support for loading Google Docs, improved WebGPU operation and expanded embedding capabilities. Its Speedometer 3.1 benchmark performance is reported to be 55% faster than in September.",
+    "title": "Kimi Antonelli and the 2026 Champions Honoured at FIA Awards in Shanghai",
+    "source": "F1 Live Pulse",
+    "extract": "The 2026 FIA Awards ceremony in Shanghai celebrated champions from Formula 1, Formula E, endurance racing, rallying, rally-raid and karting. Kimi Antonelli received the Formula 1 drivers' trophy as the youngest world champion in the sport's history, with dozens of other title winners recognised across the disciplines.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Servo-0.9-Released",
-    "category": "Technology",
-    "published": "2026-12-11T10:55:00Z"
-  },
-  {
-    "title": "Intel Publishes Open-Source Neural Texture Compression SDK",
-    "source": "Phoronix",
-    "extract": "Intel has released Texture Set Neural Compression, an open-source technology intended to reduce storage, streaming, VRAM and memory-bandwidth costs for physically based rendering materials. Intel claims up to an 18-fold reduction in memory footprint; the SDK includes APIs, command-line tools and a graphical editor.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
-    "category": "Technology",
-    "published": "2026-12-11T20:45:00Z"
-  },
-  {
-    "title": "Intel LPMD 0.1.1 Adds Per-Process CPU Affinity and Nova Lake Support",
-    "source": "Phoronix",
-    "extract": "Intel's Linux Platform Monitoring and Tuning Daemon update adds a beta feature that classifies workloads and assigns them to selected CPU sets. The release also brings Nova Lake platform configuration, deeper KDE integration and refinements to power and performance-state tuning.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
-    "category": "Technology",
-    "published": "2026-12-11T13:55:00Z"
-  },
-  {
-    "title": "KDE Frameworks 6.33 Adds Filesystem and Developer Improvements",
-    "source": "Phoronix",
-    "extract": "The monthly KDE Frameworks release improves icon-theme caching, batches KIO copies to FAT, exFAT and NTFS filesystems, and adds safer narrowing conversions and a file-descriptor helper. Syntax highlighting also gains support for C#, F#, VB.NET project files and WebGPU Shading Language.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
-    "category": "Technology",
-    "published": "2026-12-11T17:01:00Z"
-  },
-  {
-    "title": "Vulkan 1.4.371 Adds NVIDIA Extensions and a Driver ID for Mesa Doraji",
-    "source": "Phoronix",
-    "extract": "The latest Vulkan specification update adds three NVIDIA vendor extensions covering application driver state and video-encoding workflows. It also assigns a driver ID to Doraji, an open-source Vulkan driver being developed for older Qualcomm Adreno 500-series GPUs.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Vulkan-1.4.371",
-    "category": "Technology",
-    "published": "2026-12-11T23:57:00Z"
-  },
-  {
-    "title": "Wine 12.0-rc2 Delivers 29 Fixes Across Applications and Games",
-    "source": "Phoronix",
-    "extract": "The second release candidate for Wine 12.0 contains 29 fixes, covering applications including Photoshop CC and Word 2016 as well as games such as Need for Speed: Hot Pursuit 2. Other changes address ASLR-related crashes, Fedora 45 build problems and MSYS2 issues.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
-    "category": "Technology",
-    "published": "2026-12-11T23:25:00Z"
-  },
-  {
-    "title": "Linus Torvalds Proposes Enforcing a Limit on Linux Filename Lengths",
-    "source": "Phoronix",
-    "extract": "Following fixes for FUSE directory listings, Linus Torvalds has argued that Linux should enforce a practical maximum length for individual path components. He suggests a 1KB limit at the VFS layer, allowing for long Unicode names while avoiding unrealistic filesystem paths.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
-    "category": "Technology",
-    "published": "2026-12-11T17:52:00Z"
-  },
-  {
-    "title": "systemd 263-rc3 Tightens Machine Names to Prevent DNS Shadowing",
-    "source": "Phoronix",
-    "extract": "A behavioural change in systemd 263-rc3 restricts machine names exposed through nss-mymachines and systemd-machined's resolved integration to single-label names. The change prevents a locally registered machine from shadowing a fully qualified name in the global DNS namespace.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/systemd-263-rc3",
-    "category": "Technology",
-    "published": "2026-12-11T13:00:00Z"
-  },
-  {
-    "title": "GStreamer 1.28.10 Ships Security, Playback and Stability Fixes",
-    "source": "GStreamer Project",
-    "extract": "The cross-platform multimedia framework's 1.28.10 maintenance release includes security fixes and improvements to playback, WebRTC, CUDA handling, Qt bindings, AV1 encoding and fragmented MP4 muxing. The project recommends the update for users on the 1.28 series.",
-    "image": null,
-    "link": "https://gstreamer.freedesktop.org/news/",
-    "category": "Technology",
-    "published": "2026-12-10T23:00:00Z"
-  },
-  {
-    "title": "The Best Recent Science Fiction, Fantasy and Horror: Four Books Reviewed",
-    "source": "The Guardian",
-    "extract": "Lisa Tuttle reviews four speculative-fiction releases, including Adam Roberts's alternate-history Frankenstein Rex, Jacques Abeille's newly translated surrealist fantasy The Statuary Gardens, an extensive Adrian Tchaikovsky short-story collection and the AI-themed opening volume of The Evol Algorithm trilogy.",
-    "image": "https://i.guim.co.uk/img/media/30bbf9d2f248375712c82755709c1371763b84cf/0_0_975_1500/master/975.jpg?crop=none&dpr=1&s=none&width=120",
-    "link": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
-    "category": "Books",
-    "published": "2026-12-11T12:00:00Z"
+    "link": "https://blog.f1livepulse.com/fia-awards-2026-shanghai-every-winner-roundup",
+    "category": "Automotive",
+    "published": "2026-12-12T16:13:00Z"
   }
 ]
