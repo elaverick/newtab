@@ -1,29 +1,47 @@
 [
   {
-    "title": "Debian 13 with GNOME Runs on the 2020 iPad Pro",
-    "source": "LavX News",
-    "extract": "Developer Pauli1Go has published a toolchain for running Debian 13 with GNOME on the A12Z iPad Pro. The port supports the 120 Hz display, Mesa Asahi graphics acceleration, Vulkan, hardware video decoding, Wi-Fi and Bluetooth, while retaining iPadOS on internal storage. Booting remains tethered and requires an external microcontroller and a boot-ROM exploit.",
-    "image": null,
-    "link": "https://news.lavx.hu/article/debian-13-with-gnome-runs-on-ipad-pro-2020-a12z-via-tethered-boot-exploit",
-    "category": "Technology",
-    "published": "2026-12-13T03:10:00Z"
-  },
-  {
-    "title": "Rust Replaces Linux's C Binder Driver",
-    "source": "The Register",
-    "extract": "Linux has completely replaced its C Binder driver with a Rust implementation, an important step in bringing memory-safe systems code into a core Android-related kernel subsystem. The Register examines how Rust is gaining a larger role in Linux development and the engineering debate around that transition.",
-    "image": null,
-    "link": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-    "category": "Technology",
-    "published": "2026-12-12T08:33:00Z"
-  },
-  {
-    "title": "Kimi Antonelli and the 2026 Champions Honoured at FIA Awards in Shanghai",
-    "source": "F1 Live Pulse",
-    "extract": "The 2026 FIA Awards ceremony in Shanghai celebrated champions from Formula 1, Formula E, endurance racing, rallying, rally-raid and karting. Kimi Antonelli received the Formula 1 drivers' trophy as the youngest world champion in the sport's history, with dozens of other title winners recognised across the disciplines.",
-    "image": null,
-    "link": "https://blog.f1livepulse.com/fia-awards-2026-shanghai-every-winner-roundup",
+    "title": "Aston Martin terminates partnership with drone maker Ondas after backlash",
+    "source": "The Guardian",
+    "extract": "Aston Martin's Formula One team ended its commercial and engineering partnership with Ondas with immediate effect, following staff departures and scrutiny of the company's military drone contracts. The episode has also raised questions about due diligence and commercial-partnership oversight in Formula One.",
+    "image": "https://i.guim.co.uk/img/media/cb69e2172b5911aa9435e170a4e0a7845ac3e54f/330_0_3987_3190/master/3987.jpg?crop=none&dpr=1&s=none&width=465",
+    "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
     "category": "Automotive",
-    "published": "2026-12-12T16:13:00Z"
+    "published": "2026-12-13T21:27:00Z"
+  },
+  {
+    "title": "AMD's FastFlowLM 1.0.16 brings OGA-HIPEP GPU acceleration to Linux",
+    "source": "Phoronix",
+    "extract": "FastFlowLM 1.0.16 adds preview support for the OGA-HIPEP execution backend on Linux, extending the AMD-focused inference software beyond Ryzen AI NPUs to a GPU execution path using ONNX Runtime GenAI and ROCm HIP. The release also expands model support and improves speculative decoding.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+    "category": "Technology",
+    "published": "2026-12-13T11:29:00Z"
+  },
+  {
+    "title": "Experimental ReFS Linux driver adds initial write support",
+    "source": "Phoronix",
+    "extract": "An experimental open-source Linux driver for Microsoft's ReFS has moved beyond read-only access. It now offers preliminary write support for ReFS 3.4 and newer, plus the ability to create filesystems using a new mkfs.refs tool. The implementation remains experimental and has limitations.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+    "category": "Technology",
+    "published": "2026-12-13T14:00:00Z"
+  },
+  {
+    "title": "X.Org input drivers receive their first releases in years",
+    "source": "Phoronix",
+    "extract": "Several long-standing xf86-input drivers have received new releases, with updates to the Elo touchscreen, keyboard, mouse, Synaptics touchpad, VMware mouse and void drivers. The releases bring Meson build-system support alongside compiler compatibility and maintenance fixes, benefiting users who still rely on the X.Org Server.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
+    "category": "Technology",
+    "published": "2026-12-13T11:11:00Z"
+  },
+  {
+    "title": "Open-source Nouveau driver gains NVIDIA GV11B support for Linux 7.5",
+    "source": "Phoronix",
+    "extract": "The Nouveau open-source graphics driver is gaining support for NVIDIA's GV11B integrated Volta GPU, used in Jetson Xavier hardware. The work fills a long-standing gap for the full GV11B configuration, which is not covered by the in-development Nova driver because Volta lacks the GPU System Processor required by that newer effort.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
+    "category": "Technology",
+    "published": "2026-12-13T02:02:00Z"
   }
 ]
