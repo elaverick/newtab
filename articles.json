@@ -1,47 +1,83 @@
 [
   {
-    "title": "Aston Martin terminates partnership with drone maker Ondas after backlash",
-    "source": "The Guardian",
-    "extract": "Aston Martin's Formula One team ended its commercial and engineering partnership with Ondas with immediate effect, following staff departures and scrutiny of the company's military drone contracts. The episode has also raised questions about due diligence and commercial-partnership oversight in Formula One.",
-    "image": "https://i.guim.co.uk/img/media/cb69e2172b5911aa9435e170a4e0a7845ac3e54f/330_0_3987_3190/master/3987.jpg?crop=none&dpr=1&s=none&width=465",
-    "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+    "title": "McLaren sets out its return-to-Le Mans Hypercar plans and Triple Crown ambition",
+    "source": "McLaren Racing",
+    "extract": "In his end-of-season letter, CEO Zak Brown says development of McLaren's MCL-HY Hypercar has gone well ahead of its 2027 World Endurance Championship debut. He also outlines the team's ambition to win the Monaco Grand Prix, Indianapolis 500 and 24 Hours of Le Mans across its Formula 1, IndyCar and endurance programmes.",
+    "image": "https://images.ctfassets.net/gy95mqeyjg28/3T2Yc6gorpc9Y96yTUxbdF/b68b59b7f24f977500aa1a0d473a5755/2305266434.jpg?fm=webp&q=75&w=3840",
+    "link": "https://www.mclaren.com/racing/latest-news/2026/zak-brown-end-of-season-letter-to-fans-583131/",
     "category": "Automotive",
-    "published": "2026-12-13T21:27:00Z"
+    "published": "2026-12-14T14:00:00Z"
   },
   {
-    "title": "AMD's FastFlowLM 1.0.16 brings OGA-HIPEP GPU acceleration to Linux",
+    "title": "PureDarwin 2026.12 arrives after an eight-year hiatus",
     "source": "Phoronix",
-    "extract": "FastFlowLM 1.0.16 adds preview support for the OGA-HIPEP execution backend on Linux, extending the AMD-focused inference software beyond Ryzen AI NPUs to a GPU execution path using ONNX Runtime GenAI and ROCm HIP. The release also expands model support and improves speculative decoding.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+    "extract": "The community project built from Apple's open-source Darwin code has released its first version in eight years. PureDarwin 2026.12 uses Darwin 25.5 and combines the XNU kernel and Unix userland with a Wayland desktop, drivers ported from Linux and FreeBSD, and support for x86-64 and selected ARM hardware including the ThinkPad X13s.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=puredarwin",
+    "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
     "category": "Technology",
-    "published": "2026-12-13T11:29:00Z"
+    "published": "2026-12-14T01:41:00Z"
   },
   {
-    "title": "Experimental ReFS Linux driver adds initial write support",
+    "title": "Linux 7.4-rc7 released as Torvalds urges developers to ignore AI-generated noise over the holidays",
     "source": "Phoronix",
-    "extract": "An experimental open-source Linux driver for Microsoft's ReFS has moved beyond read-only access. It now offers preliminary write support for ReFS 3.4 and newer, plus the ability to create filesystems using a new mkfs.refs tool. The implementation remains experimental and has limitations.",
+    "extract": "The seventh release candidate for Linux 7.4 includes fixes across drivers, filesystems, networking and core code, with the stable release still targeted ahead of Christmas. Linus Torvalds says many small edge-case reports appear to be AI-generated and advises maintainers to disregard the noise during the holiday break.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
     "category": "Technology",
-    "published": "2026-12-13T14:00:00Z"
+    "published": "2026-12-13T22:45:00Z"
   },
   {
-    "title": "X.Org input drivers receive their first releases in years",
+    "title": "DRBD set for a major revival in the Linux 7.5 kernel",
     "source": "Phoronix",
-    "extract": "Several long-standing xf86-input drivers have received new releases, with updates to the Elo touchscreen, keyboard, mouse, Synaptics touchpad, VMware mouse and void drivers. The releases bring Meson build-system support alongside compiler compatibility and maintenance fixes, benefiting users who still rely on the X.Org Server.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
+    "extract": "The mainline Linux Distributed Replicated Block Device code is being brought back into line with the newer DRBD 9.x work. The substantial update adds TCP transport, a more flexible transport layer and DAX/PMEM metadata support, with nearly 62,000 lines added to the kernel tree.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=drbd_med",
+    "link": "https://www.phoronix.com/news/Linux-7.5-DRBD",
     "category": "Technology",
-    "published": "2026-12-13T11:11:00Z"
+    "published": "2026-12-14T12:57:00Z"
   },
   {
-    "title": "Open-source Nouveau driver gains NVIDIA GV11B support for Linux 7.5",
+    "title": "Reverse-engineered Broadcom Wi-Fi 6 driver posted for Linux",
     "source": "Phoronix",
-    "extract": "The Nouveau open-source graphics driver is gaining support for NVIDIA's GV11B integrated Volta GPU, used in Jetson Xavier hardware. The work fills a long-standing gap for the full GV11B configuration, which is not covered by the in-development Nova driver because Volta lacks the GPU System Processor required by that newer effort.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
+    "extract": "BRCMAX is a new open-source SoftMAC driver for Broadcom BCM47622 802.11ax hardware used in access points and routers. Developed through reverse engineering of the proprietary driver and hardware register dumps, the initial code already supports access-point and station modes, several Wi-Fi rates and hardware encryption features.",
+    "image": "https://www.phoronix.net/image.php?id=2026&image=asus_router_med",
+    "link": "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver",
     "category": "Technology",
-    "published": "2026-12-13T02:02:00Z"
+    "published": "2026-12-14T11:11:00Z"
+  },
+  {
+    "title": "Raspberry Pi 4 networking gains jumbo-frame support in Linux 7.5",
+    "source": "Phoronix",
+    "extract": "The Broadcom GENET Ethernet driver used by Raspberry Pi 4 hardware is gaining support for jumbo frames in the upcoming Linux 7.5 kernel. Testing on Raspberry Pi Compute Module 4 showed TCP throughput rising from about 940 Mb/s with the standard MTU to around 990 Mb/s with an MTU of 9000.",
+    "image": "https://www.phoronix.net/image.php?id=raspberry-pi4-benchmarks&image=raspberry_pi4_3_med",
+    "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
+    "category": "Technology",
+    "published": "2026-12-14T16:57:00Z"
+  },
+  {
+    "title": "Linux proposal could batch child-process notifications with up to 128 times fewer system calls",
+    "source": "Phoronix",
+    "extract": "A proposed Notification Aggregator for Nested Activity adds waitid_batch(), allowing a process to collect status information for as many as 128 child processes in one system call. The proposal's developer reports substantially lower process-reaping overhead in large workloads; the patch series is under review on the Linux kernel mailing list.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
+    "category": "Technology",
+    "published": "2026-12-14T14:05:00Z"
+  },
+  {
+    "title": "Etnavk project begins work on an open-source Vulkan driver for Vivante GPUs",
+    "source": "Phoronix",
+    "extract": "Mesa developer Christian Gmeiner is developing Etnavk, a new Vulkan driver targeting Vivante GC7000 graphics hardware such as the GPU in the NXP i.MX8MQ. The early code aims for Vulkan 1.3 support, extending the existing Etnaviv open-source graphics work beyond OpenGL, although the driver is not yet upstream or Khronos-conformant.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
+    "category": "Technology",
+    "published": "2026-12-14T11:00:00Z"
+  },
+  {
+    "title": "Snapdragon X2 Elite Extreme shows promising Linux performance in ASUS Zenbook A16 testing",
+    "source": "Phoronix",
+    "extract": "Phoronix has begun testing Qualcomm's Snapdragon X2 Elite Extreme in the ASUS Zenbook A16 using an Ubuntu 26.10 concept image. The review reports a smooth live-boot experience with accelerated graphics already working and examines the growing contribution of Qualcomm laptop support to the mainline Linux kernel.",
+    "image": null,
+    "link": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+    "category": "Technology",
+    "published": "2026-12-14T21:56:00Z"
   }
 ]
