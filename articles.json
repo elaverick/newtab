@@ -1,83 +1,110 @@
 [
   {
-    "title": "McLaren sets out its return-to-Le Mans Hypercar plans and Triple Crown ambition",
-    "source": "McLaren Racing",
-    "extract": "In his end-of-season letter, CEO Zak Brown says development of McLaren's MCL-HY Hypercar has gone well ahead of its 2027 World Endurance Championship debut. He also outlines the team's ambition to win the Monaco Grand Prix, Indianapolis 500 and 24 Hours of Le Mans across its Formula 1, IndyCar and endurance programmes.",
-    "image": "https://images.ctfassets.net/gy95mqeyjg28/3T2Yc6gorpc9Y96yTUxbdF/b68b59b7f24f977500aa1a0d473a5755/2305266434.jpg?fm=webp&q=75&w=3840",
-    "link": "https://www.mclaren.com/racing/latest-news/2026/zak-brown-end-of-season-letter-to-fans-583131/",
-    "category": "Automotive",
-    "published": "2026-12-14T14:00:00Z"
-  },
-  {
-    "title": "PureDarwin 2026.12 arrives after an eight-year hiatus",
+    "title": "Fedora 46 considers replacing legacy framebuffer boot logging with DRM Log",
     "source": "Phoronix",
-    "extract": "The community project built from Apple's open-source Darwin code has released its first version in eight years. PureDarwin 2026.12 uses Darwin 25.5 and combines the XNU kernel and Unix userland with a Wayland desktop, drivers ported from Linux and FreeBSD, and support for x86-64 and selected ARM hardware including the ThinkPad X13s.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=puredarwin",
-    "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
-    "category": "Technology",
-    "published": "2026-12-14T01:41:00Z"
-  },
-  {
-    "title": "Linux 7.4-rc7 released as Torvalds urges developers to ignore AI-generated noise over the holidays",
-    "source": "Phoronix",
-    "extract": "The seventh release candidate for Linux 7.4 includes fixes across drivers, filesystems, networking and core code, with the stable release still targeted ahead of Christmas. Linus Torvalds says many small edge-case reports appear to be AI-generated and advises maintainers to disregard the noise during the holiday break.",
+    "extract": "Fedora is proposing to use the kernel's DRM Log client for boot messages instead of framebuffer emulation. With KMSCON already replacing the traditional framebuffer console for virtual terminals, the change would remove another legacy framebuffer component from the default boot path; the proposal still requires FESCo approval.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+    "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
     "category": "Technology",
-    "published": "2026-12-13T22:45:00Z"
+    "published": "2026-12-16T01:32:00Z"
   },
   {
-    "title": "DRBD set for a major revival in the Linux 7.5 kernel",
+    "title": "FreeBSD Foundation receives more than $450,000 for AI-assisted vulnerability discovery",
     "source": "Phoronix",
-    "extract": "The mainline Linux Distributed Replicated Block Device code is being brought back into line with the newer DRBD 9.x work. The substantial update adds TCP transport, a more flexible transport layer and DAX/PMEM metadata support, with nearly 62,000 lines added to the kernel tree.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=drbd_med",
-    "link": "https://www.phoronix.com/news/Linux-7.5-DRBD",
-    "category": "Technology",
-    "published": "2026-12-14T12:57:00Z"
-  },
-  {
-    "title": "Reverse-engineered Broadcom Wi-Fi 6 driver posted for Linux",
-    "source": "Phoronix",
-    "extract": "BRCMAX is a new open-source SoftMAC driver for Broadcom BCM47622 802.11ax hardware used in access points and routers. Developed through reverse engineering of the proprietary driver and hardware register dumps, the initial code already supports access-point and station modes, several Wi-Fi rates and hardware encryption features.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=asus_router_med",
-    "link": "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver",
-    "category": "Technology",
-    "published": "2026-12-14T11:11:00Z"
-  },
-  {
-    "title": "Raspberry Pi 4 networking gains jumbo-frame support in Linux 7.5",
-    "source": "Phoronix",
-    "extract": "The Broadcom GENET Ethernet driver used by Raspberry Pi 4 hardware is gaining support for jumbo frames in the upcoming Linux 7.5 kernel. Testing on Raspberry Pi Compute Module 4 showed TCP throughput rising from about 940 Mb/s with the standard MTU to around 990 Mb/s with an MTU of 9000.",
-    "image": "https://www.phoronix.net/image.php?id=raspberry-pi4-benchmarks&image=raspberry_pi4_3_med",
-    "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
-    "category": "Technology",
-    "published": "2026-12-14T16:57:00Z"
-  },
-  {
-    "title": "Linux proposal could batch child-process notifications with up to 128 times fewer system calls",
-    "source": "Phoronix",
-    "extract": "A proposed Notification Aggregator for Nested Activity adds waitid_batch(), allowing a process to collect status information for as many as 128 child processes in one system call. The proposal's developer reports substantially lower process-reaping overhead in large workloads; the patch series is under review on the Linux kernel mailing list.",
+    "extract": "The FreeBSD Foundation has secured more than $450,000 from the Alpha-Omega Project and Sovereign Tech Agency to expand AI-assisted vulnerability discovery. The work is split between proactive tooling to find weaknesses in future changes and operational triage and remediation of newly reported vulnerabilities.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
+    "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
     "category": "Technology",
-    "published": "2026-12-14T14:05:00Z"
+    "published": "2026-12-15T21:11:00Z"
   },
   {
-    "title": "Etnavk project begins work on an open-source Vulkan driver for Vivante GPUs",
+    "title": "chipStar 1.4 adds an experimental Vulkan backend for AMD HIP programs",
     "source": "Phoronix",
-    "extract": "Mesa developer Christian Gmeiner is developing Etnavk, a new Vulkan driver targeting Vivante GC7000 graphics hardware such as the GPU in the NXP i.MX8MQ. The early code aims for Vulkan 1.3 support, extending the existing Etnaviv open-source graphics work beyond OpenGL, although the driver is not yet upstream or Khronos-conformant.",
+    "extract": "The open-source chipStar project has added an experimental Vulkan backend, offering another route for running AMD HIP programs across GPUs from different vendors. The developers have tested Apple M4, AMD Radeon, Intel Arc and NVIDIA hardware; the backend remains experimental and depends on supporting SPIR-V, Vulkan 1.3 and libclc components.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
+    "link": "https://www.phoronix.com/news/chipStar-1.4",
     "category": "Technology",
-    "published": "2026-12-14T11:00:00Z"
+    "published": "2026-12-15T18:50:00Z"
   },
   {
-    "title": "Snapdragon X2 Elite Extreme shows promising Linux performance in ASUS Zenbook A16 testing",
+    "title": "Six years of Linux kernel development measured in a broad LTS performance comparison",
     "source": "Phoronix",
-    "extract": "Phoronix has begun testing Qualcomm's Snapdragon X2 Elite Extreme in the ASUS Zenbook A16 using an Ubuntu 26.10 concept image. The review reports a smooth live-boot experience with accelerated graphics already working and examines the growing contribution of Qualcomm laptop support to the mainline Linux kernel.",
+    "extract": "A new benchmark compares Linux 5.10 through 7.4 on the same Threadripper PRO workstation, including several intervening LTS releases. Across the tested kernels, the geometric-mean performance improved by 24%, while the newer kernel generations also delivered the measured workloads at substantially lower CPU power.",
     "image": null,
-    "link": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+    "link": "https://www.phoronix.com/review/linux-510-linux-74",
     "category": "Technology",
-    "published": "2026-12-14T21:56:00Z"
+    "published": "2026-12-15T17:00:00Z"
+  },
+  {
+    "title": "FreeBSD 15.2 lands with post-quantum cryptography support and driver improvements",
+    "source": "Phoronix",
+    "extract": "FreeBSD 15.2 is now available as the latest stable release, bringing post-quantum cryptography support alongside a range of driver and other operating-system improvements. The release continues the project's platform work ahead of the next major FreeBSD generation.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-Released",
+    "category": "Technology",
+    "published": "2026-12-15T17:12:00Z"
+  },
+  {
+    "title": "Nouveau patches aim to stop needlessly waking sleeping NVIDIA laptop GPUs",
+    "source": "Phoronix",
+    "extract": "Red Hat developer David Airlie has posted Nouveau changes intended to avoid waking a secondary NVIDIA GPU merely to enumerate Vulkan devices. Lazy initialisation and a new userspace probing API could remove unnecessary power-state transitions and delays on hybrid-graphics laptops; the work may target Linux 7.6.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
+    "category": "Technology",
+    "published": "2026-12-15T14:58:00Z"
+  },
+  {
+    "title": "RADV gains a small VirtIO change that improves Vulkan performance in virtual machines",
+    "source": "Phoronix",
+    "extract": "A Mesa 27.0 change lets the Radeon RADV Vulkan driver return from vkQueueSubmit earlier while VirtIO host synchronisation completes on a runtime submit thread. Phoronix reports measurable GFXBench gains from a very small patch, benefiting virtualised workloads using the RADV driver.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
+    "category": "Technology",
+    "published": "2026-12-15T14:38:00Z"
+  },
+  {
+    "title": "AMD updates its in-house Ryzen AI Linux platform to Linux 7.3",
+    "source": "Phoronix",
+    "extract": "AMD's Ryzen AI Developer Platform has moved to a Debian 13.8 base and an updated Linux 7.3 kernel. The November update also incorporates ROCm 10.1, newer AI software packages, an updated package-management experience and improvements to model, container and firmware management.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
+    "category": "Technology",
+    "published": "2026-12-15T11:21:00Z"
+  },
+  {
+    "title": "Debian 14 publishes its initial freeze dates as the release team targets a quicker cycle",
+    "source": "Phoronix",
+    "extract": "The Debian release team has announced the initial schedule for Debian 14, codenamed Forky. The current plan sets the initial transition and toolchain freeze for 15 March, a soft freeze for 15 April and hard freezes beginning in May, with the final full-freeze date still to be decided.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
+    "category": "Technology",
+    "published": "2026-12-15T10:55:00Z"
+  },
+  {
+    "title": "The Go project sets expectations for contributions written with AI assistance",
+    "source": "Phoronix",
+    "extract": "The Go project now expects contributors to self-review AI-assisted code and bug reports, understand every change they submit and take responsibility for its quality. The guidance responds to a sharp rise in contribution volume and maintainer workload, while keeping human judgement and accountability central to the review process.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+    "category": "Technology",
+    "published": "2026-12-15T10:45:00Z"
+  },
+  {
+    "title": "libinput 1.33 adds click lock and more precise multi-finger tap behaviour",
+    "source": "Phoronix",
+    "extract": "The new libinput release adds click lock, allowing a logical button press to remain held after the physical button is released until another click. It also introduces left-right-none three-finger tap mapping and a configuration option to restrict which fingers can initiate multi-finger drag gestures.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/libinput-1.33",
+    "category": "Technology",
+    "published": "2026-12-15T10:38:00Z"
+  },
+  {
+    "title": "Garbage announce 2027 UK headline tour dates alongside Foo Fighters shows",
+    "source": "NME",
+    "extract": "Garbage have announced a run of UK headline dates for September 2027, adding Nottingham, Birmingham, Bristol and Manchester shows around their support appearances with Foo Fighters at Wembley and Murrayfield. Shirley Manson says the band had expected a quieter studio year, but the new invitations have changed those plans.",
+    "image": null,
+    "link": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
+    "category": "Music",
+    "published": "2026-12-15T14:52:00Z"
   }
 ]
