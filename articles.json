@@ -1,110 +1,110 @@
 [
   {
-    "title": "Fedora 46 considers replacing legacy framebuffer boot logging with DRM Log",
+    "title": "Linux 7.5 is shaping up to bring RDNA5 support, Apple M-series enablement and AI-agent skills",
     "source": "Phoronix",
-    "extract": "Fedora is proposing to use the kernel's DRM Log client for boot messages instead of framebuffer emulation. With KMSCON already replacing the traditional framebuffer console for virtual terminals, the change would remove another legacy framebuffer component from the default boot path; the proposal still requires FESCo approval.",
+    "extract": "Phoronix's preview of the upcoming Linux 7.5 merge window highlights AMD RDNA5 graphics enablement, Intel Crescent Island GPU support enabled by default, initial Apple M4 Pro/Max and M5 support, in-kernel QUIC, faster kernel builds and new guidance for AI agents working on kernel development tasks.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
     "category": "Technology",
-    "published": "2026-12-16T01:32:00Z"
+    "published": "2026-12-17T01:58:00Z"
   },
   {
-    "title": "FreeBSD Foundation receives more than $450,000 for AI-assisted vulnerability discovery",
+    "title": "Linux program loading research delivers 2.7x to 11x speed-ups",
     "source": "Phoronix",
-    "extract": "The FreeBSD Foundation has secured more than $450,000 from the Alpha-Omega Project and Sovereign Tech Agency to expand AI-assisted vulnerability discovery. The work is split between proactive tooling to find weaknesses in future changes and operational triage and remediation of newly reported vulnerabilities.",
+    "extract": "Research by Mold linker developer Rui Ueyama and University of Tokyo researcher Takahiro Shinagawa changes how the linker, loader and kernel share ELF relocation work. Their prototype loaded twelve tested applications, including Clang, FFmpeg and LibreOffice, between 2.7 and 11 times faster while remaining compatible with ASLR.",
     "image": null,
-    "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
+    "link": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
     "category": "Technology",
-    "published": "2026-12-15T21:11:00Z"
+    "published": "2026-12-17T00:33:00Z"
   },
   {
-    "title": "chipStar 1.4 adds an experimental Vulkan backend for AMD HIP programs",
+    "title": "Valve developer improves Vulkan sparse support on first-generation GCN Radeon GPUs",
     "source": "Phoronix",
-    "extract": "The open-source chipStar project has added an experimental Vulkan backend, offering another route for running AMD HIP programs across GPUs from different vendors. The developers have tested Apple M4, AMD Radeon, Intel Arc and NVIDIA hardware; the backend remains experimental and depends on supporting SPIR-V, Vulkan 1.3 and libclc components.",
+    "extract": "Timur Kristóf has merged fixes that make Vulkan sparse support sufficiently reliable to enable by default on discrete GCN 1.0 GPUs, with related fixes for Fiji hardware. Sparse resources are useful for virtual texturing, streaming and reducing video-memory fragmentation, and the changes are queued for Mesa 27.0.",
     "image": null,
-    "link": "https://www.phoronix.com/news/chipStar-1.4",
+    "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
     "category": "Technology",
-    "published": "2026-12-15T18:50:00Z"
+    "published": "2026-12-16T19:14:00Z"
   },
   {
-    "title": "Six years of Linux kernel development measured in a broad LTS performance comparison",
+    "title": "X.Org Server 26.1 arrives as its first major release in five years",
     "source": "Phoronix",
-    "extract": "A new benchmark compares Linux 5.10 through 7.4 on the same Threadripper PRO workstation, including several intervening LTS releases. Across the tested kernels, the geometric-mean performance improved by 24%, while the newer kernel generations also delivered the measured workloads at substantially lower CPU power.",
+    "extract": "The new X.Org Server release moves fully to Meson, retires Autoconf and Automake support, removes byte-swapped client support and includes security hardening. It also adds the DPMSInfoNotify event, a BSD DRM platform, improved Xvfb multi-CRTC support and changes to log-file locations.",
     "image": null,
-    "link": "https://www.phoronix.com/review/linux-510-linux-74",
+    "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
     "category": "Technology",
-    "published": "2026-12-15T17:00:00Z"
+    "published": "2026-12-16T17:52:00Z"
   },
   {
-    "title": "FreeBSD 15.2 lands with post-quantum cryptography support and driver improvements",
+    "title": "Linux 7.5 prepares faster AES-GCM cryptography for modern Intel and AMD CPUs",
     "source": "Phoronix",
-    "extract": "FreeBSD 15.2 is now available as the latest stable release, bringing post-quantum cryptography support alongside a range of driver and other operating-system improvements. The release continues the project's platform work ahead of the next major FreeBSD generation.",
+    "extract": "Google engineer Eric Biggers has ported hand-optimised AES-GCM assembly paths for AES-NI, AVX2 and AVX-512 into the Linux kernel's libcrypto library. The staged changes show performance gains on modern processors and are queued for the Linux 7.5 development cycle.",
     "image": null,
-    "link": "https://www.phoronix.com/news/FreeBSD-15.2-Released",
+    "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
     "category": "Technology",
-    "published": "2026-12-15T01:12:00Z"
+    "published": "2026-12-16T17:32:00Z"
   },
   {
-    "title": "Nouveau patches aim to stop needlessly waking sleeping NVIDIA laptop GPUs",
+    "title": "Bcachefs 1.40 benchmarks reveal faster random reads after its Rust conversion",
     "source": "Phoronix",
-    "extract": "Red Hat developer David Airlie has posted Nouveau changes intended to avoid waking a secondary NVIDIA GPU merely to enumerate Vulkan devices. Lazy initialisation and a new userspace probing API could remove unnecessary power-state transitions and delays on hybrid-graphics laptops; the work may target Linux 7.6.",
+    "extract": "Phoronix has benchmarked Bcachefs 1.40.1 against 1.39.7 following the project's completion of its conversion from C to Rust. The results show improved random-read performance in some workloads but regressions elsewhere, making this a useful early look at the trade-offs in the substantial rewrite.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
+    "link": "https://www.phoronix.com/review/bcachefs-140",
     "category": "Technology",
-    "published": "2026-12-15T14:58:00Z"
+    "published": "2026-12-16T14:47:00Z"
   },
   {
-    "title": "RADV gains a small VirtIO change that improves Vulkan performance in virtual machines",
+    "title": "XWayland 26.1 brings two years of improvements to the X11 compatibility layer",
     "source": "Phoronix",
-    "extract": "A Mesa 27.0 change lets the Radeon RADV Vulkan driver return from vkQueueSubmit earlier while VirtIO host synchronisation completes on a runtime submit thread. Phoronix reports measurable GFXBench gains from a very small patch, benefiting virtualised workloads using the RADV driver.",
+    "extract": "XWayland 26.1 is the first feature release since 24.1. It improves rootful clipboard integration, RandR mode handling and multi-seat support through X Input 2, adds Wayland protocol support and removes EGLStream support following NVIDIA's move away from it.",
     "image": null,
-    "link": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
+    "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
     "category": "Technology",
-    "published": "2026-12-15T14:38:00Z"
+    "published": "2026-12-16T14:17:00Z"
   },
   {
-    "title": "AMD updates its in-house Ryzen AI Linux platform to Linux 7.3",
+    "title": "Linux 7.4 highlights major gains for AMD graphics, IOMMU and newer hardware",
     "source": "Phoronix",
-    "extract": "AMD's Ryzen AI Developer Platform has moved to a Debian 13.8 base and an updated Linux 7.3 kernel. The November update also incorporates ROCm 10.1, newer AI software packages, an updated package-management experience and improvements to model, container and firmware management.",
+    "extract": "A feature round-up of the upcoming Linux 7.4 kernel highlights AMDGPU HDMI 2.1 enabled by default, IOMMU PerfOpt improvements for AMD APUs, Btrfs performance work and initial bring-up for Apple M4 and A18 Pro. It also covers early Steam Frame support and additional Snapdragon X2 laptop enablement.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
+    "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
     "category": "Technology",
-    "published": "2026-12-15T11:21:00Z"
+    "published": "2026-12-16T13:48:00Z"
   },
   {
-    "title": "Debian 14 publishes its initial freeze dates as the release team targets a quicker cycle",
+    "title": "Linux DRM patch series proposes a common way to identify integrated and discrete GPUs",
     "source": "Phoronix",
-    "extract": "The Debian release team has announced the initial schedule for Debian 14, codenamed Forky. The current plan sets the initial transition and toolchain freeze for 15 March, a soft freeze for 15 April and hard freezes beginning in May, with the final full-freeze date still to be decided.",
+    "extract": "A multi-driver patch series proposes a gpu_type sysfs attribute that reports whether a graphics device is integrated or discrete. The work extends beyond an AMDGPU-specific proposal to cover Intel i915, Intel Xe, AMD Radeon, AMDGPU and Nouveau, giving scripts and desktop software a consistent way to identify GPU type.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
+    "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
     "category": "Technology",
-    "published": "2026-12-15T10:55:00Z"
+    "published": "2026-12-16T12:19:00Z"
   },
   {
-    "title": "The Go project sets expectations for contributions written with AI assistance",
+    "title": "Linux Zswap patches show promising gains from batching entry freeing",
     "source": "Phoronix",
-    "extract": "The Go project now expects contributors to self-review AI-assisted code and bug reports, understand every change they submit and take responsibility for its quality. The guidance responds to a sharp rise in contribution volume and maintainer workload, while keeping human judgement and accountability central to the review process.",
+    "extract": "Kernel developer Yosry Ahmed has posted RFC patches that batch Zswap entry freeing, LRU deletion and related zsmalloc object operations. Early benchmark results show promising performance improvements for Zswap, the compressed-memory cache commonly used in front of disk swap.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+    "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
     "category": "Technology",
-    "published": "2026-12-15T10:45:00Z"
+    "published": "2026-12-16T11:15:00Z"
   },
   {
-    "title": "libinput 1.33 adds click lock and more precise multi-finger tap behaviour",
+    "title": "Intel extends Linear Address Space Separation protection to KVM virtual machines",
     "source": "Phoronix",
-    "extract": "The new libinput release adds click lock, allowing a logical button press to remain held after the physical button is released until another click. It also introduces left-right-none three-finger tap mapping and a configuration option to restrict which fingers can initiate multi-finger drag gestures.",
+    "extract": "Intel patches queued for Linux 7.5 extend Linear Address Space Separation to KVM. LASS helps block accesses across the user/kernel boundary to harden systems against speculative-execution side channels, and the virtualisation support brings the protection to guests running on supported Xeon 6 and Lunar Lake-or-newer processors.",
     "image": null,
-    "link": "https://www.phoronix.com/news/libinput-1.33",
+    "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
     "category": "Technology",
-    "published": "2026-12-15T10:38:00Z"
+    "published": "2026-12-16T11:01:00Z"
   },
   {
-    "title": "Garbage announce 2027 UK headline tour dates alongside Foo Fighters shows",
-    "source": "NME",
-    "extract": "Garbage have announced a run of UK headline dates for September 2027, adding Nottingham, Birmingham, Bristol and Manchester shows around their support appearances with Foo Fighters at Wembley and Murrayfield. Shirley Manson says the band had expected a quieter studio year, but the new invitations have changed those plans.",
+    "title": "A reverse-engineered Razer fan controller driver is heading for Linux 7.5",
+    "source": "Phoronix",
+    "extract": "An open-source contributor has reverse-engineered Razer's Synapse software to develop a mainline Linux hardware-monitoring driver for the Razer PWM PC Fan Controller. The controller supports up to eight fans, and the new driver exposes fan speeds and PWM control through the standard HWMON interfaces.",
     "image": null,
-    "link": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
-    "category": "Music",
-    "published": "2026-12-15T14:52:00Z"
+    "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
+    "category": "Technology",
+    "published": "2026-12-16T10:47:00Z"
   }
 ]
