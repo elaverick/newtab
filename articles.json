@@ -1,110 +1,92 @@
 [
   {
-    "title": "Linux 7.5 is shaping up to bring RDNA5 support, Apple M-series enablement and AI-agent skills",
+    "title": "Former VirtualBox developers consider a community fork to keep the project alive",
     "source": "Phoronix",
-    "extract": "Phoronix's preview of the upcoming Linux 7.5 merge window highlights AMD RDNA5 graphics enablement, Intel Crescent Island GPU support enabled by default, initial Apple M4 Pro/Max and M5 support, in-kernel QUIC, faster kernel builds and new guidance for AI agents working on kernel development tasks.",
+    "extract": "Former VirtualBox developers are evaluating a path to continue the virtualisation software under a new name. Alexander Eichner clarified that this is a personal update, not an official Oracle announcement, but it offers a possible community-led future for a long-running desktop and server virtualisation tool.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
+    "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
     "category": "Technology",
-    "published": "2026-12-17T01:58:00Z"
+    "published": "2026-12-17T11:21:00Z"
   },
   {
-    "title": "Linux program loading research delivers 2.7x to 11x speed-ups",
+    "title": "GCC 17 gains AVX10.3, ACEv2 and support for Intel's Razor Lake and Coral Rapids",
     "source": "Phoronix",
-    "extract": "Research by Mold linker developer Rui Ueyama and University of Tokyo researcher Takahiro Shinagawa changes how the linker, loader and kernel share ELF relocation work. Their prototype loaded twelve tested applications, including Clang, FFmpeg and LibreOffice, between 2.7 and 11 times faster while remaining compatible with ASLR.",
+    "extract": "Late additions to GCC 17 include initial AVX10.3 support, new reduced-precision AI Compute Extensions v2 from AMD and Intel, and compiler targets for Intel Razor Lake client CPUs and Coral Rapids servers. The changes give toolchains an early start ahead of those future processor platforms.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
+    "link": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
     "category": "Technology",
-    "published": "2026-12-17T00:33:00Z"
+    "published": "2026-12-17T11:11:00Z"
   },
   {
-    "title": "Valve developer improves Vulkan sparse support on first-generation GCN Radeon GPUs",
+    "title": "Intel's open-source IWD wireless daemon has seen no development for nine months",
     "source": "Phoronix",
-    "extract": "Timur Kristóf has merged fixes that make Vulkan sparse support sufficiently reliable to enable by default on discrete GCN 1.0 GPUs, with related fixes for Fiji hardware. Sparse resources are useful for virtual texturing, streaming and reducing video-memory fragmentation, and the changes are queued for Mesa 27.0.",
+    "extract": "Intel's iNet Wireless Daemon, a popular alternative to wpa_supplicant, has had no activity on its main or other development branches since the IWD 3.12 release in March. The project still works, but the prolonged pause raises concerns about future maintenance and support for newer Wi-Fi features.",
     "image": null,
-    "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+    "link": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
     "category": "Technology",
-    "published": "2026-12-16T19:14:00Z"
+    "published": "2026-12-17T10:54:00Z"
   },
   {
-    "title": "X.Org Server 26.1 arrives as its first major release in five years",
+    "title": "HP OmniBook 5 Snapdragon X2 gets a new embedded-controller driver for Linux",
     "source": "Phoronix",
-    "extract": "The new X.Org Server release moves fully to Meson, retires Autoconf and Automake support, removes byte-swapped client support and includes security hardening. It also adds the DPMSInfoNotify event, a BSD DRM platform, improved Xvfb multi-CRTC support and changes to log-file locations.",
+    "extract": "A new open-source embedded-controller driver for the Snapdragon X2-powered HP OmniBook 5 exposes fan speeds and four thermal zones through HWMON. It also enables microphone and mute LEDs, keyboard-backlight adjustment and programmable hotkeys, with the driver under review for possible Linux 7.5 inclusion.",
     "image": null,
-    "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "link": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
     "category": "Technology",
-    "published": "2026-12-16T17:52:00Z"
+    "published": "2026-12-17T10:41:00Z"
   },
   {
-    "title": "Linux 7.5 prepares faster AES-GCM cryptography for modern Intel and AMD CPUs",
+    "title": "AMD GFX1260 target appears in LLVM, hinting at a future high-end APU",
     "source": "Phoronix",
-    "extract": "Google engineer Eric Biggers has ported hand-optimised AES-GCM assembly paths for AES-NI, AVX2 and AVX-512 into the Linux kernel's libcrypto library. The staged changes show performance gains on modern processors and are queued for the Linux 7.5 development cycle.",
+    "extract": "A new GFX1260 target has been merged into LLVM's AMDGPU backend. Its initial definition matches the GFX1250 capabilities associated with Instinct MI400, while the patch explicitly identifies the new target as an APU. No product has been announced, so its eventual role remains speculative.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
+    "link": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
     "category": "Technology",
-    "published": "2026-12-16T17:32:00Z"
+    "published": "2026-12-17T14:35:00Z"
   },
   {
-    "title": "Bcachefs 1.40 benchmarks reveal faster random reads after its Rust conversion",
+    "title": "PHP 8.6.1 and maintained release branches fix 15 security vulnerabilities",
     "source": "Phoronix",
-    "extract": "Phoronix has benchmarked Bcachefs 1.40.1 against 1.39.7 following the project's completion of its conversion from C to Rust. The results show improved random-read performance in some workloads but regressions elsewhere, making this a useful early look at the trade-offs in the substantial rewrite.",
+    "extract": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 were released with fixes for 15 CVEs. The updates address critical issues including use-after-free and memory corruption in the Apache module, SQL-injection and command-injection bypasses, and JIT memory corruption.",
     "image": null,
-    "link": "https://www.phoronix.com/review/bcachefs-140",
+    "link": "https://www.phoronix.com/news/PHP-8.6.1-Released",
     "category": "Technology",
-    "published": "2026-12-16T14:47:00Z"
+    "published": "2026-12-17T14:30:00Z"
   },
   {
-    "title": "XWayland 26.1 brings two years of improvements to the X11 compatibility layer",
+    "title": "Ubuntu Core Manager aims to make appliance administration easier",
     "source": "Phoronix",
-    "extract": "XWayland 26.1 is the first feature release since 24.1. It improves rootful clipboard integration, RandR mode handling and multi-seat support through X Input 2, adds Wayland protocol support and removes EGLStream support following NVIDIA's move away from it.",
+    "extract": "Canonical engineer Oliver Grawert has presented Ubuntu Core Manager, an Apache-2.0-licensed control application for Ubuntu Core deployments. It exposes Snap-oriented capabilities such as per-package CPU, memory and disk quotas, backups and system management through a more accessible interface.",
     "image": null,
-    "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
+    "link": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
     "category": "Technology",
-    "published": "2026-12-16T14:17:00Z"
+    "published": "2026-12-17T13:57:00Z"
   },
   {
-    "title": "Linux 7.4 highlights major gains for AMD graphics, IOMMU and newer hardware",
+    "title": "systemd 263 adds Rust program support, a pseudo-TTY broker and faster journal reading",
     "source": "Phoronix",
-    "extract": "A feature round-up of the upcoming Linux 7.4 kernel highlights AMDGPU HDMI 2.1 enabled by default, IOMMU PerfOpt improvements for AMD APUs, Btrfs performance work and initial bring-up for Apple M4 and A18 Pro. It also covers early Steam Frame support and additional Snapdragon X2 laptop enablement.",
+    "extract": "The systemd 263 stable release allows Rust programs in its leaf components, adds an experimental pseudo-TTY broker and introduces a manifest tool. Other changes include faster journal verification, merged systemd-networkd and networkctl binaries, ML-DSA-44 DNSSEC verification and tighter service-manager security controls.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
+    "link": "https://www.phoronix.com/news/systemd-263",
     "category": "Technology",
-    "published": "2026-12-16T13:48:00Z"
+    "published": "2026-12-17T15:13:00Z"
   },
   {
-    "title": "Linux DRM patch series proposes a common way to identify integrated and discrete GPUs",
+    "title": "Slim Bootloader 26.06 adds Granite Rapids-D, Bartlett Lake-S and a GUI builder",
     "source": "Phoronix",
-    "extract": "A multi-driver patch series proposes a gpu_type sysfs attribute that reports whether a graphics device is integrated or discrete. The work extends beyond an AMDGPU-specific proposal to cover Intel i915, Intel Xe, AMD Radeon, AMDGPU and Nouveau, giving scripts and desktop software a consistent way to identify GPU type.",
+    "extract": "Intel's Slim Bootloader has made its first numbered release, with a plan to publish on a six-month cadence. Version 26.06 adds Xeon Granite Rapids-D and Bartlett Lake-S support, a new AAEON board, ACPI updates, firmware-update enhancements and a graphical build tool.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
+    "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
     "category": "Technology",
-    "published": "2026-12-16T12:19:00Z"
+    "published": "2026-12-17T21:13:00Z"
   },
   {
-    "title": "Linux Zswap patches show promising gains from batching entry freeing",
+    "title": "Gravity Linux brings a usable Linux desktop to Apple's M4 Mac mini",
     "source": "Phoronix",
-    "extract": "Kernel developer Yosry Ahmed has posted RFC patches that batch Zswap entry freeing, LRU deletion and related zsmalloc object operations. Early benchmark results show promising performance improvements for Zswap, the compressed-memory cache commonly used in front of disk swap.",
+    "extract": "Phoronix tested Gravity Linux on an Apple M4 Mac mini against macOS 27. The Fedora-based distribution provides a KDE Plasma 6.8 Wayland desktop, graphics acceleration, Vulkan and OpenCL support, and a straightforward installer, offering an alternative while upstream Asahi Linux support remains limited.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
+    "link": "https://www.phoronix.com/review/macos-gravity-linux-m4",
     "category": "Technology",
-    "published": "2026-12-16T11:15:00Z"
-  },
-  {
-    "title": "Intel extends Linear Address Space Separation protection to KVM virtual machines",
-    "source": "Phoronix",
-    "extract": "Intel patches queued for Linux 7.5 extend Linear Address Space Separation to KVM. LASS helps block accesses across the user/kernel boundary to harden systems against speculative-execution side channels, and the virtualisation support brings the protection to guests running on supported Xeon 6 and Lunar Lake-or-newer processors.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
-    "category": "Technology",
-    "published": "2026-12-16T11:01:00Z"
-  },
-  {
-    "title": "A reverse-engineered Razer fan controller driver is heading for Linux 7.5",
-    "source": "Phoronix",
-    "extract": "An open-source contributor has reverse-engineered Razer's Synapse software to develop a mainline Linux hardware-monitoring driver for the Razer PWM PC Fan Controller. The controller supports up to eight fans, and the new driver exposes fan speeds and PWM control through the standard HWMON interfaces.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
-    "category": "Technology",
-    "published": "2026-12-16T10:47:00Z"
+    "published": "2026-12-17T16:04:00Z"
   }
 ]
