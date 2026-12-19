@@ -1,92 +1,110 @@
 [
   {
-    "title": "Former VirtualBox developers consider a community fork to keep the project alive",
+    "title": "KDE Plasma 6.9 improves multi-GPU rendering for hybrid systems",
     "source": "Phoronix",
-    "extract": "Former VirtualBox developers are evaluating a path to continue the virtualisation software under a new name. Alexander Eichner clarified that this is a personal update, not an official Oracle announcement, but it offers a possible community-led future for a long-running desktop and server virtualisation tool.",
+    "extract": "KWin will render each window on the GPU driving the screen where it appears, improving performance and efficiency on multi-GPU systems such as hybrid laptops. Plasma 6.9 is planned for February and also brings configurable DNS-over-TLS settings and other desktop refinements.",
     "image": null,
-    "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
     "category": "Technology",
-    "published": "2026-12-17T11:21:00Z"
+    "published": "2026-12-19T01:51:00Z"
   },
   {
-    "title": "GCC 17 gains AVX10.3, ACEv2 and support for Intel's Razor Lake and Coral Rapids",
+    "title": "Wine 12.0-rc3 fixes 50 bugs, including a 19-year-old application-menu issue",
     "source": "Phoronix",
-    "extract": "Late additions to GCC 17 include initial AVX10.3 support, new reduced-precision AI Compute Extensions v2 from AMD and Intel, and compiler targets for Intel Razor Lake client CPUs and Coral Rapids servers. The changes give toolchains an early start ahead of those future processor platforms.",
+    "extract": "The third release candidate for Wine 12.0 includes 50 fixes spanning MSYS, Adobe Creative Cloud installation, game controllers, Ubisoft Connect, Guild Wars, Sony Vegas and XWayland. One long-standing fix resolves a Propellerhead Reason menu issue first reported in 2007.",
     "image": null,
-    "link": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+    "link": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
     "category": "Technology",
-    "published": "2026-12-17T11:11:00Z"
+    "published": "2026-12-18T23:55:00Z"
   },
   {
-    "title": "Intel's open-source IWD wireless daemon has seen no development for nine months",
+    "title": "Ubuntu 27.04 switches its default C and C++ compiler to GCC 16",
     "source": "Phoronix",
-    "extract": "Intel's iNet Wireless Daemon, a popular alternative to wpa_supplicant, has had no activity on its main or other development branches since the IWD 3.12 release in March. The project still works, but the prolonged pause raises concerns about future maintenance and support for newer Wi-Fi features.",
+    "extract": "Ubuntu's development release has moved its gcc-defaults package to GCC 16.2, making the new compiler the default for C and C++ in Ubuntu 27.04. GCC 16 brings newer language support, improved diagnostics and architecture updates including AMD Zen 6 and Arm AGI targeting.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
+    "link": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
     "category": "Technology",
-    "published": "2026-12-17T10:54:00Z"
+    "published": "2026-12-18T19:00:00Z"
   },
   {
-    "title": "HP OmniBook 5 Snapdragon X2 gets a new embedded-controller driver for Linux",
+    "title": "Upcoming Linux patches substantially improve Snapdragon X2 laptop performance",
     "source": "Phoronix",
-    "extract": "A new open-source embedded-controller driver for the Snapdragon X2-powered HP OmniBook 5 exposes fan speeds and four thermal zones through HWMON. It also enables microphone and mute LEDs, keyboard-backlight adjustment and programmable hotkeys, with the driver under review for possible Linux 7.5 inclusion.",
+    "extract": "Benchmarks of Qualcomm's Snapdragon X2 Elite Extreme on Linux-Next show significant gains over the current Linux 7.3 baseline. The testing uses pending kernel and platform patches, offering an early look at how Linux laptop performance could improve as those changes are integrated during 2027.",
     "image": null,
-    "link": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+    "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
     "category": "Technology",
-    "published": "2026-12-17T10:41:00Z"
+    "published": "2026-12-18T15:58:00Z"
   },
   {
-    "title": "AMD GFX1260 target appears in LLVM, hinting at a future high-end APU",
+    "title": "Linux 7.5 prepares Rust infrastructure for SR-IOV and VFIO drivers",
     "source": "Phoronix",
-    "extract": "A new GFX1260 target has been merged into LLVM's AMDGPU backend. Its initial definition matches the GFX1250 capabilities associated with Instinct MI400, while the patch explicitly identifies the new target as an APU. No product has been announced, so its eventual role remains speculative.",
+    "extract": "Queued Linux 7.5 work adds Rust PCI support for Single Root I/O Virtualization and the groundwork for Rust-based VFIO drivers. The series includes more than a thousand lines of infrastructure and sample code, extending the kernel's growing Rust support into device virtualisation.",
     "image": null,
-    "link": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
     "category": "Technology",
-    "published": "2026-12-17T14:35:00Z"
+    "published": "2026-12-18T14:35:00Z"
   },
   {
-    "title": "PHP 8.6.1 and maintained release branches fix 15 security vulnerabilities",
+    "title": "Linux 7.5 re-enables ARM64 Branch Target Identification",
     "source": "Phoronix",
-    "extract": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 were released with fixes for 15 CVEs. The updates address critical issues including use-after-free and memory corruption in the Apache module, SQL-injection and command-injection bypasses, and JIT memory corruption.",
+    "extract": "The next Linux kernel release is set to restore ARM64 BTI, a hardware-assisted control-flow protection that helps mitigate jump-oriented programming attacks. The support had been disabled because of toolchain bugs; the latest changes also include a broad set of architecture fixes and clean-ups.",
     "image": null,
-    "link": "https://www.phoronix.com/news/PHP-8.6.1-Released",
+    "link": "https://www.phoronix.com/news/Linux-7.5-ARM64",
     "category": "Technology",
-    "published": "2026-12-17T14:30:00Z"
+    "published": "2026-12-18T13:52:00Z"
   },
   {
-    "title": "Ubuntu Core Manager aims to make appliance administration easier",
+    "title": "Linux Mint 27 launches with full Wayland support and an Ubuntu 26.04 base",
     "source": "Phoronix",
-    "extract": "Canonical engineer Oliver Grawert has presented Ubuntu Core Manager, an Apache-2.0-licensed control application for Ubuntu Core deployments. It exposes Snap-oriented capabilities such as per-package CPU, memory and disk quotas, backups and system management through a more accessible interface.",
+    "extract": "Linux Mint 27 is now available, moving to Ubuntu 26.04 LTS packages and Cinnamon 6.8. The release brings full Wayland support, including HiDPI and fractional scaling, alongside new and updated Mint applications and a support horizon extending to 2031.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
+    "link": "https://www.phoronix.com/news/Linux-Mint-27-Released",
     "category": "Technology",
-    "published": "2026-12-17T13:57:00Z"
+    "published": "2026-12-18T12:48:00Z"
   },
   {
-    "title": "systemd 263 adds Rust program support, a pseudo-TTY broker and faster journal reading",
+    "title": "Intel Slim Bootloader 26.12 adds Panther Lake and Wildcat Lake support",
     "source": "Phoronix",
-    "extract": "The systemd 263 stable release allows Rust programs in its leaf components, adds an experimental pseudo-TTY broker and introduces a manifest tool. Other changes include faster journal verification, merged systemd-networkd and networkctl binaries, ML-DSA-44 DNSSEC verification and tighter service-manager security controls.",
+    "extract": "The open-source firmware and bootloader project has released version 26.12 with board packages for Intel Panther Lake and Wildcat Lake systems. It also improves measured boot, LLVM and Clang build support, Address Sanitizer builds, resilience and security hardening.",
     "image": null,
-    "link": "https://www.phoronix.com/news/systemd-263",
+    "link": "https://www.phoronix.com/news/Slim-Bootloader-26.12",
     "category": "Technology",
-    "published": "2026-12-17T15:13:00Z"
+    "published": "2026-12-18T12:29:00Z"
   },
   {
-    "title": "Slim Bootloader 26.06 adds Granite Rapids-D, Bartlett Lake-S and a GUI builder",
+    "title": "Sandcastle Linux refresh brings a simpler installer and a more complete GNOME desktop",
     "source": "Phoronix",
-    "extract": "Intel's Slim Bootloader has made its first numbered release, with a plan to publish on a six-month cadence. Version 26.06 adds Xeon Granite Rapids-D and Bartlett Lake-S support, a new AAEON board, ACPI updates, firmware-update enhancements and a graphical build tool.",
+    "extract": "The Ur Project's rolling-release Sandcastle distribution has shipped an updated graphical installer, package-manager improvements and a smaller generic ISO. The release enables more GNOME features and is built around Linux 7.3, Mesa 26.3, XWayland 26.1 and GNOME 51.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+    "link": "https://www.phoronix.com/news/Sandcastle-OS-December-2026",
     "category": "Technology",
-    "published": "2026-12-17T21:13:00Z"
+    "published": "2026-12-18T11:10:00Z"
   },
   {
-    "title": "Gravity Linux brings a usable Linux desktop to Apple's M4 Mac mini",
+    "title": "OpenCL 3.1.3 formalises cooperative matrices for machine-learning workloads",
     "source": "Phoronix",
-    "extract": "Phoronix tested Gravity Linux on an Apple M4 Mac mini against macOS 27. The Fedora-based distribution provides a KDE Plasma 6.8 Wayland desktop, graphics acceleration, Vulkan and OpenCL support, and a straightforward installer, offering an alternative while upstream Asahi Linux support remains limited.",
+    "extract": "Khronos has published OpenCL 3.1.3, a small specification update that formally adds the cl_khr_cooperative_matrix extension. The capability brings cooperative matrix operations to OpenCL for machine-learning inference and high-performance computing workloads.",
     "image": null,
-    "link": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+    "link": "https://www.phoronix.com/news/OpenCL-3.1.3-Released",
     "category": "Technology",
-    "published": "2026-12-17T16:04:00Z"
+    "published": "2026-12-18T11:00:00Z"
+  },
+  {
+    "title": "DragonFlyBSD 6.6-rc1 is tagged after a long gap between releases",
+    "source": "Phoronix",
+    "extract": "The first release candidate for DragonFlyBSD 6.6 has been tagged, preparing the way for the project's first major update since the 6.4 series began in 2022. The accumulated work includes installer improvements, HAMMER2 filesystem enhancements, better AMD graphics support and multi-queue VirtIO.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1",
+    "category": "Technology",
+    "published": "2026-12-18T10:40:00Z"
+  },
+  {
+    "title": "Avengers: Doomsday highlights Hollywood's growing reliance on franchise nostalgia",
+    "source": "The Guardian",
+    "extract": "Ben Child argues that Avengers: Doomsday leans heavily on returning characters and accumulated franchise knowledge, while newer science-fiction stories such as Project Hail Mary and Star Wars: Starfighter show the appeal of fresh characters and unfamiliar adventures. The piece considers what the year's genre films suggest about Hollywood's creative direction.",
+    "image": null,
+    "link": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+    "category": "Entertainment",
+    "published": "2026-12-18T15:50:00Z"
   }
 ]
