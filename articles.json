@@ -1,110 +1,83 @@
 [
   {
-    "title": "KDE Plasma 6.9 improves multi-GPU rendering for hybrid systems",
+    "title": "Linux 7.5 drops a BIOS memory-corruption checker that has been broken for five years",
     "source": "Phoronix",
-    "extract": "KWin will render each window on the GPU driving the screen where it appears, improving performance and efficiency on multi-GPU systems such as hybrid laptops. Plasma 6.9 is planned for February and also brings configurable DNS-over-TLS settings and other desktop refinements.",
+    "extract": "The Linux kernel is set to remove its low-memory BIOS corruption checker, which has been broken since Linux 5.13 without being noticed. The diagnostic scanned the first 64 KB of memory periodically to detect firmware-related corruption, but its limited modern usefulness led maintainers to propose removing it in Linux 7.5.",
     "image": null,
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+    "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
     "category": "Technology",
-    "published": "2026-12-19T01:51:00Z"
+    "published": "2026-12-20T01:37:00Z"
   },
   {
-    "title": "Wine 12.0-rc3 fixes 50 bugs, including a 19-year-old application-menu issue",
+    "title": "SDL 3.6 beta adds WebGPU, OpenXR and substantial Wayland improvements",
     "source": "Phoronix",
-    "extract": "The third release candidate for Wine 12.0 includes 50 fixes spanning MSYS, Adobe Creative Cloud installation, game controllers, Ubisoft Connect, Guild Wars, Sony Vegas and XWayland. One long-standing fix resolves a Propellerhead Reason menu issue first reported in 2007.",
+    "extract": "The SDL 3.6 beta adds WebGPU and OpenXR support to SDL's GPU API, new 2D rendering and controller features, and improved Wayland window scaling and session-state handling. SDL is a widely used cross-platform abstraction library underpinning the Steam Runtime and many games.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
+    "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
     "category": "Technology",
-    "published": "2026-12-18T23:55:00Z"
+    "published": "2026-12-19T20:53:00Z"
   },
   {
-    "title": "Ubuntu 27.04 switches its default C and C++ compiler to GCC 16",
+    "title": "Linus Torvalds hardens Linux speculative-execution helpers after a compiler-related flaw",
     "source": "Phoronix",
-    "extract": "Ubuntu's development release has moved its gcc-defaults package to GCC 16.2, making the new compiler the default for C and C++ in Ubuntu 27.04. GCC 16 brings newer language support, improved diagnostics and architecture updates including AMD Zen 6 and Arm AGI targeting.",
+    "extract": "Torvalds merged a small change to Linux's new nospec helpers after a review identified a case where compilers could substitute a stale register value for a constant zero. The adjustment explicitly generates a true zero value, improving the reliability of code intended to prevent speculative CPU behaviour.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
+    "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
     "category": "Technology",
-    "published": "2026-12-18T19:00:00Z"
+    "published": "2026-12-19T20:35:00Z"
   },
   {
-    "title": "Upcoming Linux patches substantially improve Snapdragon X2 laptop performance",
+    "title": "SVT-AV2 becomes the first open-source AV2 video encoder available for testing",
     "source": "Phoronix",
-    "extract": "Benchmarks of Qualcomm's Snapdragon X2 Elite Extreme on Linux-Next show significant gains over the current Linux 7.3 baseline. The testing uses pending kernel and platform patches, offering an early look at how Linux laptop performance could improve as those changes are integrated during 2027.",
+    "extract": "The SVT-AV2 project has published its early v0.1-rc2 code under a BSD-3-Clause-Clear licence. Developed as an AOMedia project, the encoder targets video-on-demand, real-time communication, live streaming and still images, although several advanced coding features remain unimplemented.",
     "image": null,
-    "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
+    "link": "https://www.phoronix.com/news/SVT-AV2-Available",
     "category": "Technology",
-    "published": "2026-12-18T15:58:00Z"
+    "published": "2026-12-19T14:39:00Z"
   },
   {
-    "title": "Linux 7.5 prepares Rust infrastructure for SR-IOV and VFIO drivers",
+    "title": "Linux 7.5 adds AMD Zen 6 client ECC reporting support",
     "source": "Phoronix",
-    "extract": "Queued Linux 7.5 work adds Rust PCI support for Single Root I/O Virtualization and the groundwork for Rust-based VFIO drivers. The series includes more than a thousand lines of infrastructure and sample code, extending the kernel's growing Rust support into device virtualisation.",
+    "extract": "The AMD64 EDAC driver is gaining support for additional Family 1Ah processor models associated with Zen 6 client CPUs. The change enables the kernel to report memory errors and corrections on those models, while the same Linux 7.5 update also refreshes support for several other EDAC platforms.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+    "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
     "category": "Technology",
-    "published": "2026-12-18T14:35:00Z"
+    "published": "2026-12-19T13:42:00Z"
   },
   {
-    "title": "Linux 7.5 re-enables ARM64 Branch Target Identification",
+    "title": "Linux 7.5 brings another round of Btrfs performance improvements",
     "source": "Phoronix",
-    "extract": "The next Linux kernel release is set to restore ARM64 BTI, a hardware-assisted control-flow protection that helps mitigate jump-oriented programming attacks. The support had been disabled because of toolchain bugs; the latest changes also include a broad set of architecture fixes and clean-ups.",
+    "extract": "The upcoming kernel promotes asynchronous Btrfs checksum calculation out of experimental status and adds improvements to mount checks, defragmentation and reclaiming free-space bitmaps. A new file-placement heuristic is also intended to improve parallel writes and reduce zone-reclaim work.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
     "category": "Technology",
-    "published": "2026-12-18T13:52:00Z"
+    "published": "2026-12-19T13:24:00Z"
   },
   {
-    "title": "Linux Mint 27 launches with full Wayland support and an Ubuntu 26.04 base",
+    "title": "GNOME Settings gains a built-in choice for the default terminal",
     "source": "Phoronix",
-    "extract": "Linux Mint 27 is now available, moving to Ubuntu 26.04 LTS packages and Cinnamon 6.8. The release brings full Wayland support, including HiDPI and fractional scaling, alongside new and updated Mint applications and a support horizon extending to 2031.",
+    "extract": "GNOME Settings now supports the Terminal Intent specification, allowing users to choose which terminal application opens when software requests a terminal. The specification is part of the Flatpak and FreeDesktop.org ecosystem and is also being respected by KDE developers.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Mint-27-Released",
+    "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
     "category": "Technology",
-    "published": "2026-12-18T12:48:00Z"
+    "published": "2026-12-19T11:10:00Z"
   },
   {
-    "title": "Intel Slim Bootloader 26.12 adds Panther Lake and Wildcat Lake support",
+    "title": "AMD submits late Linux 7.5 graphics-driver fixes and next-generation hardware updates",
     "source": "Phoronix",
-    "extract": "The open-source firmware and bootloader project has released version 26.12 with board packages for Intel Panther Lake and Wildcat Lake systems. It also improves measured boot, LLVM and Clang build support, Address Sanitizer builds, resilience and security hardening.",
+    "extract": "AMD has sent a late batch of AMDGPU and AMDKFD changes ahead of the Linux 7.5 merge window. Most are fixes, but the series also includes updates for future graphics IP, UALink and HDMI, plus a new UserQ status API.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Slim-Bootloader-26.12",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
     "category": "Technology",
-    "published": "2026-12-18T12:29:00Z"
+    "published": "2026-12-19T11:02:00Z"
   },
   {
-    "title": "Sandcastle Linux refresh brings a simpler installer and a more complete GNOME desktop",
-    "source": "Phoronix",
-    "extract": "The Ur Project's rolling-release Sandcastle distribution has shipped an updated graphical installer, package-manager improvements and a smaller generic ISO. The release enables more GNOME features and is built around Linux 7.3, Mesa 26.3, XWayland 26.1 and GNOME 51.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Sandcastle-OS-December-2026",
-    "category": "Technology",
-    "published": "2026-12-18T11:10:00Z"
-  },
-  {
-    "title": "OpenCL 3.1.3 formalises cooperative matrices for machine-learning workloads",
-    "source": "Phoronix",
-    "extract": "Khronos has published OpenCL 3.1.3, a small specification update that formally adds the cl_khr_cooperative_matrix extension. The capability brings cooperative matrix operations to OpenCL for machine-learning inference and high-performance computing workloads.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/OpenCL-3.1.3-Released",
-    "category": "Technology",
-    "published": "2026-12-18T11:00:00Z"
-  },
-  {
-    "title": "DragonFlyBSD 6.6-rc1 is tagged after a long gap between releases",
-    "source": "Phoronix",
-    "extract": "The first release candidate for DragonFlyBSD 6.6 has been tagged, preparing the way for the project's first major update since the 6.4 series began in 2022. The accumulated work includes installer improvements, HAMMER2 filesystem enhancements, better AMD graphics support and multi-queue VirtIO.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1",
-    "category": "Technology",
-    "published": "2026-12-18T10:40:00Z"
-  },
-  {
-    "title": "Avengers: Doomsday highlights Hollywood's growing reliance on franchise nostalgia",
+    "title": "From Dune to Anything Goes: the week's film, television, games and culture guide",
     "source": "The Guardian",
-    "extract": "Ben Child argues that Avengers: Doomsday leans heavily on returning characters and accumulated franchise knowledge, while newer science-fiction stories such as Project Hail Mary and Star Wars: Starfighter show the appeal of fresh characters and unfamiliar adventures. The piece considers what the year's genre films suggest about Hollywood's creative direction.",
+    "extract": "The Guardian's weekly guide covers Denis Villeneuve's Dune: Part Three and Avengers: Doomsday, documentaries, comedy and theatre, festive television, and new games and albums. It also highlights the upcoming Harry Potter adaptation and a new Adrian Mole television version.",
     "image": null,
-    "link": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+    "link": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
     "category": "Entertainment",
-    "published": "2026-12-18T15:50:00Z"
+    "published": "2026-12-19T06:00:00Z"
   }
 ]
