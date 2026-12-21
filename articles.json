@@ -1,83 +1,83 @@
 [
   {
-    "title": "Linux 7.5 drops a BIOS memory-corruption checker that has been broken for five years",
-    "source": "Phoronix",
-    "extract": "The Linux kernel is set to remove its low-memory BIOS corruption checker, which has been broken since Linux 5.13 without being noticed. The diagnostic scanned the first 64 KB of memory periodically to detect firmware-related corruption, but its limited modern usefulness led maintainers to propose removing it in Linux 7.5.",
+    "title": "Encor’s Lotus Esprit-inspired Series 1 enters production",
+    "source": "0aos100",
+    "extract": "Encor Design has moved its modern Esprit interpretation from development into customer-car production in the UK. The limited Series 1 pairs the original wedge-shaped design with carbon-fibre construction and a twin-turbo V8 producing 406 hp; only 50 examples are planned, with first deliveries expected in 2027.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-    "category": "Technology",
-    "published": "2026-12-20T01:37:00Z"
+    "link": "https://0aos100.pt/este-lotus-esprit-moderno-custa-mais-de-500-mil-euros-e-ja-esta-em-producao/",
+    "category": "Automotive",
+    "published": "2026-12-20T16:59:59Z"
   },
   {
-    "title": "SDL 3.6 beta adds WebGPU, OpenXR and substantial Wayland improvements",
+    "title": "Darling runs more classic macOS games on Linux, including MacPaint 1.0",
     "source": "Phoronix",
-    "extract": "The SDL 3.6 beta adds WebGPU and OpenXR support to SDL's GPU API, new 2D rendering and controller features, and improved Wayland window scaling and session-state handling. SDL is a widely used cross-platform abstraction library underpinning the Steam Runtime and many games.",
+    "extract": "The Darling compatibility project has made further progress running unmodified macOS software on Linux. Recent work brings additional older Mac games and applications into reach, including MacPaint 1.0, and explores cross-architecture support through FEX for x86 applications on ARM64 hosts.",
     "image": null,
-    "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
-    "category": "Technology",
-    "published": "2026-12-19T20:53:00Z"
+    "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+    "category": "Retro Computing Projects",
+    "published": "2026-12-20T11:01:00Z"
   },
   {
-    "title": "Linus Torvalds hardens Linux speculative-execution helpers after a compiler-related flaw",
+    "title": "Nouveau gains fixes for older Apple iMac G4 graphics and larger GPU command buffers",
     "source": "Phoronix",
-    "extract": "Torvalds merged a small change to Linux's new nospec helpers after a review identified a case where compilers could substitute a stale register value for a constant zero. The adjustment explicitly generates a true zero value, improving the reliability of code intended to prevent speculative CPU behaviour.",
+    "extract": "The final drm-misc-next batch for Linux 7.5 includes a suspend/resume fix for the GeForce FX Go5200 in the Apple iMac G4 and PowerMac6,1, preventing the display remaining dark after wake. It also increases the user-space GPFIFO ring buffer on Maxwell and newer NVIDIA GPUs from 510 to 16,382 entries.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
     "category": "Technology",
-    "published": "2026-12-19T20:35:00Z"
+    "published": "2026-12-20T10:50:00Z"
   },
   {
-    "title": "SVT-AV2 becomes the first open-source AV2 video encoder available for testing",
+    "title": "FUSE gains atomic-open support for Linux 7.5",
     "source": "Phoronix",
-    "extract": "The SVT-AV2 project has published its early v0.1-rc2 code under a BSD-3-Clause-Clear licence. Developed as an AOMedia project, the encoder targets video-on-demand, real-time communication, live streaming and still images, although several advanced coding features remain unimplemented.",
+    "extract": "The Linux 7.5 FUSE updates add FUSE_OPEN_ATOMIC, combining lookup with open or create in a single operation. The change is intended to improve performance for user-space and network file systems; unsupported ioctl requests will also be cached.",
     "image": null,
-    "link": "https://www.phoronix.com/news/SVT-AV2-Available",
+    "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
     "category": "Technology",
-    "published": "2026-12-19T14:39:00Z"
+    "published": "2026-12-20T11:11:00Z"
   },
   {
-    "title": "Linux 7.5 adds AMD Zen 6 client ECC reporting support",
+    "title": "KDE’s Oxygen Labs explores translucent windows and a refreshed desktop style",
     "source": "Phoronix",
-    "extract": "The AMD64 EDAC driver is gaining support for additional Family 1Ah processor models associated with Zen 6 client CPUs. The change enables the kernel to report memory errors and corrections on those models, while the same Linux 7.5 update also refreshes support for several other EDAC platforms.",
+    "extract": "KDE’s new Oxygen Labs umbrella project is experimenting with desktop design concepts, including translucent windows, expanded gradients, shadows, textured backgrounds, vertical tabs and a redesigned System Settings. The prototypes revisit visual ideas associated with the classic Oxygen look while exploring new Kirigami components.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+    "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
     "category": "Technology",
-    "published": "2026-12-19T13:42:00Z"
+    "published": "2026-12-20T11:35:00Z"
   },
   {
-    "title": "Linux 7.5 brings another round of Btrfs performance improvements",
+    "title": "Linux 7.5 brings substantial performance gains to its in-kernel SMB server",
     "source": "Phoronix",
-    "extract": "The upcoming kernel promotes asynchronous Btrfs checksum calculation out of experimental status and adds improvements to mount checks, defragmentation and reclaiming free-space bitmaps. A new file-placement heuristic is also intended to improve parallel writes and reduce zone-reclaim work.",
+    "extract": "New KSMBD optimisations submitted for Linux 7.5 reduce copying on TCP read replies and improve workqueue scheduling. Reported tests show up to 60% higher sequential-read throughput, 48–51% faster write throughput in selected cases, and large reductions in metadata-operation times.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
+    "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
     "category": "Technology",
-    "published": "2026-12-19T13:24:00Z"
+    "published": "2026-12-20T18:55:00Z"
   },
   {
-    "title": "GNOME Settings gains a built-in choice for the default terminal",
+    "title": "CXL 3.0 back-invalidate and device-managed coherency support heads to Linux 7.5",
     "source": "Phoronix",
-    "extract": "GNOME Settings now supports the Terminal Intent specification, allowing users to choose which terminal application opens when software requests a terminal. The specification is part of the Flatpak and FreeDesktop.org ecosystem and is also being respected by KDE developers.",
+    "extract": "The Linux 7.5 CXL subsystem updates add CXL 3.0 Back-Invalidate support, allowing devices to snoop host caches for shared-memory coherency. The series also prepares Host-managed Device Memory with Device-attached Coherency, which can reduce host CPU overhead for peer-to-peer access.",
     "image": null,
-    "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+    "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
     "category": "Technology",
-    "published": "2026-12-19T11:10:00Z"
+    "published": "2026-12-20T20:02:00Z"
   },
   {
-    "title": "AMD submits late Linux 7.5 graphics-driver fixes and next-generation hardware updates",
+    "title": "Linux 7.4 stable arrives with AMD graphics, performance and new hardware support",
     "source": "Phoronix",
-    "extract": "AMD has sent a late batch of AMDGPU and AMDKFD changes ahead of the Linux 7.5 merge window. Most are fixes, but the series also includes updates for future graphics IP, UALink and HDMI, plus a new UserQ status API.",
+    "extract": "Linux 7.4 is the final major kernel release of 2026. Highlights include AMDGPU HDMI 2.1 support enabled by default for supported hardware, AMD PerfOpt improvements, initial bring-up for Apple M4 and A18 Pro SoCs, a Steam VR headset device tree and additional Snapdragon X2 laptop support.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+    "link": "https://www.phoronix.com/news/Linux-7.4-Released",
     "category": "Technology",
-    "published": "2026-12-19T11:02:00Z"
+    "published": "2026-12-20T20:53:00Z"
   },
   {
-    "title": "From Dune to Anything Goes: the week's film, television, games and culture guide",
-    "source": "The Guardian",
-    "extract": "The Guardian's weekly guide covers Denis Villeneuve's Dune: Part Three and Avengers: Doomsday, documentaries, comedy and theatre, festive television, and new games and albums. It also highlights the upcoming Harry Potter adaptation and a new Adrian Mole television version.",
+    "title": "GNU Linux-libre 7.4 launches a community effort to free device firmware",
+    "source": "Phoronix",
+    "extract": "GNU Linux-libre 7.4-gnu is now available, removing non-free firmware and related code from the Linux 7.4 kernel. Alongside the release, the project has launched Free The Firmware, a community wiki intended to coordinate reverse-engineering efforts and help make more hardware work without proprietary firmware.",
     "image": null,
-    "link": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
-    "category": "Entertainment",
-    "published": "2026-12-19T06:00:00Z"
+    "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+    "category": "Technology",
+    "published": "2026-12-21T01:17:00Z"
   }
 ]
