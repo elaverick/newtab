@@ -1,83 +1,101 @@
 [
   {
-    "title": "Encor’s Lotus Esprit-inspired Series 1 enters production",
-    "source": "0aos100",
-    "extract": "Encor Design has moved its modern Esprit interpretation from development into customer-car production in the UK. The limited Series 1 pairs the original wedge-shaped design with carbon-fibre construction and a twin-turbo V8 producing 406 hp; only 50 examples are planned, with first deliveries expected in 2027.",
-    "image": null,
-    "link": "https://0aos100.pt/este-lotus-esprit-moderno-custa-mais-de-500-mil-euros-e-ja-esta-em-producao/",
-    "category": "Automotive",
-    "published": "2026-12-20T16:59:59Z"
-  },
-  {
-    "title": "Darling runs more classic macOS games on Linux, including MacPaint 1.0",
+    "title": "Git 2.98 moves the project closer to its long-awaited 3.0 release",
     "source": "Phoronix",
-    "extract": "The Darling compatibility project has made further progress running unmodified macOS software on Linux. Recent work brings additional older Mac games and applications into reach, including MacPaint 1.0, and explores cross-architecture support through FEX for x86 applications on ARM64 hosts.",
+    "extract": "Git 2.98 is the antepenultimate release before Git 3.0. This update adds a squash subcommand to git history for folding a range of commits into one, alongside terminology, Unicode-table and documentation improvements. Git 3.0 is expected to introduce major default changes including SHA-256 object hashing and the main default branch name.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-20T11:01:00Z"
-  },
-  {
-    "title": "Nouveau gains fixes for older Apple iMac G4 graphics and larger GPU command buffers",
-    "source": "Phoronix",
-    "extract": "The final drm-misc-next batch for Linux 7.5 includes a suspend/resume fix for the GeForce FX Go5200 in the Apple iMac G4 and PowerMac6,1, preventing the display remaining dark after wake. It also increases the user-space GPFIFO ring buffer on Maxwell and newer NVIDIA GPUs from 510 to 16,382 entries.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+    "link": "https://www.phoronix.com/news/Git-2.98-Released",
     "category": "Technology",
-    "published": "2026-12-20T10:50:00Z"
+    "published": "2026-12-21T17:51:00Z"
   },
   {
-    "title": "FUSE gains atomic-open support for Linux 7.5",
+    "title": "Linux 7.5 adds a race-free way to create and open directories in one operation",
     "source": "Phoronix",
-    "extract": "The Linux 7.5 FUSE updates add FUSE_OPEN_ATOMIC, combining lookup with open or create in a single operation. The change is intended to improve performance for user-space and network file systems; unsupported ioctl requests will also be cached.",
+    "extract": "A merged Linux 7.5 change allows applications to combine O_CREAT and O_DIRECTORY, together with O_EXCL, to create a directory and receive its file descriptor atomically. This closes a race between separate mkdir and open calls that could let another process replace the directory before it was opened.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
     "category": "Technology",
-    "published": "2026-12-20T11:11:00Z"
+    "published": "2026-12-21T13:27:00Z"
   },
   {
-    "title": "KDE’s Oxygen Labs explores translucent windows and a refreshed desktop style",
+    "title": "Linux 7.5 improves 4K direct-I/O reads on EXT4 and XFS",
     "source": "Phoronix",
-    "extract": "KDE’s new Oxygen Labs umbrella project is experimenting with desktop design concepts, including translucent windows, expanded gradients, shadows, textured backgrounds, vertical tabs and a redesigned System Settings. The prototypes revisit visual ideas associated with the classic Oxygen look while exploring new Kirigami components.",
+    "extract": "A Virtual File-System iomap optimisation merged for Linux 7.5 speeds up 4K direct-I/O reads on EXT4 and XFS. The change removes an unnecessarily large iterator from the simple read path and uses a smaller structure and dedicated callback instead.",
     "image": null,
-    "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
     "category": "Technology",
-    "published": "2026-12-20T11:35:00Z"
+    "published": "2026-12-21T17:39:00Z"
   },
   {
-    "title": "Linux 7.5 brings substantial performance gains to its in-kernel SMB server",
+    "title": "Open-source Vino DisplayLink driver developer asks UK IPO to review two patents",
     "source": "Phoronix",
-    "extract": "New KSMBD optimisations submitted for Linux 7.5 reduce copying on TCP read replies and improve workqueue scheduling. Reported tests show up to 60% higher sequential-read throughput, 48–51% faster write throughput in selected cases, and large reductions in metadata-operation times.",
+    "extract": "After Synaptics threatened legal action over alleged patent infringement in the reverse-engineered Vino driver, developer Mike Lothian has asked the UK Intellectual Property Office to assess the validity of two patents. The requests challenge whether the claimed techniques were novel or inventive, potentially affecting the ability to develop an open driver for DisplayLink hardware.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+    "link": "https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion",
     "category": "Technology",
-    "published": "2026-12-20T18:55:00Z"
+    "published": "2026-12-21T17:17:00Z"
   },
   {
-    "title": "CXL 3.0 back-invalidate and device-managed coherency support heads to Linux 7.5",
+    "title": "AI-assisted NVDRIVER benchmarked against Nouveau and NVIDIA's Linux driver",
     "source": "Phoronix",
-    "extract": "The Linux 7.5 CXL subsystem updates add CXL 3.0 Back-Invalidate support, allowing devices to snoop host caches for shared-memory coherency. The series also prepares Host-managed Device Memory with Device-attached Coherency, which can reduce host CPU overhead for peer-to-peer access.",
+    "extract": "Phoronix has tested NVDRIVER, an AI-assisted Rust project reverse-engineering an NVIDIA Linux kernel driver, against Nouveau and NVIDIA's proprietary R620 driver. The initial RTX 4080 testing found the driver loaded and compute components worked, but display output did not, highlighting the gap between its ambitious feature claims and current hardware support.",
     "image": null,
-    "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+    "link": "https://www.phoronix.com/review/nvdriver-benchmarks",
     "category": "Technology",
-    "published": "2026-12-20T20:02:00Z"
+    "published": "2026-12-21T14:40:00Z"
   },
   {
-    "title": "Linux 7.4 stable arrives with AMD graphics, performance and new hardware support",
+    "title": "AMD makes its FastFlowLM local-inference stack fully MIT-licensed",
     "source": "Phoronix",
-    "extract": "Linux 7.4 is the final major kernel release of 2026. Highlights include AMDGPU HDMI 2.1 support enabled by default for supported hardware, AMD PerfOpt improvements, initial bring-up for Apple M4 and A18 Pro SoCs, a Steam VR headset device tree and additional Snapdragon X2 laptop support.",
+    "extract": "FastFlowLM 1.0.17 completes AMD's move to make the Ryzen AI NPU inference software fully open source, replacing the project's remaining mixed binary and runtime licensing. The release also adds 17 models, including Gemma 4 26B, and updates its experimental OGA-HIPEP GPU-acceleration backend.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.4-Released",
+    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
     "category": "Technology",
-    "published": "2026-12-20T20:53:00Z"
+    "published": "2026-12-21T12:37:00Z"
   },
   {
-    "title": "GNU Linux-libre 7.4 launches a community effort to free device firmware",
+    "title": "Linux 7.5 makes listing large directories up to 21% faster",
     "source": "Phoronix",
-    "extract": "GNU Linux-libre 7.4-gnu is now available, removing non-free firmware and related code from the Linux 7.4 kernel. Alongside the release, the project has launched Free The Firmware, a community wiki intended to coordinate reverse-engineering efforts and help make more hardware work without proprietary firmware.",
+    "extract": "Virtual File-System changes merged for Linux 7.5 improve directory-entry enumeration, with reported gains of 8–21% for large directories and 15% for a directory containing 100 entries. The work includes changes from Linus Torvalds and benefits multiple Linux filesystems.",
     "image": null,
-    "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
     "category": "Technology",
-    "published": "2026-12-21T01:17:00Z"
+    "published": "2026-12-21T11:22:00Z"
+  },
+  {
+    "title": "Linux 7.5 cuts a heavily contended Landlock operation from 42 seconds to 2.4",
+    "source": "Phoronix",
+    "extract": "A Linux 7.5 optimisation to Landlock's thread-synchronisation path removes use of exec_update_lock and addresses scenarios that could trigger hung-task warnings or panics. In a test with 5,000 threads and 64 concurrent callers, the operation fell from 42–45 seconds to 2.4 seconds.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
+    "category": "Technology",
+    "published": "2026-12-21T11:07:00Z"
+  },
+  {
+    "title": "Darktable 5.8 brings wide-gamut and HDR colour support to Wayland",
+    "source": "Phoronix",
+    "extract": "The open-source RAW photography application Darktable 5.8 adds wide-gamut and HDR display support through Wayland's colour-management protocol. The release also introduces an analogue-film tone mapper, an MCP server for AI-assisted workflows, and further interface and module improvements.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Darktable-5.8-Released",
+    "category": "Technology",
+    "published": "2026-12-21T11:18:00Z"
+  },
+  {
+    "title": "Intel oneDNN 3.15 promotes RISC-V CPU support to production status",
+    "source": "Phoronix",
+    "extract": "Intel and the UXL Foundation have released oneDNN 3.15, moving RISC-V processor support from experimental to production after meeting the project's requirements and ongoing CI testing on Sophgo SG2044 and SpacemiT K3 hardware. The update also adds CPU and GPU optimisations for upcoming Intel platforms and AMD Zen processors.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
+    "category": "Technology",
+    "published": "2026-12-21T10:50:00Z"
+  },
+  {
+    "title": "The Register revisits a TRS-80 disk hack and a wall built from floppy disks",
+    "source": "The Register",
+    "extract": "A nostalgic reader-story roundup recalls a tech-support worker who built a 1.8-metre-high wall from surplus 3.5-inch floppy disks, and a TRS-80 owner who used a hex editor to replace the system's 'Syntax error' message with 'Religious error'. The stories offer a playful glimpse of the improvisation and hands-on tinkering of early personal computing.",
+    "image": null,
+    "link": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/",
+    "category": "Retro Computing",
+    "published": "2026-12-21T11:35:00Z"
   }
 ]
