@@ -1,173 +1,101 @@
 [
   {
-    "title": "McLaren reveals how its engineers are developing the 2027 Formula 1 car",
-    "source": "McLaren Racing",
-    "extract": "McLaren Chief Technical Officer Rob Marshall explains how the team develops its next Formula 1 challenger while the current car is still racing. The process spans aerodynamics, suspension, gearbox, cooling and chassis packaging, with roughly 80 people on design, a similar number on aerodynamics and about 500 on manufacturing.",
-    "image": "https://images.ctfassets.net/gy95mqeyjg28/3s3A20PJOEi9b5Y5ncShlr/fdf8815567ee36c78cfa3f0ee850ac78/Image_-_F1_2026_-_Building_our_2027_car_-_Hero.jpg?fit=fill&fm=webp&q=75&w=3840",
-    "link": "https://www.mclaren.com/racing/formula-1/2026/building-the-2027-mclaren-car/",
-    "category": "Automotive",
-    "published": "2026-12-22T17:00:00Z"
-  },
-  {
-    "title": "AI assistant helps uncover new GCC compiler optimisations for old AMD Bulldozer CPUs",
-    "source": "Phoronix",
-    "extract": "An open-source developer used an AI assistant while tuning GCC for older AMD Piledriver and Excavator processors, uncovering missed and harmful optimisations in the bdver2 and bdver4 compiler targets. Four proposed patches show performance improvements in affected code and may be considered for GCC 17.1.",
-    "image": "https://www.phoronix.net/image.php?id=amd_bdver2_tuning&image=amd_bdver2_tuning_med",
-    "link": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-    "category": "Technology",
-    "published": "2026-12-23T13:40:00Z"
-  },
-  {
-    "title": "Linux 7.5 scheduler update brings further performance gains for AMD EPYC servers",
-    "source": "Phoronix",
-    "extract": "A Linux 7.5 scheduler change reduces overhead in Cache Aware Scheduling by scanning only CPUs that have been visited. On AMD EPYC test systems, the patch improved Hackbench results by as much as 19.8% and delivered an additional 1.14% reduction in Valkey p99 latency on top of existing cache-aware scheduling gains.",
+    "title": "Dolphin 2612 improves GameCube and Wii emulation with faster JIT recompilation",
+    "source": "Dolphin Emulator",
+    "extract": "Dolphin's 2612 progress report details extensive CPU-emulation JIT optimizations intended to reduce gameplay hitches, integrated Game Boy Advance audio routing to secondary outputs, Android hotkeys, improved support for custom Android graphics drivers and a Vulkan default on Linux. The team also disclosed a hosting-provider breach and is requiring forum users to reset passwords after replacing insecure MD5 password hashing.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
-    "category": "Technology",
-    "published": "2026-12-23T01:32:00Z"
-  },
-  {
-    "title": "Linux 7.5 IOMMU fix addresses a major NVMe throughput regression",
-    "source": "Phoronix",
-    "extract": "A Linux 7.5 IOMMU patch restores queued IOTLB invalidation and removes redundant address lookups, fixing an NVMe throughput regression introduced in Linux 7.3. In one Qualcomm Gen5 NVMe test, sequential write throughput had fallen from 10.6 GiB/s to about 2.7 GiB/s; the fix is also marked for backporting to stable kernels.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=nvme_drop_med",
-    "link": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
-    "category": "Technology",
-    "published": "2026-12-23T12:42:00Z"
-  },
-  {
-    "title": "Linux 7.5 adds Apple M4 Pro, M4 Max and M5 targets while removing legacy ARM code",
-    "source": "Phoronix",
-    "extract": "A large Linux 7.5 SoC update adds initial Device Tree targets for Apple M4 Pro, M4 Max and M5, new Qualcomm and Rockchip platforms, and mainline support for Ambarella CV75. At the same time, most remaining pre-Device-Tree ARM32 board files and related legacy code are removed, deleting roughly 54,000 lines.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=54k_deletions_med",
-    "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
-    "category": "Technology",
-    "published": "2026-12-24T01:43:00Z"
-  },
-  {
-    "title": "Open-source HDMI 2.1 FRL driver patches arrive for Rockchip RK3576 and RK3588",
-    "source": "Phoronix",
-    "extract": "Collabora developer Cristian Ciocaltea has posted 27 patches bringing HDMI 2.1 Fixed Rate Link support to the Synopsys DesignWare HDMI QP TX controller used by Rockchip RK3576 and RK3588 SoCs. The work enables higher resolutions and refresh rates and has been tested on Radxa ROCK 5B and ROCK 4D boards.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
-    "category": "Technology",
-    "published": "2026-12-23T13:30:00Z"
-  },
-  {
-    "title": "Linux 7.5 gains MSI Mystic Light, Razer fan control and more hardware sensor support",
-    "source": "Phoronix",
-    "extract": "The Linux 7.5 hardware-monitoring update introduces an MSI Mystic Light driver that exposes RGB controls and additional motherboard voltage readings, a fan-control driver for Acer Aspire 14 AI laptops, and a Razer PWM fan-controller driver. Existing sensor drivers also gain support for more MSI, ASRock, ASUS and Intel Xeon hardware.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=msi_mystic_light_med",
-    "link": "https://www.phoronix.com/news/Linux-7.5-HWMON",
-    "category": "Technology",
-    "published": "2026-12-23T10:41:00Z"
-  },
-  {
-    "title": "Linux 7.5 can include source-file and line numbers directly in kernel stack traces",
-    "source": "Phoronix",
-    "extract": "A new optional CONFIG_KALLSYMS_LINEINFO feature embeds a compact address-to-line lookup table in the kernel, allowing stack traces to identify source files and line numbers without separate debug information. The change should make crash reports easier to investigate, particularly when the original kernel image or build artifacts are no longer available.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=useful_stack_trace",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-    "category": "Technology",
-    "published": "2026-12-23T22:02:00Z"
-  },
-  {
-    "title": "Linux 7.5 networking work lays groundwork for in-kernel QUIC and Wi-Fi 8",
-    "source": "Phoronix",
-    "extract": "The Linux 7.5 networking merge includes initial infrastructure for using QUIC with network storage and filesystems, further Wi-Fi 8 enablement, BIG TCP improvements for IP tunnels and new hardware support. The merge also adds a Microchip LAN9645x switch driver, a Realtek 5Gbps PHY and additional Apple Silicon Wi-Fi support.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-Networking",
-    "category": "Technology",
-    "published": "2026-12-23T17:24:00Z"
-  },
-  {
-    "title": "MGLRU-FG memory-management work merges into Linux 7.5 with substantial performance gains",
-    "source": "Phoronix",
-    "extract": "Multi-Gen LRU Frequency Guided Promotion has been merged for Linux 7.5, adding access-frequency information to the kernel's memory-reclaim decisions. The patch series reports workload-dependent performance improvements or I/O reductions of roughly 10% to more than 50%, including gains in MongoDB, Chromium, Node.js and Redis testing.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
-    "category": "Technology",
-    "published": "2026-12-23T15:55:00Z"
-  },
-  {
-    "title": "GNU Coreutils 9.13 brings major speed-ups to text-processing commands",
-    "source": "Phoronix",
-    "extract": "GNU Coreutils 9.13 improves several everyday command-line tools: cut -c is reported up to ten times faster with UTF-8 input, tee gains up to 1.6 times throughput, and wc -m is up to fourteen times faster for ASCII input and seven times faster for UTF-8. The release also adds options and robustness improvements to stty and timeout.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
-    "category": "Technology",
-    "published": "2026-12-23T23:40:00Z"
-  },
-  {
-    "title": "Microsoft releases LiteBox 0.2, improving its Rust-based library operating system",
-    "source": "Phoronix",
-    "extract": "Microsoft's open-source LiteBox 0.2 adds symlink support and improved filesystem error compatibility to its Linux shim, alongside memory-management redesigns and further security hardening. LiteBox uses a library-OS approach to run unmodified Linux programs on Windows and supports confidential-computing environments such as AMD SEV-SNP.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=litebox_02",
-    "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
-    "category": "Technology",
-    "published": "2026-12-22T22:53:00Z"
-  },
-  {
-    "title": "Linux 7.5 makes Dynamic Debug toggling up to 62 times faster in contended virtual machines",
-    "source": "Phoronix",
-    "extract": "A Linux 7.5 change batches multi-key static-branch updates in the kernel's Dynamic Debug facility. Benchmarks report 5–6 times faster toggling on idle desktops, 2.5–4.9 times under CPU load and 28–62 times in contended virtual machines, while sharply reducing system-wide text-poke interrupts.",
-    "image": "https://www.phoronix.net/image.php?id=2026&image=dyndbg",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
-    "category": "Technology",
-    "published": "2026-12-22T21:45:00Z"
-  },
-  {
-    "title": "Aurora Silicon beta brings Linux to Apple M1 through M6 chips",
-    "source": "Phoronix",
-    "extract": "Aurora Silicon has released a beta Linux distribution family targeting Apple M1 through M6 systems, with support varying substantially by chip. The project includes its own Vulkan and OpenGL drivers, video acceleration and support for x86 games and applications, with builds based on Omarchy, Fedora, Arch, Debian, NixOS and Ubuntu.",
-    "image": null,
-    "link": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
-    "category": "Technology",
-    "published": "2026-12-22T14:10:00Z"
-  },
-  {
-    "title": "A new Amiga game, Christmas Defender, brings a 40-stage festive shoot-'em-up to AGA machines",
-    "source": "Amiga-News.de",
-    "extract": "Christmas Defender is a new Amiga AGA horizontal shooter in which Santa and his reindeer battle through five worlds and 40 stages to recover scattered presents. The game includes five bosses, weapon upgrades, animated snowfall, two endings and a high-score table, and requires an AGA Amiga with a 68020 or better and 2 MB of Chip RAM.",
-    "image": null,
-    "link": "https://qupe75.itch.io/christmas-defender",
+    "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
     "category": "Retro Computing",
-    "published": "2026-12-22T13:20:00Z"
+    "published": "2026-12-25T03:21:05Z"
   },
   {
-    "title": "Serena OS 0.10.0 beta brings a major step forward for modern Amiga computing",
-    "source": "Amiga-News.de",
-    "extract": "Serena OS has reached its first beta, with a substantially improved floppy driver, support for real 68060 processors, UTF-8 in its C library, console and shell, and a new CMake/Ninja build system that also works on Linux. The Amiga operating system also improves storage reliability, supports multiple 1 GB Z3 RAM cards and allows files up to 129 GB.",
+    "title": "Linux 7.5 removes redundant checks to speed memory operations on AMD Zen 1–4",
+    "source": "Phoronix",
+    "extract": "A Linux 7.5 x86/mm change removes 67 lines of redundant shadow-stack checks whose empty function calls were causing branch mispredictions under AMD's SafeRET mitigation. In a Zen 4 KVM guest, the change improved MADV_DONTNEED by 6% for anonymous memory and 8% for shared memory, with munmap gaining 5%.",
     "image": null,
-    "link": "https://github.com/dplanitzer/Serena/releases/tag/v0.10.0-beta",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-23T07:05:00Z"
+    "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+    "category": "Technology",
+    "published": "2026-12-24T22:36:00Z"
   },
   {
-    "title": "SkinPatch 1.7 refines AmigaOS 3 window skins and fixes interface glitches",
-    "source": "Amiga-News.de",
-    "extract": "SkinPatch 1.7 updates the appearance of AmigaOS 3.x windows, title bars, gadgets, borders and scroll bars. The release fixes flickering in the disk-fill gauge and window titles, improves MUI title-bar gadgets and sizing controls, and resolves a crash triggered by changing IControl appearance settings while SkinPatch is running.",
+    "title": "Linux 7.5 gains faster ARM and ARM64 CRC implementations",
+    "source": "Phoronix",
+    "extract": "New ARM and ARM64 CRC optimizations merged for Linux 7.5 include a NEON PMULL+EOR3 implementation for crc64_nvme that is about 20% faster on an Arm Cortex-X925. A four-way folding implementation roughly doubles performance for 512-byte data, while another change improves CRC-T10DIF Barrett reduction.",
     "image": null,
-    "link": "https://github.com/Amigatronics/SkinPatch/releases/tag/v1.7",
-    "category": "Retro Computing Projects",
-    "published": "2026-12-22T13:17:00Z"
+    "link": "https://www.phoronix.com/news/Linux-7.5-CRC",
+    "category": "Technology",
+    "published": "2026-12-24T18:41:00Z"
   },
   {
-    "title": "Taika Waititi to direct a theatrical film based on Dungeon Crawler Carl",
-    "source": "Jedi News",
-    "extract": "NBCUniversal is expanding Matt Dinniman's Dungeon Crawler Carl into a film-and-television franchise. Taika Waititi will direct the theatrical film, while Seth MacFarlane's Fuzzy Door is developing the Peacock series; audiobook narrator Jeff Hays is set to voice Princess Donut in both adaptations.",
-    "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Dungeon-Crawler-Taika-Waititi-Dec26.jpg",
-    "link": "https://www.jedinews.com/film-music-tv/articles/taika-waititi-to-direct-theatrical-film-based-on-litrpg-novels-dungeon-crawler-carl/",
+    "title": "Linux 7.5 fixes progress reporting for file deduplication tools",
+    "source": "Phoronix",
+    "extract": "A new FILE_DEDUPE_RANGE_REPORT_PROGRESS flag for the FIDEDUPERANGE ioctl lets tools such as duperemove, bees and rmlint learn how many bytes the filesystem actually deduplicated when a request is shortened to a block boundary. This prevents tools from incorrectly treating partially deduplicated ranges as complete.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
+    "category": "Technology",
+    "published": "2026-12-24T13:50:00Z"
+  },
+  {
+    "title": "Linux kernel rejects proposed mediated vGPU driver for NVIDIA GSP graphics cards",
+    "source": "Phoronix",
+    "extract": "A proposed VGSP VFIO mediated-device driver aimed to let multiple Linux and Windows KVM guests share NVIDIA Turing-and-newer GPUs using their unmodified guest drivers. The proposal was quickly rejected during upstream review, leaving the approach outside the mainline Linux kernel.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
+    "category": "Technology",
+    "published": "2026-12-24T13:03:00Z"
+  },
+  {
+    "title": "Coreboot 26.12 adds Ampere Altra support and more AMD EPYC Turin boards",
+    "source": "Phoronix",
+    "extract": "Coreboot 26.12 adds upstream support for Ampere Altra and Altra Max ARM64 server processors, expands AMD EPYC Turin motherboard support and brings up Qualcomm's Dougie Chromebook SoC. The release also adds support for more Framework laptops, older Intel systems and Chromebooks, while changing contribution rules so AI-tool credits are no longer allowed in commit messages.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
+    "category": "Technology",
+    "published": "2026-12-24T20:35:00Z"
+  },
+  {
+    "title": "Rust 1.101 adds per-function optimization controls and Cargo path trimming",
+    "source": "Phoronix",
+    "extract": "Rust 1.101 introduces per-function #[optimize(size)], #[optimize(speed)] and #[optimize(none)] attributes, allowing developers to tune individual functions for binary size, runtime performance or debuggability. Cargo also gains configurable default compilation profiles and a trim-paths option to improve build privacy and reproducibility.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Rust-1.101",
+    "category": "Technology",
+    "published": "2026-12-24T14:25:00Z"
+  },
+  {
+    "title": "Mold 3.1 brings its high-speed linker to macOS and Windows",
+    "source": "Phoronix",
+    "extract": "Mold 3.1 adds beta linking support for macOS and Windows alongside its existing Linux and ELF-platform support. Its developer reports linking Chromium 1.7 times faster than Apple's ld on macOS, and 4–5 times faster than LLVM lld-link on Windows; the release also adds compact debug information and ARM64 control-flow protection support.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
+    "category": "Technology",
+    "published": "2026-12-24T10:59:00Z"
+  },
+  {
+    "title": "Linux 7.5 adds standardized USB-C liquid detection reporting",
+    "source": "Phoronix",
+    "extract": "Linux 7.5 adds a standardized liquid-detected power-supply property and a sysfs control interface for hardware that can detect moisture around a USB-C port. The first supported device is Texas Instruments' BQ25630 battery-charger and power-path controller, with other drivers potentially able to adopt the interface later.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
+    "category": "Technology",
+    "published": "2026-12-24T10:51:00Z"
+  },
+  {
+    "title": "Linux 7.5 can save crash data to SPI memory during kernel panics",
+    "source": "Phoronix",
+    "extract": "Linux 7.5 adds infrastructure for writing crash data to SPI memory configured as persistent storage, allowing embedded systems to preserve diagnostic information after a kernel panic. The initial driver support is for Cadence-XSPI and is designed to write without sleeping or relying on interrupts during panic handling.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
+    "category": "Technology",
+    "published": "2026-12-24T11:12:00Z"
+  },
+  {
+    "title": "HBO's Harry Potter series prepares to bring more of the books to television",
+    "source": "The Economic Times",
+    "extract": "Director Mark Mylod says HBO's new Harry Potter adaptation is intended to explore parts of the novels that the films could not fit, including Peeves and more time with the Dursleys. The first two episodes of Harry Potter and the Philosopher's Stone are scheduled for Christmas Day, followed by weekly Sunday releases from January 3.",
+    "image": "https://img.etimg.com/thumb/width-650%2Cheight-366%2Cimgsize-97622%2Cresizemode-75%2Cmsid-137003119/entertainment/ott/why-is-hbos-harry-potter-series-facing-comparisons-with-the-original-films-director-mark-mylod-responds/director-mark-mylod.jpg",
+    "link": "https://economictimes.indiatimes.com/entertainment/ott/why-is-hbos-harry-potter-series-facing-comparisons-with-the-original-films-director-mark-mylod-responds/articleshow/137002954.cms",
     "category": "Entertainment",
-    "published": "2026-12-22T20:02:00Z"
-  },
-  {
-    "title": "Spaceballs: The New One gets its first teaser and a release date",
-    "source": "Jedi News",
-    "extract": "The first teaser for Spaceballs: The New One sets up a return to the Mel Brooks science-fiction comedy universe, forty years after the original film. The tongue-in-cheek announcement promises the return of Dark Helmet and other familiar characters, with the new film scheduled to reach cinemas on 23 April 2027.",
-    "image": null,
-    "link": "https://www.jedinews.com/film-music-tv/articles/spaceballs-the-new-one-the-format-awakens-only-in-cinemas-april-23rd-2027/",
-    "category": "Entertainment",
-    "published": "2026-12-22T19:27:00Z"
+    "published": "2026-12-24T04:48:04Z"
   }
 ]
