@@ -1,101 +1,137 @@
 [
   {
-    "title": "Dolphin 2612 improves GameCube and Wii emulation with faster JIT recompilation",
-    "source": "Dolphin Emulator",
-    "extract": "Dolphin's 2612 progress report details extensive CPU-emulation JIT optimizations intended to reduce gameplay hitches, integrated Game Boy Advance audio routing to secondary outputs, Android hotkeys, improved support for custom Android graphics drivers and a Vulkan default on Linux. The team also disclosed a hosting-provider breach and is requiring forum users to reset passwords after replacing insecure MD5 password hashing.",
-    "image": null,
-    "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "category": "Retro Computing",
-    "published": "2026-12-25T03:21:05Z"
+    "title": "Lotus Cars reorganises its marketing operation as it shifts back towards a multi-powertrain future",
+    "source": "The Economic Observer",
+    "extract": "Lotus has merged its market, product-marketing and customer-engagement teams into a new Customer Growth Department. The change reflects a product-cycle gap, with no all-new models planned for 2027 and the next-generation V8 hybrid sports car, Type 135, not expected until late 2028. The report also describes Geely's plans to use Lotus engineering expertise across the wider group.",
+    "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/DD1C57ACCAE32C6597D7ABB4FAFDF5E0.jpg",
+    "link": "https://www.eeo.news/2026/1224/1702720.shtml",
+    "category": "Automotive",
+    "published": "2026-12-24T14:30:00Z"
   },
   {
-    "title": "Linux 7.5 removes redundant checks to speed memory operations on AMD Zen 1–4",
+    "title": "Ruby 4.1 arrives with production-ready ZJIT, lower memory use and post-quantum cryptography",
     "source": "Phoronix",
-    "extract": "A Linux 7.5 x86/mm change removes 67 lines of redundant shadow-stack checks whose empty function calls were causing branch mispredictions under AMD's SafeRET mitigation. In a Zen 4 KVM guest, the change improved MADV_DONTNEED by 6% for anonymous memory and 8% for shared memory, with munmap gaining 5%.",
+    "extract": "Ruby 4.1 makes its ZJIT compiler production-ready; it outperforms the previous YJIT in 30 of 49 benchmarks. The release also reduces Rails benchmark memory use by 16% compared with Ruby 4.0, adds post-quantum cryptography support to standard libraries, and improves parallel execution and Windows support.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+    "link": "https://www.phoronix.com/news/Ruby-4.1-Released",
     "category": "Technology",
-    "published": "2026-12-24T22:36:00Z"
+    "published": "2026-12-25T14:00:00Z"
   },
   {
-    "title": "Linux 7.5 gains faster ARM and ARM64 CRC implementations",
+    "title": "Linux 7.5 adds hardware-enforced SMT isolation for AMD SEV-SNP virtual machines",
     "source": "Phoronix",
-    "extract": "New ARM and ARM64 CRC optimizations merged for Linux 7.5 include a NEON PMULL+EOR3 implementation for crc64_nvme that is about 20% faster on an Arm Cortex-X925. A four-way folding implementation roughly doubles performance for 512-byte data, while another change improves CRC-T10DIF Barrett reduction.",
+    "extract": "Linux 7.5 has merged guest-side Enhanced SMT Protection for AMD SEV-SNP. A protected virtual machine can require that sibling threads on the same physical core are idle or running trusted vCPUs, reducing cross-VM side-channel exposure. The feature is supported by sixth-generation EPYC 9006 processors and is not enabled by default because it carries a performance cost.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-CRC",
+    "link": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
     "category": "Technology",
-    "published": "2026-12-24T18:41:00Z"
+    "published": "2026-12-25T18:35:00Z"
   },
   {
-    "title": "Linux 7.5 fixes progress reporting for file deduplication tools",
+    "title": "Linux 7.5 updates its Intel TDX interface for larger confidential-computing modules",
     "source": "Phoronix",
-    "extract": "A new FILE_DEDUPE_RANGE_REPORT_PROGRESS flag for the FIDEDUPERANGE ioctl lets tools such as duperemove, bees and rmlint learn how many bytes the filesystem actually deduplicated when a request is shortened to a block boundary. This prevents tools from incorrectly treating partially deduplicated ranges as complete.",
+    "extract": "New features, including post-quantum signature support, have pushed Intel Trust Domain Extension modules beyond limits in the original loader ABI. Linux 7.5 adapts to the revised ABI so it can handle larger modules, including those expected for upcoming Xeon Diamond Rapids processors, and adds a simpler early-debugging path for TDX guests.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
     "category": "Technology",
-    "published": "2026-12-24T13:50:00Z"
+    "published": "2026-12-25T13:29:00Z"
   },
   {
-    "title": "Linux kernel rejects proposed mediated vGPU driver for NVIDIA GSP graphics cards",
+    "title": "Linux 7.5 makes RISC-V RVA23 compatibility visible in /proc/cpuinfo",
     "source": "Phoronix",
-    "extract": "A proposed VGSP VFIO mediated-device driver aimed to let multiple Linux and Windows KVM guests share NVIDIA Turing-and-newer GPUs using their unmodified guest drivers. The proposal was quickly rejected during upstream review, leaving the approach outside the mainline Linux kernel.",
+    "extract": "A new Linux 7.5 reporting change adds ISA-base and per-hart ISA-base fields to /proc/cpuinfo on RISC-V systems. This gives distributions and software vendors a straightforward way to check whether a processor meets the RVA23 baseline, including on heterogeneous systems where individual cores may expose different capabilities.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
+    "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
     "category": "Technology",
-    "published": "2026-12-24T13:03:00Z"
+    "published": "2026-12-25T13:08:00Z"
   },
   {
-    "title": "Coreboot 26.12 adds Ampere Altra support and more AMD EPYC Turin boards",
+    "title": "SVT-AV2 0.1 becomes the first official release of the open-source AV2 encoder",
     "source": "Phoronix",
-    "extract": "Coreboot 26.12 adds upstream support for Ampere Altra and Altra Max ARM64 server processors, expands AMD EPYC Turin motherboard support and brings up Qualcomm's Dougie Chromebook SoC. The release also adds support for more Framework laptops, older Intel systems and Chromebooks, while changing contribution rules so AI-tool credits are no longer allowed in commit messages.",
+    "extract": "The Scalable Video Technology for AV2 project has tagged its first official release. Developed by Intel and other contributors, the CPU-based encoder targets video-on-demand, real-time communications, live streaming and still-image encoding, with support intended for both x86-64 and ARM64 systems.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
+    "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
     "category": "Technology",
-    "published": "2026-12-24T20:35:00Z"
+    "published": "2026-12-25T07:00:00Z"
   },
   {
-    "title": "Rust 1.101 adds per-function optimization controls and Cargo path trimming",
+    "title": "Distrobox 2.0 replaces its shell-script implementation with a Go rewrite",
     "source": "Phoronix",
-    "extract": "Rust 1.101 introduces per-function #[optimize(size)], #[optimize(speed)] and #[optimize(none)] attributes, allowing developers to tune individual functions for binary size, runtime performance or debuggability. Cargo also gains configurable default compilation profiles and a trim-paths option to improve build privacy and reproducibility.",
+    "extract": "Distrobox 2.0 is a substantial rewrite of the tool that runs containerised Linux distributions inside a terminal. The former POSIX-shell implementation is replaced by a single Go binary, while most command-line usage remains familiar. The release also improves NVIDIA and AMD ROCm integration and expands test coverage.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Rust-1.101",
+    "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
     "category": "Technology",
-    "published": "2026-12-24T14:25:00Z"
+    "published": "2026-12-25T05:00:00Z"
   },
   {
-    "title": "Mold 3.1 brings its high-speed linker to macOS and Windows",
+    "title": "LZ4 1.12 brings major performance gains after more than 300 commits",
     "source": "Phoronix",
-    "extract": "Mold 3.1 adds beta linking support for macOS and Windows alongside its existing Linux and ELF-platform support. Its developer reports linking Chromium 1.7 times faster than Apple's ld on macOS, and 4–5 times faster than LLVM lld-link on Windows; the release also adds compact debug information and ARM64 control-flow protection support.",
+    "extract": "The new LZ4 release improves compression-library performance, decompression and checksum throughput, multithreading and low-latency progressive decoding. Its maintainers also warn that the unusually high volume of AI-generated contributions has created a substantial review burden that is not sustainable long term.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
+    "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
     "category": "Technology",
-    "published": "2026-12-24T10:59:00Z"
+    "published": "2026-12-25T00:27:00Z"
   },
   {
-    "title": "Linux 7.5 adds standardized USB-C liquid detection reporting",
+    "title": "KDE developer previews Tokamak, an ambitious new visual style for Plasma",
     "source": "Phoronix",
-    "extract": "Linux 7.5 adds a standardized liquid-detected power-supply property and a sysfs control interface for hardware that can detect moisture around a USB-C port. The first supported device is Texas Instruments' BQ25630 battery-charger and power-path controller, with other drivers potentially able to adopt the interface later.",
+    "extract": "KDE designer Niccolò Vé has been developing Tokamak, a comprehensive visual style for Plasma and KDE applications. The work includes a test ISO and extensive desktop screenshots, but its branches have not yet been submitted upstream; the developer is still refining the implementation and seeking community feedback.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
+    "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
     "category": "Technology",
-    "published": "2026-12-24T10:51:00Z"
+    "published": "2026-12-24T20:50:00Z"
   },
   {
-    "title": "Linux 7.5 can save crash data to SPI memory during kernel panics",
+    "title": "Mesa 27.0 drops Google's GFXSTREAM Vulkan virtualisation driver in favour of Venus",
     "source": "Phoronix",
-    "extract": "Linux 7.5 adds infrastructure for writing crash data to SPI memory configured as persistent storage, allowing embedded systems to preserve diagnostic information after a kernel panic. The initial driver support is for Cadence-XSPI and is designed to write without sleeping or relying on interrupts during panic handling.",
+    "extract": "A Christmas Day merge removed GFXSTREAM from Mesa 27.0, deleting more than 123,000 lines of code. The project had provided Vulkan virtualisation for guest systems, but maintainers cited a lack of ongoing development and overlap with Mesa's Venus alternative. Some Android Emulator or downstream users may need another maintained path.",
     "image": null,
-    "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
+    "link": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
     "category": "Technology",
-    "published": "2026-12-24T11:12:00Z"
+    "published": "2026-12-25T20:45:00Z"
   },
   {
-    "title": "HBO's Harry Potter series prepares to bring more of the books to television",
-    "source": "The Economic Times",
-    "extract": "Director Mark Mylod says HBO's new Harry Potter adaptation is intended to explore parts of the novels that the films could not fit, including Peeves and more time with the Dursleys. The first two episodes of Harry Potter and the Philosopher's Stone are scheduled for Christmas Day, followed by weekly Sunday releases from January 3.",
-    "image": "https://img.etimg.com/thumb/width-650%2Cheight-366%2Cimgsize-97622%2Cresizemode-75%2Cmsid-137003119/entertainment/ott/why-is-hbos-harry-potter-series-facing-comparisons-with-the-original-films-director-mark-mylod-responds/director-mark-mylod.jpg",
-    "link": "https://economictimes.indiatimes.com/entertainment/ott/why-is-hbos-harry-potter-series-facing-comparisons-with-the-original-films-director-mark-mylod-responds/articleshow/137002954.cms",
-    "category": "Entertainment",
-    "published": "2026-12-24T04:48:04Z"
+    "title": "OpenZFS 2.4 and Rust-based Bcachefs 1.40 face off against Linux's major filesystems",
+    "source": "Phoronix",
+    "extract": "A new benchmark compares OpenZFS 2.4.5 and Bcachefs 1.40.1 with EXT4, F2FS, Btrfs and XFS using a Ryzen AI Max+ 395 desktop and a WD Black NVMe SSD. The results provide a fresh performance comparison across the principal Linux filesystem choices, while noting that raw benchmarks are only one factor in production selection.",
+    "image": null,
+    "link": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+    "category": "Technology",
+    "published": "2026-12-25T15:28:00Z"
+  },
+  {
+    "title": "Linux 7.5 sound updates add AMD SoundWire support and a broad range of codec drivers",
+    "source": "Phoronix",
+    "extract": "The Linux 7.5 sound subsystem merge adds AMD ACP7.B and ACP7.F SoundWire support, numerous new codec and audio-DSP drivers, and hardware-specific fixes. Creative Sound BlasterX AE-5 users also gain RGB LED control, while the update includes USB audio quirks and additional ALSA hardening.",
+    "image": null,
+    "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
+    "category": "Technology",
+    "published": "2026-12-26T01:38:00Z"
+  },
+  {
+    "title": "Google Security researchers uncover a backdoor in Debian's anacron packages",
+    "source": "LWN.net",
+    "extract": "A security researcher disclosed a backdoor affecting anacron versions 2.3-46 through 2.3-53. The malicious code was introduced in a December 2025 change presented as a script-hash checking feature and could allow a specially prepared payload to execute with root privileges. The disclosure includes affected versions and a detection script; administrators should check package status and security advisories.",
+    "image": null,
+    "link": "https://lwn.net/ml/all/CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa%2BE_A@mail.gmail.com/",
+    "category": "Technology",
+    "published": "2026-12-26T01:18:00Z"
+  },
+  {
+    "title": "Emily St. John Mandel discusses the speculative futures and quiet hope behind Exit Party",
+    "source": "The Atlantic",
+    "extract": "In a newly published conversation, the author of Station Eleven discusses Exit Party, her novel that follows parallel futures shaped by political fracture and authoritarian surveillance. Mandel reflects on writing about the aftermath of catastrophe, the transience of political systems, and the enduring value of human connection and physical books.",
+    "image": null,
+    "link": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/",
+    "category": "Books",
+    "published": "2026-12-25T13:00:00Z"
+  },
+  {
+    "title": "The watchmaking year in review: Chopard's Golden Globes partnership and Breitling's regional expansion",
+    "source": "WristBible",
+    "extract": "WristBible's Christmas Day digest surveys current watch-industry developments, including Chopard becoming the Golden Globes' first watch and jewellery partner and the return of Jean-Marc Pontroué to the SIAR event as Breitling CEO. It also rounds up recent releases and the year's wider developments across established maisons and independent watchmakers.",
+    "image": null,
+    "link": "https://wristbible.com/daily",
+    "category": "Watches",
+    "published": "2026-12-25T00:00:00Z"
   }
 ]
